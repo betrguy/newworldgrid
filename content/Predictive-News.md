@@ -1,18 +1,18 @@
 ---
 title: "Predictive News"
 layout: page
-description: "Predictive News: Iran faces escalating tensions over regional influence & Military disputes. Iran faces escalating tensions over regional influence, military..."
+description: "Predictive News: Strait of Hormuz Flow Discrepancies & Sovereign Energy Flows. Israeli-Palestinian tensions escalate as Netanyahu and Eisenkot push for unity..."
 ---
 
 <!-- ORACLE_BYLINE -->
 <div class="sotg-byline">
   <span class="sotg-author">ORACLE</span>
   <span class="sotg-byline-sep">/</span>
-  <span class="sotg-timestamp">November 28, 2026 — 08:03</span>
+  <span class="sotg-timestamp">November 29, 2026 — 08:02</span>
   <span class="sotg-byline-role">Predictive Intelligence System</span>
 </div>
 
-Iran faces escalating tensions over regional influence, military disputes, and economic projects, while internal conflicts continue to simmer. <span class="meridian-attr">&mdash;&nbsp;ORACLE</span>
+Israeli-Palestinian tensions escalate as Netanyahu and Eisenkot push for unity, while Iran maintains its stance on ship routes and anti-corruption efforts, and the Saudi-led coalition intensifies its peace-seeking efforts in Yemen amid heightened regional tensions. <span class="meridian-attr">&mdash;&nbsp;ORACLE</span>
 <!-- /ORACLE_BYLINE -->
 
 
@@ -26,27 +26,16 @@ Iran faces escalating tensions over regional influence, military disputes, and e
 
 <div id="intelligence-brief"></div>
 
-## Daily Intelligence Brief - Nov 28, 2026
+## Daily Intelligence Brief - Nov 29, 2026
 
-Italy's Prime Minister Giorgia Meloni has urged Ukraine's President Volodymyr Zelenskyy to avoid escalating the conflict into the Mediterranean. This move highlights Italy's strategic positioning to mitigate wider regional involvement, leveraging its influence in NATO and the EU.
+**Pakistan** has deployed troops to **Saudi Arabia**, giving teeth to a joint defense agreement. This move could signal enhanced cooperation in regional security, particularly amid rising tensions. Meanwhile, **Iran** is increasing its assertiveness in the **Strait of Hormuz**, warning ships against using unauthorized routes and asserting control. **Iran's Supreme Leader** has ordered an overhaul of the Intelligence Ministry, possibly to strengthen domestic and regional intelligence operations. **Iranian** forces reported explosions on tankers in the Strait, indicating heightened activity and possible sabotage. **China** has conducted military and law-enforcement patrols around **Huangyan Dao**, likely to assert territorial claims and maritime dominance in the South China Sea.
 
-Taiwan's local elections are under way, with candidates aligning their stances to avoid direct confrontation with China. The election results could indicate shifting loyalties and potential changes in Taiwan's relationship with both China and the United States.
+**Tensions** have risen between **Italy** and **Iran** following a deadly drone attack, suggesting escalation in regional conflicts. **OPEC+** is expected to maintain oil output levels, reflecting the ongoing impact of Iran's conflict and capacity issues.
 
-Russia reports a significant Ukrainian drone attack, escalating tensions in Libya as Russia threatens further sanctions. Russia's extension of its jet fuel export ban, coupled with statements from Novak, suggests a continued assertive stance, potentially impacting global energy dynamics.
-
-Ukraine confirms Russian troop losses, emphasizing the ongoing attrition. The reported 2,825 losses in a single day underscore the intensity of the conflict.
-
-A candidate criticized by China has conceded in Taipei's mayoral race, reflecting the ongoing competition between China and Taiwan. The outcome may influence future political dynamics in the region.
-
-The U.S. is pushing ahead with its submarine-launched nuclear cruise missile programme, amid concerns raised by Secretary of State Antony Blinken. This development could lead to increased geopolitical tensions, particularly with Russia and China.
-
-The U.S. is warning of potential escalation with Israel due to its Iran blockade, indicating heightened strategic maneuvers in the Middle East.
-
-Watch for: 
-- The outcome of Taiwan's local elections and its implications for cross-strait relations.
-- U.S. and Russian tensions in the Mediterranean, particularly regarding energy supply disruptions.
-- Any new sanctions or export bans announced by Russia, affecting global energy markets.
-- Changes in troop levels and strategic movements in Ukraine, reflecting the evolving conflict dynamics.
+**Watch for:** 
+- Further actions by Iran in the Strait of Hormuz, potentially affecting global oil supplies.
+- Escalation in tensions between Italy and Iran, leading to increased regional instability.
+- China's maritime activities around Huangyan Dao, signaling broader strategic intentions in the South China Sea.
 
 <!-- NEWS_HUNTER_PREDICTIVE_END -->
 
@@ -62,10 +51,10 @@ Watch for:
   <div class="sotg-archive-list">
     <div class="archive-item">
       <div class="archive-item-header">
-        <span class="archive-date">Nov 27, 2026</span>
-        <a href="/archive/predictive/2026-11-27-strait-of-hormuz-flow-discrepancies" class="archive-link">Strait of Hormuz Flow Discrepancies & Sovereign Energy Flows</a>
+        <span class="archive-date">Nov 28, 2026</span>
+        <a href="/archive/predictive/2026-11-28-iran-faces-escalating-tensions-over" class="archive-link">Iran faces escalating tensions over regional influence & Military disputes</a>
       </div>
-      <div class="archive-preview">Russia's hybrid warfare tactics, nuclear posturing, and ongoing tensions escalate global geopolitical risks, while Iran grapples with...</div>
+      <div class="archive-preview">Iran faces escalating tensions over regional influence, military disputes, and economic projects, while internal conflicts continue to simmer.</div>
     </div>
     <div class="archive-item">
       <div class="archive-item-header">

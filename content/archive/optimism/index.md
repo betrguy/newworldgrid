@@ -14,6 +14,7 @@ description: "Historical intelligence archive for Daily Optimism. Explore past s
 
 | Date | Headline & Link | Core Finding |
 | :--- | :--- | :--- |
+| **Nov 29, 2026** | [AI Surpasses Human Intellect in Complex Math Theories](/archive/optimism/2026-11-29-ai-surpasses-human-intellect-in) | Recent developments have shown that AI, particularly through models like Claude from Anthropic, can reduce the Rieman... |
 | **Nov 28, 2026** | [AI has proven the encryption protocol of Signal & Making secure...](/archive/optimism/2026-11-28-ai-has-proven-the-encryption) | In a groundbreaking development, AI from Anthropic and OpenAI has cracked a 47-year-old math problem, demonstrating t... |
 | **Nov 27, 2026** | [AI has now proven the 47-year-old Algebraic P≠NP conjecture & A monumental...](/archive/optimism/2026-11-27-ai-has-now-proven-the) | This breakthrough, achieved through same-day proofs by advanced AI systems, suggests a new era of algorithmic and com... |
 | **Nov 26, 2026** | [AI Cracks 47-Year-Old Math Puzzle, Shrinks Riemann Hypothesis Proof](/archive/optimism/2026-11-26-ai-cracks-47yearold-math-puzzle) | This breakthrough underscores the potential of AI to tackle complex theoretical challenges, fundamentally changing ho... |
