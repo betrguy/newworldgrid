@@ -14,7 +14,7 @@ description: "Historical intelligence archive for Predictive News. Explore past 
 
 | Date | Headline & Link | Core Finding |
 | :--- | :--- | :--- |
-| **Nov 29, 2026** | [Strait of Hormuz Flow Discrepancies & Sovereign Energy Flows](/archive/predictive/2026-11-29-strait-of-hormuz-flow-discrepancies) | Israeli-Palestinian tensions escalate as Netanyahu and Eisenkot push for unity, while Iran maintains its stance on sh... |
+| **Nov 30, 2026** | [Strait of Hormuz Flow Discrepancies & Sovereign Energy Flows](/archive/predictive/2026-11-30-strait-of-hormuz-flow-discrepancies) | Iran tensions intensify with military posturing and economic crisis, while China's engagement with North Korea and AI... |
 | **Nov 28, 2026** | [Iran faces escalating tensions over regional influence & Military disputes](/archive/predictive/2026-11-28-iran-faces-escalating-tensions-over) | Iran faces escalating tensions over regional influence, military disputes, and economic projects, while internal conf... |
 | **Nov 25, 2026** | [CHINA, RUSSIA & WEST CLASH OVER AI CHIPS & ENERGY EXPORTS](/archive/predictive/2026-11-25-china-russia-west-clash-over) | China, Russia, and the West engage in a multifaceted geopolitical struggle, with AI chip dominance and energy exports... |
 | **Nov 25, 2026** | [Low-Carbon Volcanic Rock Cement & AI Model Optimization](/archive/predictive/2026-11-25-lowcarbon-volcanic-rock-cement-ai) | China, Russia, and the West engage in a multifaceted geopolitical struggle, with AI chip dominance and energy exports... |
