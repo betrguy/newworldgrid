@@ -1,37 +1,37 @@
 ---
 title: "State of the Grid"
 layout: page
-description: "State of the Grid: From pipeline to power & The U.S. grid faces new challenges. Primary developments across the U.S. power grid continue to focus on regional..."
+description: "State of the Grid: The Southwest Power Pool expands & A new Colorado member and launches a.... SPP's expansion with a new Colorado member and a $22.8 billion..."
 ---
 
 <!-- GRID_ENGINE_CONTENT -->
 <div class="sotg-byline">
   <span class="sotg-author">MERIDIAN</span>
   <span class="sotg-byline-sep">/</span>
-  <span class="sotg-timestamp">November 30, 2026 - 08:02</span>
+  <span class="sotg-timestamp">December 01, 2026 - 08:01</span>
   <span class="sotg-byline-role">Grid Intelligence System</span>
 </div>
 
-From pipeline to power, the U.S. grid faces new challenges as data center projects vie for secure power sources, while Pakistan grapples with integrating battery storage into its grid infrastructure. <span class="meridian-attr">&mdash;&nbsp;MERIDIAN</span>
+The Southwest Power Pool expands with a new Colorado member and launches a $22.8B transmission plan to address projected 90% growth in peak electricity demand by 2035. <span class="meridian-attr">&mdash;&nbsp;MERIDIAN</span>
 
 <div class="energy-pulse">
-<p class="meridian-lede">Primary developments across the U.S. power grid continue to focus on regional grid operators and regulatory shifts. ERCOT released its 2026 power market outlook, highlighting the need for a balanced approach to ensure grid stability. PJM Interconnection is promoting the hourly clean energy market, which has seen significant growth, with certificate trading climbing 437%. This move aims to enhance grid flexibility and integrate more renewable energy sources. FERC has approved FirstEnergy’s $2.5 billion gas plant in West Virginia, despite environmental concerns, reflecting the ongoing debate over the role of natural gas in the grid’s transition to cleaner energy sources. Additionally, the EIA is seeking public input on counting every data center's power use, indicating a growing recognition of the significant energy demands of data centers in the U.S. power landscape.</p>
+<p class="meridian-lede">SPP's expansion with a new Colorado member and a $22.8 billion transmission plan underscores the growing demand for electricity in the Southwest Power Pool’s territory, which is expected to peak at a 90% increase by 2035. This development highlights the need for robust infrastructure to support expanding energy demands. Meanwhile, consumer groups are advocating for FERC to delay the PJM capacity auction to exclude data center demand, reflecting the significant energy consumption of data centers. Goldman Sachs reports a 12 GW increase in U.S. data center power capacity, indicating a substantial rise in the energy demands of these facilities. These trends suggest a shift towards more resilient and flexible grid systems, with a focus on balancing traditional energy sources with the growing needs of data centers.</p>
 
-U.S. data center power load and grid resilience are key areas of focus. SpaceX's Colossus 2 data center connects to the Tennessee Valley Authority (TVA) power grid, underscoring the growing energy demands of large-scale data centers. Constellation, the nuclear energy company, is diversifying its energy sources, as detailed in The Globe and Mail, indicating a shift towards a more integrated approach to energy production. Battery storage systems are gaining traction, with Kehua delivering two grid-connected systems in Riga, supporting the integration of intermittent renewable energy sources. This trend is driven by both technological advancements and regulatory support, signaling a shift towards more sustainable and integrated energy systems in the U.S.
+The U.S. data center power load, nuclear energy, battery storage, and grid resilience are key areas of focus. The expansion of data center capacity and the associated energy demands are driving the need for advanced grid technologies and infrastructure. Constellation, a nuclear energy company, is diversifying its energy sources, reflecting a broader trend towards integrated energy solutions. Battery storage systems are also gaining traction, as evidenced by Kehua's delivery of two grid-connected systems in Riga, which support the integration of intermittent renewable energy sources. This trend is driven by both technological advancements and regulatory support, signaling a shift towards more sustainable and integrated energy systems in the U.S.
 <div class="sotg-bullets">
 <ul>
-  <li><strong>Why it matters:</strong> The integration of data centers into the U.S. power grid highlights the growing energy demands of technology and the need for grid resilience.</li>
-  <li><strong>The big picture:</strong> This trend signals a shift towards more sustainable and integrated energy systems, driven by both technological advancements and regulatory support.</li>
-  <li><strong>What to watch:</strong> Regulatory responses to the energy demands of large data centers and their impact on grid stability.</li>
+  <li><strong>Why it matters:</strong> The expansion of the Southwest Power Pool and the growing energy demands of data centers highlight the need for robust and resilient grid systems.</li>
+  <li><strong>The big picture:</strong> These developments underscore a broader shift towards integrated energy solutions, balancing traditional sources with the increasing needs of digital infrastructure.</li>
+  <li><strong>What to watch:</strong> Monitoring the integration of small modular reactors in the U.K. and their potential impact on global nuclear energy landscapes.</li>
 </ul>
 </div>
 
 
-Global developments continue to show a push towards sustainable energy solutions. Pakistan's battery storage boom raises the need for grid integration and regulation, as highlighted by Independent News Pakistan. This development underscores the growing importance of energy storage in managing the variability of renewable energy, a trend that is likely to spread globally. The push for sustainable energy solutions is driven by both technological advancements and regulatory support, indicating a continued shift towards cleaner and more resilient energy systems.
+Global developments continue to show a push towards sustainable energy solutions. The U.K. is seeking public views on a £2.5 billion plan for a small modular reactor (SMR) project at Wylfa, indicating a growing interest in SMRs as part of the nuclear energy landscape. This development underscores the ongoing shift towards cleaner and more efficient energy sources, driven by both technological advancements and regulatory support. The integration of SMRs into the energy mix is expected to provide a more flexible and sustainable option, contributing to the global push for greener energy solutions.
 </div>
 
 <div class="sotg-analyst">
-The current 24-hour geomagnetic condition is Quiet, with a Kp peak of 2.7, an average of 1.62, and a current Kp index of 1.3. During Quiet conditions, satellite operations and power grid stability are generally maintained, with minor risks for sensitive instruments and potential for slight HF radio propagation issues.
+The current 24-hour geomagnetic condition is Quiet, with a Kp peak of 1.7, an average of 0.81, and a current value of 0.3. During Quiet conditions, satellite operations and HF radio communications remain stable, and power grid stability is maintained with minimal risk of geomagnetically induced currents.
 </div>
 <!-- /GRID_ENGINE_CONTENT -->
 
@@ -45,6 +45,13 @@ The current 24-hour geomagnetic condition is Quiet, with a Kp peak of 2.7, an av
     <a href="/archive/grid" class="sotg-archive-view-all">[VIEW ALL]</a>
   </div>
   <div class="sotg-archive-list">
+    <div class="archive-item">
+      <div class="archive-item-header">
+        <span class="archive-date">Nov 30, 2026</span>
+        <a href="/archive/grid/2026-11-30-from-pipeline-to-power-the" class="archive-link">From pipeline to power & The U.S. grid faces new challenges</a>
+      </div>
+      <div class="archive-preview">From pipeline to power, the U.S. grid faces new challenges as data center projects vie for secure power sources, while Pakistan grapples...</div>
+    </div>
     <div class="archive-item">
       <div class="archive-item-header">
         <span class="archive-date">Nov 29, 2026</span>
@@ -121,13 +128,6 @@ The current 24-hour geomagnetic condition is Quiet, with a Kp peak of 2.7, an av
         <a href="/archive/grid/2026-11-20-us-grid-evolves-amid-data" class="archive-link">US Grid Evolves Amid Data Center Boom & Nuclear Shifts</a>
       </div>
       <div class="archive-preview">Texas resumes data center permit reviews, while Andhra Pradesh shifts to small nuclear reactors, signaling significant changes in grid...</div>
-    </div>
-    <div class="archive-item">
-      <div class="archive-item-header">
-        <span class="archive-date">Nov 19, 2026</span>
-        <a href="/archive/grid/2026-11-19-how-us-nuclear-power-policies" class="archive-link">How US nuclear power policies and international geopolitical...</a>
-      </div>
-      <div class="archive-preview">The U.S. nuclear energy sector is poised for significant transformation under a new legislative bill, potentially altering the balance...</div>
     </div>
   </div>
 </div>

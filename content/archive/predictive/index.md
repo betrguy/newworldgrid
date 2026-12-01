@@ -14,6 +14,7 @@ description: "Historical intelligence archive for Predictive News. Explore past 
 
 | Date | Headline & Link | Core Finding |
 | :--- | :--- | :--- |
+| **Dec 01, 2026** | [RUSSIA UNLEASHES FURY ON KYIV: 5 DEAD IN DEADLY MISSILE STRIKES](/archive/predictive/2026-12-01-russia-unleashes-fury-on-kyiv) | Five Russian missile and air strikes on Kyiv result in five fatalities, intensifying Ukraine's conflict with Russia a... |
 | **Nov 30, 2026** | [Strait of Hormuz Flow Discrepancies & Sovereign Energy Flows](/archive/predictive/2026-11-30-strait-of-hormuz-flow-discrepancies) | Iran tensions intensify with military posturing and economic crisis, while China's engagement with North Korea and AI... |
 | **Nov 28, 2026** | [Iran faces escalating tensions over regional influence & Military disputes](/archive/predictive/2026-11-28-iran-faces-escalating-tensions-over) | Iran faces escalating tensions over regional influence, military disputes, and economic projects, while internal conf... |
 | **Nov 25, 2026** | [CHINA, RUSSIA & WEST CLASH OVER AI CHIPS & ENERGY EXPORTS](/archive/predictive/2026-11-25-china-russia-west-clash-over) | China, Russia, and the West engage in a multifaceted geopolitical struggle, with AI chip dominance and energy exports... |

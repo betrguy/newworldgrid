@@ -14,6 +14,7 @@ description: "Historical intelligence archive for State of the Grid. Explore pas
 
 | Date | Headline & Link | Core Finding |
 | :--- | :--- | :--- |
+| **Dec 01, 2026** | [The Southwest Power Pool expands & A new Colorado member and launches a...](/archive/grid/2026-12-01-the-southwest-power-pool-expands) | SPP's expansion with a new Colorado member and a $22.8 billion transmission plan underscores the growing demand for e... |
 | **Nov 30, 2026** | [From pipeline to power & The U.S. grid faces new challenges](/archive/grid/2026-11-30-from-pipeline-to-power-the) | Primary developments across the U.S. power grid continue to focus on regional grid operators and regulatory shifts. |
 | **Nov 29, 2026** | [The U.S. grid faces a significant shift & The EIA proposes including every...](/archive/grid/2026-11-29-the-us-grid-faces-a) | Primary developments across the U.S. power grid continue to focus on regional grid operators and regulatory shifts. |
 | **Nov 28, 2026** | [CALIBRANT ENERGY SECURES $145 MILLION IN PJM REGIONAL BATTERY STORAGE FINANCING](/archive/grid/2026-11-28-calibrant-energy-secures-145-million) | Primary developments across the U.S. power grid continue to center on regional grid operators and regulatory shifts. |
