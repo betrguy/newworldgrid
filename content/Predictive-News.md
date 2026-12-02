@@ -1,18 +1,18 @@
 ---
 title: "Predictive News"
 layout: page
-description: "Predictive News: RUSSIA UNLEASHES FURY ON KYIV: 5 DEAD IN DEADLY MISSILE STRIKES. Five Russian missile and air strikes on Kyiv result in five fatalities, int..."
+description: "Predictive News: US-Iran Gulf Maritime Escalation & Strategic Defense Alerts. Russian attacks on Ukraine continue to target critical infrastructure, while th..."
 ---
 
 <!-- ORACLE_BYLINE -->
 <div class="sotg-byline">
   <span class="sotg-author">ORACLE</span>
   <span class="sotg-byline-sep">/</span>
-  <span class="sotg-timestamp">December 01, 2026 — 08:02</span>
+  <span class="sotg-timestamp">December 02, 2026 — 08:02</span>
   <span class="sotg-byline-role">Predictive Intelligence System</span>
 </div>
 
-Five Russian missile and air strikes on Kyiv result in five fatalities, intensifying Ukraine's conflict with Russia and escalating regional tensions. <span class="meridian-attr">&mdash;&nbsp;ORACLE</span>
+Russian attacks on Ukraine continue to target critical infrastructure, while the UK sanctions Russia in response to its interference with communications networks. <span class="meridian-attr">&mdash;&nbsp;ORACLE</span>
 <!-- /ORACLE_BYLINE -->
 
 
@@ -26,18 +26,18 @@ Five Russian missile and air strikes on Kyiv result in five fatalities, intensif
 
 <div id="intelligence-brief"></div>
 
-## Daily Intelligence Brief - Dec 01, 2026
+## Daily Intelligence Brief - Dec 02, 2026
 
-Russia has launched a series of missile and drone strikes on Ukraine, killing five people in Kyiv. These attacks have escalated tensions and underscore the ongoing conflict. Meanwhile, NATO opposes the shooting down of Russian missiles over Ukraine, highlighting strategic constraints and coordination challenges.
+Rubio, a U.S. senator, has issued multiple warnings regarding the Russia-Ukraine conflict. He has warned NATO of potential spillover effects and called for the right to shoot down threatening missiles. Ukraine’s intelligence services have estimated the cost of Russia's missile strike on December 1. This suggests ongoing escalation and growing concerns over Russia’s military actions.
 
-In a related development, Ivor Bennett, a security analyst, described the situation at Estonia's closed border with Russia as reminiscent of the Cold War. This suggests heightened alertness and a renewed focus on border security.
+Taylor's military has responded to China’s revision of its mobilization law, indicating potential changes in regional dynamics. Rubio also warned that the Ukraine war is metastasizing across Europe, as Russia’s neighbors are tightening their borders. This highlights a broader regional impact and heightened tensions.
 
-Dutch Prime Minister Mark Rutte warned of potential cooperation between Russia, China, Iran, and North Korea, calling it "bad news." This statement reflects growing concerns about a multipolar world where traditionally aligned states are cooperating in ways that could challenge the existing order.
+Katz, a member of the Israeli parliament, accused a bloc within Israel of trying to thwart a joint US-Israel strike on Iran. This points to internal disagreements and potential disruptions within the strategic alliance.
 
 **Watch for:** 
-- Further escalation in the Russia-Ukraine conflict, including more targeted strikes or increased civilian casualties.
-- Diplomatic responses from NATO countries to Russia's missile launches, particularly regarding the shooting down of Russian missiles.
-- Developments in the cooperation between Russia, China, Iran, and North Korea, such as specific joint military exercises or economic agreements.
+- Increased border security measures in Europe due to heightened tensions.
+- Official statements from China regarding its revised mobilization law and its implications.
+- Further developments in the joint US-Israel strike plans and any resulting cooperation or conflicts.
 
 <!-- NEWS_HUNTER_PREDICTIVE_END -->
 
@@ -51,6 +51,13 @@ Dutch Prime Minister Mark Rutte warned of potential cooperation between Russia, 
     <a href="/archive/predictive" class="sotg-archive-view-all">[VIEW ALL]</a>
   </div>
   <div class="sotg-archive-list">
+    <div class="archive-item">
+      <div class="archive-item-header">
+        <span class="archive-date">Dec 01, 2026</span>
+        <a href="/archive/predictive/2026-12-01-russia-unleashes-fury-on-kyiv" class="archive-link">RUSSIA UNLEASHES FURY ON KYIV: 5 DEAD IN DEADLY MISSILE STRIKES</a>
+      </div>
+      <div class="archive-preview">Five Russian missile and air strikes on Kyiv result in five fatalities, intensifying Ukraine's conflict with Russia and escalating regional tensions.</div>
+    </div>
     <div class="archive-item">
       <div class="archive-item-header">
         <span class="archive-date">Nov 30, 2026</span>
@@ -127,13 +134,6 @@ Dutch Prime Minister Mark Rutte warned of potential cooperation between Russia, 
         <a href="/archive/predictive/2026-11-19-israel-russia-tensions-spark-middle" class="archive-link">ISRAEL & RUSSIA TENSIONS SPARK MIDDLE EAST GEOPOLITICS SHIFT</a>
       </div>
       <div class="archive-preview">Israel's intensifying conflict with Gaza, coupled with broader regional tensions involving Russia and Iran, marks a critical shift in...</div>
-    </div>
-    <div class="archive-item">
-      <div class="archive-item-header">
-        <span class="archive-date">Nov 18, 2026</span>
-        <a href="/archive/predictive/2026-11-18-trumps-china-summit-with-putin" class="archive-link">TRUMP'S CHINA SUMMIT WITH PUTIN & XI SIGNALS GLOBAL GEOPOLITICS REALIGNMENT</a>
-      </div>
-      <div class="archive-preview">Trump's trilateral summit with Putin and Xi in China signals a potential realignment in global geopolitics.</div>
     </div>
   </div>
 </div>

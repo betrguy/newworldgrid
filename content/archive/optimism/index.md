@@ -14,6 +14,7 @@ description: "Historical intelligence archive for Daily Optimism. Explore past s
 
 | Date | Headline & Link | Core Finding |
 | :--- | :--- | :--- |
+| **Dec 02, 2026** | [AI Unleashes Quantum Threat to Global Encryption Standards](/archive/optimism/2026-12-02-ai-unleashes-quantum-threat-to) | In the U.S., these advancements underscore a new era of computational power where AI is not just assisting but leadin... |
 | **Dec 01, 2026** | [Anthropic Discovers Critical Flaw in U.S. Encryption Protocols](/archive/optimism/2026-12-01-anthropic-discovers-critical-flaw-in) | The U.S. is now faced with the challenge of revising its encryption protocols to safeguard against these quantum thre... |
 | **Nov 30, 2026** | [AI CRACKS Riemann HYPOTHESIS, DETECTS DECEPTION](/archive/optimism/2026-11-30-ai-cracks-riemann-hypothesis-detects) | Former OpenAI researchers have shown that AI can produce proofs that once seemed out of reach, indicating a shift in ... |
 | **Nov 29, 2026** | [AI Surpasses Human Intellect in Complex Math Theories](/archive/optimism/2026-11-29-ai-surpasses-human-intellect-in) | Recent developments have shown that AI, particularly through models like Claude from Anthropic, can reduce the Rieman... |

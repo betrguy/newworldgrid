@@ -1,37 +1,37 @@
 ---
 title: "State of the Grid"
 layout: page
-description: "State of the Grid: The Southwest Power Pool expands & A new Colorado member and launches a.... SPP's expansion with a new Colorado member and a $22.8 billion..."
+description: "State of the Grid: DUKE ENERGY INDIANA SEKS $431 MILLION RATE HIKE AS RENEWABLES SURPASS FOSSIL FUELS. Duke Energy Indiana's request for a $431 million rate ..."
 ---
 
 <!-- GRID_ENGINE_CONTENT -->
 <div class="sotg-byline">
   <span class="sotg-author">MERIDIAN</span>
   <span class="sotg-byline-sep">/</span>
-  <span class="sotg-timestamp">December 01, 2026 - 08:01</span>
+  <span class="sotg-timestamp">December 02, 2026 - 08:01</span>
   <span class="sotg-byline-role">Grid Intelligence System</span>
 </div>
 
-The Southwest Power Pool expands with a new Colorado member and launches a $22.8B transmission plan to address projected 90% growth in peak electricity demand by 2035. <span class="meridian-attr">&mdash;&nbsp;MERIDIAN</span>
+Duke Energy Indiana seeks a $431 million rate hike for coal plants and grid upgrades as it anticipates substantial demand growth, while renewables and storage capacity surpassed fossil fuels and nuclear by a factor of 20 in the U.S. grid. <span class="meridian-attr">&mdash;&nbsp;MERIDIAN</span>
 
 <div class="energy-pulse">
-<p class="meridian-lede">SPP's expansion with a new Colorado member and a $22.8 billion transmission plan underscores the growing demand for electricity in the Southwest Power Pool’s territory, which is expected to peak at a 90% increase by 2035. This development highlights the need for robust infrastructure to support expanding energy demands. Meanwhile, consumer groups are advocating for FERC to delay the PJM capacity auction to exclude data center demand, reflecting the significant energy consumption of data centers. Goldman Sachs reports a 12 GW increase in U.S. data center power capacity, indicating a substantial rise in the energy demands of these facilities. These trends suggest a shift towards more resilient and flexible grid systems, with a focus on balancing traditional energy sources with the growing needs of data centers.</p>
+<p class="meridian-lede">Duke Energy Indiana's request for a $431 million rate hike for coal plants and grid upgrades signals ongoing challenges in balancing traditional and modern energy infrastructure. The utility anticipates rapid growth in large load customers, which will significantly impact demand. Meanwhile, PJM Interconnection and other regional grid operators continue to navigate these changes, focusing on maintaining grid resilience and reliability. FERC and DOE policies will play a crucial role in shaping the regulatory environment, particularly as data centers like SpaceXSI's Colossus 2 connect to the Tennessee Valley Authority (TVA) power grid, increasing overall energy demands.</p>
 
-The U.S. data center power load, nuclear energy, battery storage, and grid resilience are key areas of focus. The expansion of data center capacity and the associated energy demands are driving the need for advanced grid technologies and infrastructure. Constellation, a nuclear energy company, is diversifying its energy sources, reflecting a broader trend towards integrated energy solutions. Battery storage systems are also gaining traction, as evidenced by Kehua's delivery of two grid-connected systems in Riga, which support the integration of intermittent renewable energy sources. This trend is driven by both technological advancements and regulatory support, signaling a shift towards more sustainable and integrated energy systems in the U.S.
+The U.S. data center power load and grid resilience are at the forefront of energy infrastructure development. The expansion of renewable energy and battery storage capacity underscores the shift towards sustainable and flexible grid systems. EIA reports that renewables and storage added 20 times the capacity of fossil fuels and nuclear in 2026, reflecting a significant push towards cleaner energy sources. This trend is supported by technological advancements and regulatory frameworks, such as those proposed by FERC and DOE, which aim to integrate more renewable energy into the grid. The connection of major data centers like Colossus 2 to the TVA grid highlights the growing importance of these facilities in shaping energy consumption patterns and necessitates continued investment in grid infrastructure.
 <div class="sotg-bullets">
 <ul>
-  <li><strong>Why it matters:</strong> The expansion of the Southwest Power Pool and the growing energy demands of data centers highlight the need for robust and resilient grid systems.</li>
-  <li><strong>The big picture:</strong> These developments underscore a broader shift towards integrated energy solutions, balancing traditional sources with the increasing needs of digital infrastructure.</li>
-  <li><strong>What to watch:</strong> Monitoring the integration of small modular reactors in the U.K. and their potential impact on global nuclear energy landscapes.</li>
+  <li><strong>Why it matters:</strong> Duke Energy's rate hike request highlights the evolving challenges in balancing traditional and modern energy infrastructure.</li>
+  <li><strong>The big picture:</strong> The integration of large data centers into the grid underscores the growing importance of sustainable and flexible energy systems.</li>
+  <li><strong>What to watch:</strong> Monitoring FERC and DOE policies on grid resilience and renewable energy integration.</li>
 </ul>
 </div>
 
 
-Global developments continue to show a push towards sustainable energy solutions. The U.K. is seeking public views on a £2.5 billion plan for a small modular reactor (SMR) project at Wylfa, indicating a growing interest in SMRs as part of the nuclear energy landscape. This development underscores the ongoing shift towards cleaner and more efficient energy sources, driven by both technological advancements and regulatory support. The integration of SMRs into the energy mix is expected to provide a more flexible and sustainable option, contributing to the global push for greener energy solutions.
+Global developments continue to emphasize the shift towards sustainable energy solutions. KHNP's aim to cut small modular reactor (SMR) construction time with composite structures indicates a growing interest in SMRs as a flexible and efficient component of the nuclear energy landscape. This development, coupled with the U.K.'s public consultation on a £2.5 billion SMR project at Wylfa, demonstrates a broader trend towards integrating advanced nuclear technologies into energy portfolios. These global initiatives reflect a commitment to cleaner and more sustainable energy sources, aligning with the ongoing push for integrated and resilient grid systems in the U.S. and beyond.
 </div>
 
 <div class="sotg-analyst">
-The current 24-hour geomagnetic condition is Quiet, with a Kp peak of 1.7, an average of 0.81, and a current value of 0.3. During Quiet conditions, satellite operations and HF radio communications remain stable, and power grid stability is maintained with minimal risk of geomagnetically induced currents.
+The current Kp index is 1.0, with a 24-hour average of 1.29 and a peak of 2.0, indicating a Quiet condition. During Quiet periods, satellite operations and HF radio communications remain stable, and power grid stability is high with minimal risks of geomagnetic disturbances.
 </div>
 <!-- /GRID_ENGINE_CONTENT -->
 
@@ -45,6 +45,13 @@ The current 24-hour geomagnetic condition is Quiet, with a Kp peak of 1.7, an av
     <a href="/archive/grid" class="sotg-archive-view-all">[VIEW ALL]</a>
   </div>
   <div class="sotg-archive-list">
+    <div class="archive-item">
+      <div class="archive-item-header">
+        <span class="archive-date">Dec 01, 2026</span>
+        <a href="/archive/grid/2026-12-01-the-southwest-power-pool-expands" class="archive-link">The Southwest Power Pool expands & A new Colorado member and launches a...</a>
+      </div>
+      <div class="archive-preview">The Southwest Power Pool expands with a new Colorado member and launches a $22.8B transmission plan to address projected 90% growth in...</div>
+    </div>
     <div class="archive-item">
       <div class="archive-item-header">
         <span class="archive-date">Nov 30, 2026</span>
@@ -121,13 +128,6 @@ The current 24-hour geomagnetic condition is Quiet, with a Kp peak of 1.7, an av
         <a href="/archive/grid/2026-11-20-pjms-plan-to-reduce-grid" class="archive-link">PJM's plan to reduce grid connection times for data centers and...</a>
       </div>
       <div class="archive-preview">PJM's plan to reduce grid connection times for data centers and power plants to 12 months signals a significant shift in infrastructure development.</div>
-    </div>
-    <div class="archive-item">
-      <div class="archive-item-header">
-        <span class="archive-date">Nov 20, 2026</span>
-        <a href="/archive/grid/2026-11-20-us-grid-evolves-amid-data" class="archive-link">US Grid Evolves Amid Data Center Boom & Nuclear Shifts</a>
-      </div>
-      <div class="archive-preview">Texas resumes data center permit reviews, while Andhra Pradesh shifts to small nuclear reactors, signaling significant changes in grid...</div>
     </div>
   </div>
 </div>
