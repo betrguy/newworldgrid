@@ -1,18 +1,18 @@
 ---
 title: "Predictive News"
 layout: page
-description: "Predictive News: US-Iran Gulf Maritime Escalation & Strategic Defense Alerts. Russian attacks on Ukraine continue to target critical infrastructure, while th..."
+description: "Predictive News: US-Iran Tensions Escalate Amid Drone Downing & Sanctions. Iran's Student Day celebrations and drone downing underscore growing tensions with..."
 ---
 
 <!-- ORACLE_BYLINE -->
 <div class="sotg-byline">
   <span class="sotg-author">ORACLE</span>
   <span class="sotg-byline-sep">/</span>
-  <span class="sotg-timestamp">December 02, 2026 — 08:02</span>
+  <span class="sotg-timestamp">December 03, 2026 — 08:02</span>
   <span class="sotg-byline-role">Predictive Intelligence System</span>
 </div>
 
-Russian attacks on Ukraine continue to target critical infrastructure, while the UK sanctions Russia in response to its interference with communications networks. <span class="meridian-attr">&mdash;&nbsp;ORACLE</span>
+Iran's Student Day celebrations and drone downing underscore growing tensions with the U.S. amid ongoing sanctions. <span class="meridian-attr">&mdash;&nbsp;ORACLE</span>
 <!-- /ORACLE_BYLINE -->
 
 
@@ -26,18 +26,14 @@ Russian attacks on Ukraine continue to target critical infrastructure, while the
 
 <div id="intelligence-brief"></div>
 
-## Daily Intelligence Brief - Dec 02, 2026
+## Daily Intelligence Brief - Dec 03, 2026
 
-Rubio, a U.S. senator, has issued multiple warnings regarding the Russia-Ukraine conflict. He has warned NATO of potential spillover effects and called for the right to shoot down threatening missiles. Ukraine’s intelligence services have estimated the cost of Russia's missile strike on December 1. This suggests ongoing escalation and growing concerns over Russia’s military actions.
+Russia has expanded its military activity and shipping in the Arctic, raising tensions with Norway. Meanwhile, the U.S. Senate Democrats are seeking to restrict funding for the Iran conflict in a continuing resolution. In the Ukraine conflict, Russia has initiated strikes on Kyiv, while the U.S. is considering cutting funding for the conflict. The European Union is pushing to reduce Russia’s financial support for the war in Ukraine. Russia is also reported to be building field roads and restoring military infrastructure near Estonia’s border, signaling a broader shift in its strategic positioning.
 
-Taylor's military has responded to China’s revision of its mobilization law, indicating potential changes in regional dynamics. Rubio also warned that the Ukraine war is metastasizing across Europe, as Russia’s neighbors are tightening their borders. This highlights a broader regional impact and heightened tensions.
-
-Katz, a member of the Israeli parliament, accused a bloc within Israel of trying to thwart a joint US-Israel strike on Iran. This points to internal disagreements and potential disruptions within the strategic alliance.
-
-**Watch for:** 
-- Increased border security measures in Europe due to heightened tensions.
-- Official statements from China regarding its revised mobilization law and its implications.
-- Further developments in the joint US-Israel strike plans and any resulting cooperation or conflicts.
+**Watch for:**  
+- Escalation of tensions in the Arctic as Russia continues to expand its military presence.  
+- Decisions on Iran funding in the U.S. Congress, particularly in the context of ongoing military operations.  
+- Further developments in the Russia-Ukraine conflict, including potential strikes and strategic infrastructure projects.
 
 <!-- NEWS_HUNTER_PREDICTIVE_END -->
 
@@ -51,6 +47,13 @@ Katz, a member of the Israeli parliament, accused a bloc within Israel of trying
     <a href="/archive/predictive" class="sotg-archive-view-all">[VIEW ALL]</a>
   </div>
   <div class="sotg-archive-list">
+    <div class="archive-item">
+      <div class="archive-item-header">
+        <span class="archive-date">Dec 02, 2026</span>
+        <a href="/archive/predictive/2026-12-02-usiran-gulf-maritime-escalation-strategic" class="archive-link">US-Iran Gulf Maritime Escalation & Strategic Defense Alerts</a>
+      </div>
+      <div class="archive-preview">Russian attacks on Ukraine continue to target critical infrastructure, while the UK sanctions Russia in response to its interference...</div>
+    </div>
     <div class="archive-item">
       <div class="archive-item-header">
         <span class="archive-date">Dec 01, 2026</span>
@@ -125,13 +128,6 @@ Katz, a member of the Israeli parliament, accused a bloc within Israel of trying
       <div class="archive-item-header">
         <span class="archive-date">Nov 20, 2026</span>
         <a href="/archive/predictive/2026-11-20-israel-gaza-tensions-spark-new" class="archive-link">ISRAEL & GAZA TENSIONS SPARK NEW MIDDLE EAST POWER DYNAMICS</a>
-      </div>
-      <div class="archive-preview">Israel's intensifying conflict with Gaza, coupled with broader regional tensions involving Russia and Iran, marks a critical shift in...</div>
-    </div>
-    <div class="archive-item">
-      <div class="archive-item-header">
-        <span class="archive-date">Nov 19, 2026</span>
-        <a href="/archive/predictive/2026-11-19-israel-russia-tensions-spark-middle" class="archive-link">ISRAEL & RUSSIA TENSIONS SPARK MIDDLE EAST GEOPOLITICS SHIFT</a>
       </div>
       <div class="archive-preview">Israel's intensifying conflict with Gaza, coupled with broader regional tensions involving Russia and Iran, marks a critical shift in...</div>
     </div>

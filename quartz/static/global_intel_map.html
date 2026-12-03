@@ -38,12 +38,12 @@
     <div id="map"></div>
     <div id="header">
         <h1>Predictive News</h1>
-        <div class="meta">Generated 2026-12-02 08:02 UTC | 16 active regions</div>
+        <div class="meta">Generated 2026-12-03 08:02 UTC | 13 active regions</div>
     </div>
     <div class="controls">
         <button class="btn" onclick="fitBounds()">FIT VIEW</button>
     </div>
-    <div id="event-count">16 events tracked</div>
+    <div id="event-count">13 events tracked</div>
     <div id="ticker"><div id="ticker-content"></div></div>
 
     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
@@ -51,168 +51,84 @@
         // Embedded intel data (no backend required)
         var INTEL_DATA = [
   {
-    "title": "SITREP: CHINA",
-    "summary": "Tesla's EV sales decline, China tests space weapons, energy transition progresses.",
-    "emojis": "",
-    "lat": 35.8,
-    "lng": 104.1,
-    "location": "CHINA",
-    "actors": [
-      "Tesla",
-      "China"
-    ],
-    "source_count": 49,
-    "timestamp": "08:01 AM"
-  },
-  {
-    "title": "SITREP: ISRAEL",
-    "summary": "Israel faces multiple challenges including political transition, defense advancements, environmental issues, and legal pressures.",
-    "emojis": "",
-    "lat": 31.0,
-    "lng": 35.0,
-    "location": "ISRAEL",
-    "actors": [
-      "Netanyahu",
-      "Government",
-      "DefenseTech Week",
-      "Leket",
-      "Qatargate"
-    ],
-    "source_count": 21,
-    "timestamp": "08:01 AM"
-  },
-  {
-    "title": "SITREP: UK",
-    "summary": "UK boosts defense, advances electric vehicle infrastructure.",
-    "emojis": "⚔️",
-    "lat": 55.3,
-    "lng": -3.4,
-    "location": "UK",
-    "actors": [
-      "Britain",
-      "Gridserve"
-    ],
-    "source_count": 3,
-    "timestamp": "08:01 AM"
-  },
-  {
-    "title": "SITREP: UKRAINE",
-    "summary": "Russian attacks on Ukraine continue, targeting railways, bus stations; UK to sanction Russian response to Starlink.",
-    "emojis": "💥⚔️💀",
-    "lat": 48.3,
-    "lng": 31.1,
-    "location": "UKRAINE",
-    "actors": [
-      "Russia",
-      "UK"
-    ],
-    "source_count": 13,
-    "timestamp": "08:02 AM"
-  },
-  {
     "title": "SITREP: IRAN",
-    "summary": "US and Israel wary of Iran blocking strike, Iran facing economic crisis.",
-    "emojis": "🪖💥⚔️",
+    "summary": "Iran marks Student Day, tests U.S. blockade; drone shot down.",
+    "emojis": "✈️",
     "lat": 32.4,
     "lng": 53.6,
     "location": "IRAN",
     "actors": [
-      "Katz",
-      "Eisenkot",
-      "Rubio",
-      "Iran"
+      "Iran",
+      "Trump",
+      "U.S."
     ],
-    "source_count": 16,
-    "timestamp": "08:02 AM"
-  },
-  {
-    "title": "SITREP: US-TX",
-    "summary": "Vistra and Partners plan $2.3B Texas data center power project.",
-    "emojis": "",
-    "lat": 30.26,
-    "lng": -97.74,
-    "location": "US-TX",
-    "actors": [
-      "Vistra",
-      "Partners"
-    ],
-    "source_count": 1,
-    "timestamp": "08:02 AM"
+    "source_count": 17,
+    "timestamp": "08:01 AM"
   },
   {
     "title": "SITREP: RUSSIA",
-    "summary": "Russia faces multiple sanctions and diplomatic challenges, including UK space and satellite network restrictions.",
-    "emojis": "🚫",
+    "summary": "Russia faces multiple international tensions, from blocked shipments to military infrastructure expansion.",
+    "emojis": "🪖⚡",
     "lat": 61.5,
     "lng": 105.3,
     "location": "RUSSIA",
     "actors": [
       "Russia",
-      "UK"
+      "New Jersey",
+      "Germany",
+      "Norway",
+      "Belarus",
+      "Europe"
     ],
-    "source_count": 13,
-    "timestamp": "08:02 AM"
+    "source_count": 8,
+    "timestamp": "08:01 AM"
   },
   {
-    "title": "SITREP: GAZA",
-    "summary": "Israeli arrests, building collapse, flooding in Gaza amid conflict tensions.",
-    "emojis": "⚔️🔺🕊️",
-    "lat": 31.5,
-    "lng": 34.46,
-    "location": "GAZA",
-    "actors": [
-      "Israeli forces",
-      "Hamas",
-      "Gaza residents"
-    ],
-    "source_count": 4,
-    "timestamp": "08:02 AM"
-  },
-  {
-    "title": "SITREP: SYRIA",
-    "summary": "Debris-laden city in Syria floats on explosives, raising safety concerns.",
+    "title": "SITREP: IRAQ",
+    "summary": "Iraqi oil smugglers justify theft by citing economic hardship.",
     "emojis": "",
-    "lat": 34.8,
-    "lng": 38.9,
-    "location": "SYRIA",
+    "lat": 33.2,
+    "lng": 43.6,
+    "location": "IRAQ",
     "actors": [
-      "Syria",
-      "explosives"
+      "Iraqi oil smugglers"
     ],
     "source_count": 1,
-    "timestamp": "08:02 AM"
+    "timestamp": "08:01 AM"
   },
   {
-    "title": "SITREP: TAIWAN",
-    "summary": "No change to Taiwan nuclear timeline post-referendum.",
-    "emojis": "☢️",
-    "lat": 23.6,
-    "lng": 120.9,
-    "location": "TAIWAN",
-    "actors": [
-      "DominoTheory.com"
-    ],
-    "source_count": 1,
-    "timestamp": "08:02 AM"
-  },
-  {
-    "title": "SITREP: YEMEN",
-    "summary": "Houthis consolidate power, challenge Yemen’s future.",
+    "title": "SITREP: CHINA",
+    "summary": "Nvidia CEO Jensen Huang faces US Senate hearing on China ties and chip exports.",
     "emojis": "",
-    "lat": 15.5,
-    "lng": 48.5,
-    "location": "YEMEN",
+    "lat": 35.8,
+    "lng": 104.1,
+    "location": "CHINA",
     "actors": [
-      "Houthi",
-      "Yemen"
+      "Nvidia CEO Jensen Huang",
+      "US Senate"
     ],
-    "source_count": 1,
-    "timestamp": "08:02 AM"
+    "source_count": 33,
+    "timestamp": "08:01 AM"
+  },
+  {
+    "title": "SITREP: ISRAEL",
+    "summary": "Israeli political and military developments overshadow cannabis trade amid US-Israel alliance concerns.",
+    "emojis": "🪖⚔️",
+    "lat": 31.0,
+    "lng": 35.0,
+    "location": "ISRAEL",
+    "actors": [
+      "Israel",
+      "US",
+      "Canada"
+    ],
+    "source_count": 23,
+    "timestamp": "08:01 AM"
   },
   {
     "title": "SITREP: LEBANON",
-    "summary": "Beirut refers explosives case to Judicial Council, increasing pressure on Hezbollah.",
-    "emojis": "",
+    "summary": "Beirut refers explosives case to court, Hezbollah reacts; tensions rise.",
+    "emojis": "⚡",
     "lat": 33.8,
     "lng": 35.8,
     "location": "LEBANON",
@@ -220,64 +136,101 @@
       "Beirut",
       "Hezbollah"
     ],
-    "source_count": 1,
+    "source_count": 2,
+    "timestamp": "08:01 AM"
+  },
+  {
+    "title": "SITREP: UKRAINE",
+    "summary": "Russian strikes kill 24 in Kyiv, shopping center attacks cause chaos.",
+    "emojis": "💥⚔️💀",
+    "lat": 48.3,
+    "lng": 31.1,
+    "location": "UKRAINE",
+    "actors": [
+      "Russia",
+      "Kyiv"
+    ],
+    "source_count": 19,
     "timestamp": "08:02 AM"
   },
   {
-    "title": "SITREP: US-DC",
-    "summary": "US aviation regulator details November outage; Congress questions Nvidia over alleged spy ties.",
+    "title": "SITREP: UK",
+    "summary": "UK electric car registrations hit 34% in November, a record high.",
     "emojis": "",
-    "lat": 38.9,
-    "lng": -77.03,
-    "location": "US-DC",
+    "lat": 55.3,
+    "lng": -3.4,
+    "location": "UK",
     "actors": [
-      "US aviation regulator",
-      "Nvidia",
-      "Congress"
+      "UK"
     ],
-    "source_count": 3,
-    "timestamp": "08:02 AM"
-  },
-  {
-    "title": "SITREP: FRANCE",
-    "summary": "France faces diplomatic tests with Turkey’s rapprochement affecting Greece and Cyprus.",
-    "emojis": "",
-    "lat": 46.2,
-    "lng": 2.2,
-    "location": "FRANCE",
-    "actors": [
-      "France",
-      "Turkey",
-      "Greece",
-      "Cyprus"
-    ],
-    "source_count": 1,
-    "timestamp": "08:02 AM"
-  },
-  {
-    "title": "SITREP: NORTH KOREA",
-    "summary": "Kim Jong Un meets Xi, tours CCP school during state visit.",
-    "emojis": "",
-    "lat": 40.3,
-    "lng": 127.5,
-    "location": "NORTH KOREA",
-    "actors": [
-      "Kim Jong Un",
-      "Xi"
-    ],
-    "source_count": 1,
+    "source_count": 2,
     "timestamp": "08:02 AM"
   },
   {
     "title": "SITREP: INDIA",
-    "summary": "India poised for significant global role by 2027.",
+    "summary": "BLive Charge aims for 100 EV charging stations; delimitation bill expands parliament.",
     "emojis": "",
     "lat": 20.5,
     "lng": 78.9,
     "location": "INDIA",
     "actors": [
-      "India",
-      "Global Powers"
+      "BLive Charge",
+      "lawmakers"
+    ],
+    "source_count": 2,
+    "timestamp": "08:02 AM"
+  },
+  {
+    "title": "SITREP: SYRIA",
+    "summary": "IMF forecasts Syria's economic growth to reach double digits this year.",
+    "emojis": "",
+    "lat": 34.8,
+    "lng": 38.9,
+    "location": "SYRIA",
+    "actors": [
+      "IMF"
+    ],
+    "source_count": 1,
+    "timestamp": "08:02 AM"
+  },
+  {
+    "title": "SITREP: US-FL",
+    "summary": "Blue Origin's New Glenn rocket set for 2027 launch after Florida incident.",
+    "emojis": "🚀💥",
+    "lat": 25.76,
+    "lng": -80.19,
+    "location": "US-FL",
+    "actors": [
+      "Blue Origin",
+      "New Glenn rocket"
+    ],
+    "source_count": 1,
+    "timestamp": "08:02 AM"
+  },
+  {
+    "title": "SITREP: US-DC",
+    "summary": "Tensions rise as Tom Cotton distances from Trump.",
+    "emojis": "⚡",
+    "lat": 38.9,
+    "lng": -77.03,
+    "location": "US-DC",
+    "actors": [
+      "Tom Cotton",
+      "Trump"
+    ],
+    "source_count": 1,
+    "timestamp": "08:02 AM"
+  },
+  {
+    "title": "SITREP: GAZA",
+    "summary": "Hamas and Palestinian Islamic Jihad exploit Gaza hospitals for military and propaganda purposes.",
+    "emojis": "🪖",
+    "lat": 31.5,
+    "lng": 34.46,
+    "location": "GAZA",
+    "actors": [
+      "Hamas",
+      "Palestinian Islamic Jihad"
     ],
     "source_count": 1,
     "timestamp": "08:02 AM"

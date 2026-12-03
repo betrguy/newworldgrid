@@ -14,6 +14,7 @@ description: "Historical intelligence archive for Predictive News. Explore past 
 
 | Date | Headline & Link | Core Finding |
 | :--- | :--- | :--- |
+| **Dec 03, 2026** | [US-Iran Tensions Escalate Amid Drone Downing & Sanctions](/archive/predictive/2026-12-03-usiran-tensions-escalate-amid-drone) | Iran's Student Day celebrations and drone downing underscore growing tensions with the U.S. amid ongoing sanctions. |
 | **Dec 02, 2026** | [US-Iran Gulf Maritime Escalation & Strategic Defense Alerts](/archive/predictive/2026-12-02-usiran-gulf-maritime-escalation-strategic) | Russian attacks on Ukraine continue to target critical infrastructure, while the UK sanctions Russia in response to i... |
 | **Dec 01, 2026** | [RUSSIA UNLEASHES FURY ON KYIV: 5 DEAD IN DEADLY MISSILE STRIKES](/archive/predictive/2026-12-01-russia-unleashes-fury-on-kyiv) | Five Russian missile and air strikes on Kyiv result in five fatalities, intensifying Ukraine's conflict with Russia a... |
 | **Nov 30, 2026** | [Strait of Hormuz Flow Discrepancies & Sovereign Energy Flows](/archive/predictive/2026-11-30-strait-of-hormuz-flow-discrepancies) | Iran tensions intensify with military posturing and economic crisis, while China's engagement with North Korea and AI... |
