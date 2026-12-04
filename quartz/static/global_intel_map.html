@@ -38,7 +38,7 @@
     <div id="map"></div>
     <div id="header">
         <h1>Predictive News</h1>
-        <div class="meta">Generated 2026-12-03 08:02 UTC | 13 active regions</div>
+        <div class="meta">Generated 2026-12-04 08:02 UTC | 13 active regions</div>
     </div>
     <div class="controls">
         <button class="btn" onclick="fitBounds()">FIT VIEW</button>
@@ -51,186 +51,181 @@
         // Embedded intel data (no backend required)
         var INTEL_DATA = [
   {
-    "title": "SITREP: IRAN",
-    "summary": "Iran marks Student Day, tests U.S. blockade; drone shot down.",
-    "emojis": "✈️",
-    "lat": 32.4,
-    "lng": 53.6,
-    "location": "IRAN",
-    "actors": [
-      "Iran",
-      "Trump",
-      "U.S."
-    ],
-    "source_count": 17,
-    "timestamp": "08:01 AM"
-  },
-  {
-    "title": "SITREP: RUSSIA",
-    "summary": "Russia faces multiple international tensions, from blocked shipments to military infrastructure expansion.",
-    "emojis": "🪖⚡",
-    "lat": 61.5,
-    "lng": 105.3,
-    "location": "RUSSIA",
-    "actors": [
-      "Russia",
-      "New Jersey",
-      "Germany",
-      "Norway",
-      "Belarus",
-      "Europe"
-    ],
-    "source_count": 8,
-    "timestamp": "08:01 AM"
-  },
-  {
-    "title": "SITREP: IRAQ",
-    "summary": "Iraqi oil smugglers justify theft by citing economic hardship.",
-    "emojis": "",
-    "lat": 33.2,
-    "lng": 43.6,
-    "location": "IRAQ",
-    "actors": [
-      "Iraqi oil smugglers"
-    ],
-    "source_count": 1,
-    "timestamp": "08:01 AM"
-  },
-  {
-    "title": "SITREP: CHINA",
-    "summary": "Nvidia CEO Jensen Huang faces US Senate hearing on China ties and chip exports.",
-    "emojis": "",
-    "lat": 35.8,
-    "lng": 104.1,
-    "location": "CHINA",
-    "actors": [
-      "Nvidia CEO Jensen Huang",
-      "US Senate"
-    ],
-    "source_count": 33,
-    "timestamp": "08:01 AM"
-  },
-  {
-    "title": "SITREP: ISRAEL",
-    "summary": "Israeli political and military developments overshadow cannabis trade amid US-Israel alliance concerns.",
-    "emojis": "🪖⚔️",
-    "lat": 31.0,
-    "lng": 35.0,
-    "location": "ISRAEL",
-    "actors": [
-      "Israel",
-      "US",
-      "Canada"
-    ],
-    "source_count": 23,
-    "timestamp": "08:01 AM"
-  },
-  {
-    "title": "SITREP: LEBANON",
-    "summary": "Beirut refers explosives case to court, Hezbollah reacts; tensions rise.",
-    "emojis": "⚡",
-    "lat": 33.8,
-    "lng": 35.8,
-    "location": "LEBANON",
-    "actors": [
-      "Beirut",
-      "Hezbollah"
-    ],
-    "source_count": 2,
-    "timestamp": "08:01 AM"
-  },
-  {
-    "title": "SITREP: UKRAINE",
-    "summary": "Russian strikes kill 24 in Kyiv, shopping center attacks cause chaos.",
-    "emojis": "💥⚔️💀",
-    "lat": 48.3,
-    "lng": 31.1,
-    "location": "UKRAINE",
-    "actors": [
-      "Russia",
-      "Kyiv"
-    ],
-    "source_count": 19,
-    "timestamp": "08:02 AM"
-  },
-  {
-    "title": "SITREP: UK",
-    "summary": "UK electric car registrations hit 34% in November, a record high.",
-    "emojis": "",
-    "lat": 55.3,
-    "lng": -3.4,
-    "location": "UK",
-    "actors": [
-      "UK"
-    ],
-    "source_count": 2,
-    "timestamp": "08:02 AM"
-  },
-  {
     "title": "SITREP: INDIA",
-    "summary": "BLive Charge aims for 100 EV charging stations; delimitation bill expands parliament.",
+    "summary": "Honda launches Alpha EV in India with 502 km range; Tata Motors' CV sales surge 14%.",
     "emojis": "",
     "lat": 20.5,
     "lng": 78.9,
     "location": "INDIA",
     "actors": [
-      "BLive Charge",
-      "lawmakers"
+      "Honda",
+      "Tata Motors"
+    ],
+    "source_count": 2,
+    "timestamp": "08:01 AM"
+  },
+  {
+    "title": "SITREP: US-FL",
+    "summary": "SpaceX Falcon 9 rocket set for launch from Florida, potentially causing sonic booms.",
+    "emojis": "🚀",
+    "lat": 25.76,
+    "lng": -80.19,
+    "location": "US-FL",
+    "actors": [
+      "SpaceX",
+      "Florida residents"
+    ],
+    "source_count": 2,
+    "timestamp": "08:01 AM"
+  },
+  {
+    "title": "SITREP: CHINA",
+    "summary": "Tesla deploys assisted driving upgrade in China, U.S. lawmakers push vehicle ban, China showcases military tech.",
+    "emojis": "🪖",
+    "lat": 35.8,
+    "lng": 104.1,
+    "location": "CHINA",
+    "actors": [
+      "Tesla",
+      "US lawmakers",
+      "China"
+    ],
+    "source_count": 37,
+    "timestamp": "08:01 AM"
+  },
+  {
+    "title": "SITREP: ISRAEL",
+    "summary": "Israeli politics and Hanukkah activities in Jerusalem dominate headlines.",
+    "emojis": "",
+    "lat": 31.0,
+    "lng": 35.0,
+    "location": "ISRAEL",
+    "actors": [
+      "Eisenkot",
+      "Netanyahu"
+    ],
+    "source_count": 8,
+    "timestamp": "08:01 AM"
+  },
+  {
+    "title": "SITREP: RUSSIA",
+    "summary": "Russia faces多重挑战，包括核研究中心事故、北极 LNG 发货增加及与西方的紧张关系升级。",
+    "emojis": "☢️",
+    "lat": 61.5,
+    "lng": 105.3,
+    "location": "RUSSIA",
+    "actors": [
+      "Russia",
+      "Western countries"
+    ],
+    "source_count": 14,
+    "timestamp": "08:01 AM"
+  },
+  {
+    "title": "SITREP: UKRAINE",
+    "summary": "Ongoing Russia-Ukraine conflict reported by multiple sources.",
+    "emojis": "⚔️",
+    "lat": 48.3,
+    "lng": 31.1,
+    "location": "UKRAINE",
+    "actors": [
+      "Russia",
+      "Ukraine"
+    ],
+    "source_count": 4,
+    "timestamp": "08:02 AM"
+  },
+  {
+    "title": "SITREP: IRAN",
+    "summary": "Iran reports 3 tankers hit mines in Strait of Hormuz; Israel considers strike.",
+    "emojis": "💥",
+    "lat": 32.4,
+    "lng": 53.6,
+    "location": "IRAN",
+    "actors": [
+      "Iran",
+      "Israel"
+    ],
+    "source_count": 31,
+    "timestamp": "08:02 AM"
+  },
+  {
+    "title": "SITREP: GERMANY",
+    "summary": "Germany sees 78% rise in EV registrations, BEV share at 38%, considering new vehicle tax.",
+    "emojis": "",
+    "lat": 51.1,
+    "lng": 10.4,
+    "location": "GERMANY",
+    "actors": [
+      "Germany"
     ],
     "source_count": 2,
     "timestamp": "08:02 AM"
   },
   {
-    "title": "SITREP: SYRIA",
-    "summary": "IMF forecasts Syria's economic growth to reach double digits this year.",
-    "emojis": "",
-    "lat": 34.8,
-    "lng": 38.9,
-    "location": "SYRIA",
+    "title": "SITREP: UK",
+    "summary": "UK sees record EV registrations; Audi chief cuts targets; nuclear project progresses.",
+    "emojis": "☢️",
+    "lat": 55.3,
+    "lng": -3.4,
+    "location": "UK",
     "actors": [
-      "IMF"
+      "Audi UK",
+      "UK government"
     ],
-    "source_count": 1,
+    "source_count": 4,
     "timestamp": "08:02 AM"
   },
   {
-    "title": "SITREP: US-FL",
-    "summary": "Blue Origin's New Glenn rocket set for 2027 launch after Florida incident.",
-    "emojis": "🚀💥",
-    "lat": 25.76,
-    "lng": -80.19,
-    "location": "US-FL",
+    "title": "SITREP: LEBANON",
+    "summary": "Lebanese tensions rise as Hezbollah threatens expansion, Israeli strikes hit southern Lebanon.",
+    "emojis": "✈️💥⚡",
+    "lat": 33.8,
+    "lng": 35.8,
+    "location": "LEBANON",
     "actors": [
-      "Blue Origin",
-      "New Glenn rocket"
+      "Hezbollah",
+      "Israeli"
+    ],
+    "source_count": 2,
+    "timestamp": "08:02 AM"
+  },
+  {
+    "title": "SITREP: US-TX",
+    "summary": "Tesla shareholders meet in Austin for Musk’s SpaceX merger update.",
+    "emojis": "",
+    "lat": 30.26,
+    "lng": -97.74,
+    "location": "US-TX",
+    "actors": [
+      "Tesla shareholders",
+      "Musk"
     ],
     "source_count": 1,
     "timestamp": "08:02 AM"
   },
   {
     "title": "SITREP: US-DC",
-    "summary": "Tensions rise as Tom Cotton distances from Trump.",
-    "emojis": "⚡",
+    "summary": "Nvidia's Huang faces criticism after tough Capitol Hill week.",
+    "emojis": "",
     "lat": 38.9,
     "lng": -77.03,
     "location": "US-DC",
     "actors": [
-      "Tom Cotton",
-      "Trump"
+      "Jensen Huang"
     ],
     "source_count": 1,
     "timestamp": "08:02 AM"
   },
   {
-    "title": "SITREP: GAZA",
-    "summary": "Hamas and Palestinian Islamic Jihad exploit Gaza hospitals for military and propaganda purposes.",
-    "emojis": "🪖",
-    "lat": 31.5,
-    "lng": 34.46,
-    "location": "GAZA",
+    "title": "SITREP: YEMEN",
+    "summary": "Air strike in Taiz, Yemen causes casualties.",
+    "emojis": "💥💀",
+    "lat": 15.5,
+    "lng": 48.5,
+    "location": "YEMEN",
     "actors": [
-      "Hamas",
-      "Palestinian Islamic Jihad"
+      "Houthi media"
     ],
     "source_count": 1,
     "timestamp": "08:02 AM"

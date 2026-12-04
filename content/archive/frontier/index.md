@@ -14,6 +14,7 @@ description: "Historical intelligence archive for Final Frontier. Explore past s
 
 | Date | Headline & Link | Core Finding |
 | :--- | :--- | :--- |
+| **Dec 04, 2026** | [SpaceX Set for Florida Launch Amid Global Battery Tech Push](/archive/frontier/2026-12-04-spacex-set-for-florida-launch) | The U.S. continues to drive advancements in the orbital economy with SpaceX set to launch from Florida, while global ... |
 | **Dec 03, 2026** | [AI Satellites Flood Earth's Orbit Amid Luxury EV Surge in India](/archive/frontier/2026-12-03-ai-satellites-flood-earths-orbit) | The U.S. plans to launch millions of AI satellites to bolster its orbital data centers, potentially crowding Earth's ... |
 | **Dec 02, 2026** | [SPACEX Satellite Constellation Gets US Approval Amid Tesla EV Sales Pressure](/archive/frontier/2026-12-02-spacex-satellite-constellation-gets-us) | The U.S. approval of SpaceX's expansive satellite constellation signals a significant shift in the orbital economy, w... |
 | **Dec 01, 2026** | [SPACEX LEADS ORBITAL RACE AS GLOBAL EV COMPETITION HEATS UP](/archive/frontier/2026-12-01-spacex-leads-orbital-race-as) | The U.S. continues to lead in the orbital economy with SpaceX set to launch a mission for a Canadian company, while g... |
