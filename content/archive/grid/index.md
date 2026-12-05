@@ -14,6 +14,7 @@ description: "Historical intelligence archive for State of the Grid. Explore pas
 
 | Date | Headline & Link | Core Finding |
 | :--- | :--- | :--- |
+| **Dec 05, 2026** | [DATA CENTER DEMAND FORECASTS CAST SHADOW OVER PJM POWER AUCTON](/archive/grid/2026-12-05-data-center-demand-forecasts-cast) | Consumer groups are lobbying FERC to delay a PJM power auction, citing concerns over data center demand forecasts. |
 | **Dec 04, 2026** | [ERCOT Grid Teeters Amid Winter Storms & Regulatory Scrutiny](/archive/grid/2026-12-04-ercot-grid-teeters-amid-winter) | Primary developments across the U.S. power grid continue to focus on regional grid operators and regulatory shifts. |
 | **Dec 03, 2026** | [CANADA, CALIFORNIA, MARYLAND & ERCA TO WEAVE DISTRIBUTED ENERGY INTO GRID](/archive/grid/2026-12-03-canada-california-maryland-erca-to) | Ontario's initiative to establish Canada's first multi-utility flexibility market and the ongoing efforts to plan for... |
 | **Dec 02, 2026** | [DUKE ENERGY INDIANA SEKS $431 MILLION RATE HIKE AS RENEWABLES SURPASS FOSSIL FUELS](/archive/grid/2026-12-02-duke-energy-indiana-seks-431) | Duke Energy Indiana's request for a $431 million rate hike for coal plants and grid upgrades signals ongoing challeng... |

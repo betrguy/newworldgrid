@@ -38,12 +38,12 @@
     <div id="map"></div>
     <div id="header">
         <h1>Predictive News</h1>
-        <div class="meta">Generated 2026-12-04 08:02 UTC | 13 active regions</div>
+        <div class="meta">Generated 2026-12-05 09:45 UTC | 15 active regions</div>
     </div>
     <div class="controls">
         <button class="btn" onclick="fitBounds()">FIT VIEW</button>
     </div>
-    <div id="event-count">13 events tracked</div>
+    <div id="event-count">15 events tracked</div>
     <div id="ticker"><div id="ticker-content"></div></div>
 
     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
@@ -51,184 +51,225 @@
         // Embedded intel data (no backend required)
         var INTEL_DATA = [
   {
-    "title": "SITREP: INDIA",
-    "summary": "Honda launches Alpha EV in India with 502 km range; Tata Motors' CV sales surge 14%.",
+    "title": "SITREP: SYRIA",
+    "summary": "Syria waits for new Israeli government; Israeli forces act in Wadi al-Raqad.",
     "emojis": "",
-    "lat": 20.5,
-    "lng": 78.9,
-    "location": "INDIA",
+    "lat": 34.8,
+    "lng": 38.9,
+    "location": "SYRIA",
     "actors": [
-      "Honda",
-      "Tata Motors"
+      "Syria",
+      "Israel"
     ],
     "source_count": 2,
-    "timestamp": "08:01 AM"
-  },
-  {
-    "title": "SITREP: US-FL",
-    "summary": "SpaceX Falcon 9 rocket set for launch from Florida, potentially causing sonic booms.",
-    "emojis": "🚀",
-    "lat": 25.76,
-    "lng": -80.19,
-    "location": "US-FL",
-    "actors": [
-      "SpaceX",
-      "Florida residents"
-    ],
-    "source_count": 2,
-    "timestamp": "08:01 AM"
-  },
-  {
-    "title": "SITREP: CHINA",
-    "summary": "Tesla deploys assisted driving upgrade in China, U.S. lawmakers push vehicle ban, China showcases military tech.",
-    "emojis": "🪖",
-    "lat": 35.8,
-    "lng": 104.1,
-    "location": "CHINA",
-    "actors": [
-      "Tesla",
-      "US lawmakers",
-      "China"
-    ],
-    "source_count": 37,
-    "timestamp": "08:01 AM"
-  },
-  {
-    "title": "SITREP: ISRAEL",
-    "summary": "Israeli politics and Hanukkah activities in Jerusalem dominate headlines.",
-    "emojis": "",
-    "lat": 31.0,
-    "lng": 35.0,
-    "location": "ISRAEL",
-    "actors": [
-      "Eisenkot",
-      "Netanyahu"
-    ],
-    "source_count": 8,
-    "timestamp": "08:01 AM"
-  },
-  {
-    "title": "SITREP: RUSSIA",
-    "summary": "Russia faces多重挑战，包括核研究中心事故、北极 LNG 发货增加及与西方的紧张关系升级。",
-    "emojis": "☢️",
-    "lat": 61.5,
-    "lng": 105.3,
-    "location": "RUSSIA",
-    "actors": [
-      "Russia",
-      "Western countries"
-    ],
-    "source_count": 14,
-    "timestamp": "08:01 AM"
-  },
-  {
-    "title": "SITREP: UKRAINE",
-    "summary": "Ongoing Russia-Ukraine conflict reported by multiple sources.",
-    "emojis": "⚔️",
-    "lat": 48.3,
-    "lng": 31.1,
-    "location": "UKRAINE",
-    "actors": [
-      "Russia",
-      "Ukraine"
-    ],
-    "source_count": 4,
-    "timestamp": "08:02 AM"
+    "timestamp": "09:44 AM"
   },
   {
     "title": "SITREP: IRAN",
-    "summary": "Iran reports 3 tankers hit mines in Strait of Hormuz; Israel considers strike.",
-    "emojis": "💥",
+    "summary": "Iran accuses US-Israel of Hormuz disruption; seeks Lebanon war end; clashes with Azerbaijan.",
+    "emojis": "⚔️",
     "lat": 32.4,
     "lng": 53.6,
     "location": "IRAN",
     "actors": [
       "Iran",
-      "Israel"
+      "US",
+      "Israel",
+      "Azerbaijan"
     ],
     "source_count": 31,
-    "timestamp": "08:02 AM"
+    "timestamp": "09:44 AM"
   },
   {
-    "title": "SITREP: GERMANY",
-    "summary": "Germany sees 78% rise in EV registrations, BEV share at 38%, considering new vehicle tax.",
-    "emojis": "",
-    "lat": 51.1,
-    "lng": 10.4,
-    "location": "GERMANY",
+    "title": "SITREP: ISRAEL",
+    "summary": "UN, Hezbollah, Saudi Arabia, and others react to Israel amid protests, missile threats, and internal issues.",
+    "emojis": "🚀⚔️",
+    "lat": 31.0,
+    "lng": 35.0,
+    "location": "ISRAEL",
     "actors": [
-      "Germany"
-    ],
-    "source_count": 2,
-    "timestamp": "08:02 AM"
-  },
-  {
-    "title": "SITREP: UK",
-    "summary": "UK sees record EV registrations; Audi chief cuts targets; nuclear project progresses.",
-    "emojis": "☢️",
-    "lat": 55.3,
-    "lng": -3.4,
-    "location": "UK",
-    "actors": [
-      "Audi UK",
-      "UK government"
-    ],
-    "source_count": 4,
-    "timestamp": "08:02 AM"
-  },
-  {
-    "title": "SITREP: LEBANON",
-    "summary": "Lebanese tensions rise as Hezbollah threatens expansion, Israeli strikes hit southern Lebanon.",
-    "emojis": "✈️💥⚡",
-    "lat": 33.8,
-    "lng": 35.8,
-    "location": "LEBANON",
-    "actors": [
+      "UN",
       "Hezbollah",
-      "Israeli"
+      "Saudi Arabia",
+      "Israel"
     ],
-    "source_count": 2,
-    "timestamp": "08:02 AM"
+    "source_count": 27,
+    "timestamp": "09:44 AM"
+  },
+  {
+    "title": "SITREP: CHINA",
+    "summary": "Widespread grief/anger over chef killing; Tesla FSD offer; China's naval interest; Africa trade opportunities; Kim Jong-un visit; cyber attacks; space probe samples; missile intercept test.",
+    "emojis": "🚢⚔️🚀",
+    "lat": 35.8,
+    "lng": 104.1,
+    "location": "CHINA",
+    "actors": [
+      "Chinese chef",
+      "Tesla",
+      "China",
+      "Gabonese president",
+      "Kim Jong-un",
+      "US",
+      "China"
+    ],
+    "source_count": 27,
+    "timestamp": "09:44 AM"
+  },
+  {
+    "title": "SITREP: UKRAINE",
+    "summary": "Ukraine, US, Europe ready for peace talks; Russia agrees to ceasefire; over 600,000 Russian troops reported killed.",
+    "emojis": "🪖⚔️💀",
+    "lat": 48.3,
+    "lng": 31.1,
+    "location": "UKRAINE",
+    "actors": [
+      "Ukraine",
+      "Russia",
+      "US",
+      "Europe"
+    ],
+    "source_count": 23,
+    "timestamp": "09:44 AM"
+  },
+  {
+    "title": "SITREP: US-CA",
+    "summary": "Early-morning California rocket launch expected to cause sonic boom.",
+    "emojis": "🚀",
+    "lat": 34.05,
+    "lng": -118.24,
+    "location": "US-CA",
+    "actors": [
+      "Ventura County Star",
+      "California"
+    ],
+    "source_count": 1,
+    "timestamp": "09:44 AM"
+  },
+  {
+    "title": "SITREP: RUSSIA",
+    "summary": "MI6 chief accuses Russia of sabotage, assassinations, cyber-attacks; China may alter Russia's European strategy.",
+    "emojis": "⚔️",
+    "lat": 61.5,
+    "lng": 105.3,
+    "location": "RUSSIA",
+    "actors": [
+      "MI6 chief",
+      "Russia",
+      "China"
+    ],
+    "source_count": 7,
+    "timestamp": "09:44 AM"
   },
   {
     "title": "SITREP: US-TX",
-    "summary": "Tesla shareholders meet in Austin for Musk’s SpaceX merger update.",
+    "summary": "Trump's border wall threatens access to a site memorializing a Texas massacre.",
     "emojis": "",
     "lat": 30.26,
     "lng": -97.74,
     "location": "US-TX",
     "actors": [
-      "Tesla shareholders",
-      "Musk"
+      "Trump",
+      "Families"
     ],
     "source_count": 1,
-    "timestamp": "08:02 AM"
+    "timestamp": "09:44 AM"
   },
   {
     "title": "SITREP: US-DC",
-    "summary": "Nvidia's Huang faces criticism after tough Capitol Hill week.",
+    "summary": "25 states compete for U.S. Space Academy, Congress authorization needed.",
     "emojis": "",
     "lat": 38.9,
     "lng": -77.03,
     "location": "US-DC",
     "actors": [
-      "Jensen Huang"
+      "25 states",
+      "Congress"
     ],
     "source_count": 1,
-    "timestamp": "08:02 AM"
+    "timestamp": "09:44 AM"
   },
   {
     "title": "SITREP: YEMEN",
-    "summary": "Air strike in Taiz, Yemen causes casualties.",
-    "emojis": "💥💀",
+    "summary": "Houthi rebels attack Saudi Red Sea island port.",
+    "emojis": "💥⚔️",
     "lat": 15.5,
     "lng": 48.5,
     "location": "YEMEN",
     "actors": [
-      "Houthi media"
+      "Houthi rebels",
+      "Saudi Arabia"
     ],
     "source_count": 1,
-    "timestamp": "08:02 AM"
+    "timestamp": "09:44 AM"
+  },
+  {
+    "title": "SITREP: US-NY",
+    "summary": "NYC theater community opposes harsh immigration courts, honoring a slain Chinese chef.",
+    "emojis": "",
+    "lat": 40.71,
+    "lng": -74.0,
+    "location": "US-NY",
+    "actors": [
+      "NYC theater community",
+      "WAI WAH CHIN"
+    ],
+    "source_count": 2,
+    "timestamp": "09:44 AM"
+  },
+  {
+    "title": "SITREP: FRANCE",
+    "summary": "France supports Tesla's assisted driving tech in EU.",
+    "emojis": "",
+    "lat": 46.2,
+    "lng": 2.2,
+    "location": "FRANCE",
+    "actors": [
+      "France",
+      "Tesla"
+    ],
+    "source_count": 1,
+    "timestamp": "09:44 AM"
+  },
+  {
+    "title": "SITREP: PAKISTAN",
+    "summary": "Militants kill 5, seize Australian and South African hostages in Pakistan mine attack.",
+    "emojis": "⚔️💀",
+    "lat": 30.3,
+    "lng": 69.3,
+    "location": "PAKISTAN",
+    "actors": [
+      "Militants",
+      "Pakistan"
+    ],
+    "source_count": 1,
+    "timestamp": "09:44 AM"
+  },
+  {
+    "title": "SITREP: INDIA",
+    "summary": "DHL launches India-wide EV and battery logistics network.",
+    "emojis": "",
+    "lat": 20.5,
+    "lng": 78.9,
+    "location": "INDIA",
+    "actors": [
+      "DHL"
+    ],
+    "source_count": 1,
+    "timestamp": "09:45 AM"
+  },
+  {
+    "title": "SITREP: GAZA",
+    "summary": "Israeli drones use Gaza's desperation for weapons.",
+    "emojis": "✈️💣",
+    "lat": 31.5,
+    "lng": 34.46,
+    "location": "GAZA",
+    "actors": [
+      "Israel",
+      "Gaza"
+    ],
+    "source_count": 1,
+    "timestamp": "09:45 AM"
   }
 ];
 

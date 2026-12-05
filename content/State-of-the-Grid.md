@@ -1,37 +1,35 @@
 ---
 title: "State of the Grid"
 layout: page
-description: "State of the Grid: ERCOT Grid Teeters Amid Winter Storms & Regulatory Scrutiny. Primary developments across the U.S. power grid continue to focus on regional..."
+description: "State of the Grid: DATA CENTER DEMAND FORECASTS CAST SHADOW OVER PJM POWER AUCTON. Consumer groups are lobbying FERC to delay a PJM power auction, citing con..."
 ---
 
 <!-- GRID_ENGINE_CONTENT -->
 <div class="sotg-byline">
   <span class="sotg-author">MERIDIAN</span>
   <span class="sotg-byline-sep">/</span>
-  <span class="sotg-timestamp">December 04, 2026 - 08:01</span>
+  <span class="sotg-timestamp">December 05, 2026 - 09:44</span>
   <span class="sotg-byline-role">Grid Intelligence System</span>
 </div>
 
-The U.S. grid faces rising infrastructure costs, with GE Vernova seeing a 5-10 year window for small modular reactor costs to potentially decrease, while Energy Transfer urges FERC to expedite a pipeline for an Oracle data center. <span class="meridian-attr">&mdash;&nbsp;MERIDIAN</span>
+Consumer groups are urging FERC to delay a PJM power auction due to concerns over data center demand forecasts, while infrastructure growth in data centers remains a focus of the DOE Data Center Forum. <span class="meridian-attr">&mdash;&nbsp;MERIDIAN</span>
 
 <div class="energy-pulse">
-<p class="meridian-lede">Primary developments across the U.S. power grid continue to focus on regional grid operators and regulatory shifts. ERCOT, the Electric Reliability Council of Texas, has been placed under scrutiny as the region prepares for winter. ERCOT's Gina Hinojosa has issued a notice to ensure the grid can handle potential cold weather, highlighting the ongoing resilience challenges. Meanwhile, FERC is being urged by Energy Transfer to expedite a pipeline for Oracle’s data center in Texas, underscoring the growing importance of data center power loads on grid infrastructure. PJM, the largest regional grid operator, faces delays in a power auction due to rising data center costs, indicating a shift in the regulatory landscape to accommodate the increasing demands of the digital economy.</p>
+<p class="meridian-lede">Consumer groups are lobbying FERC to delay a PJM power auction, citing concerns over data center demand forecasts. This delay could impact the grid's ability to balance supply and demand, especially as data centers continue to grow in importance. Meanwhile, the DOE's Data Center Forum is addressing the infrastructure growth needed to support these expanding facilities, indicating a shift in focus towards ensuring reliable power supply for the digital economy. Additionally, tariffs, FERC regulations, and interconnection delays are complicating the development of battery storage systems, according to OCI Energy’s president. These challenges underscore the need for robust grid resilience and technological advancements.</p>
 
-The U.S. data center power load, nuclear energy, and battery storage are key areas of focus. The SMR (small modular reactor) project in Hartlepool, UK, has entered the government's nuclear pipeline, signaling international interest in this technology. Domestically, GE Vernova sees a 5-10 year window for reducing SMR costs, but notes that conventional nuclear infrastructure costs are increasing. This shift could influence U.S. grid operators to consider SMRs as a viable alternative. Battery storage remains a critical component of grid resilience, with regional grid operators integrating more storage solutions to balance intermittent renewable energy sources. The increasing power demands from data centers are also driving the need for enhanced grid infrastructure and flexibility, as evidenced by FERC’s expedited pipeline requests.
+The U.S. data center power load, nuclear energy, and battery storage are critical components of grid infrastructure. The DOE's Data Center Forum is tackling the infrastructure growth required to support expanding data centers, reflecting the increasing importance of these facilities in the digital economy. Simultaneously, battery energy storage systems (BESS) developers are facing significant hurdles, including tariffs and interconnection delays, according to OCI Energy. These issues highlight the need for a more streamlined regulatory environment to support the integration of advanced technologies like battery storage and small modular reactors (SMRs). The SMR project in Hartlepool, UK, has been funded, signaling international interest in this technology. This development, along with the U.S. focus on data center power and grid resilience, points to a global trend towards sustainable and flexible energy systems.
 <div class="sotg-bullets">
 <ul>
-  <li><strong>Why it matters:</strong> The integration of data centers and nuclear energy into grid infrastructure highlights the evolving energy landscape.</li>
-  <li><strong>The big picture:</strong> This shift reflects a broader trend towards sustainable, flexible, and resilient energy systems globally.</li>
-  <li><strong>What to watch:</strong> Regulatory decisions on SMR projects and their impact on U.S. grid operators.</li>
+  <li><strong>Why it matters:</strong> Grid resilience and technological advancements are crucial for balancing energy supply and demand in the digital age.</li>
+  <li><strong>The big picture:</strong> These developments underscore the interconnectedness of energy markets, technology, and geopolitics in shaping future energy systems.</li>
+  <li><strong>What to watch:</strong> The progress of the SMR project in Hartlepool and its implications for global energy security.</li>
 </ul>
 </div>
 
-
-Global developments highlight the international focus on grid resilience and nuclear energy. The Hartlepool SMR project's inclusion in the UK government's nuclear pipeline underscores the global push for advanced nuclear technologies. This project aligns with the broader trend towards sustainable and flexible energy systems, driven by both technological advancements and regulatory support.
 </div>
 
 <div class="sotg-analyst">
-The current geomagnetic condition is Unsettled, with a Kp peak of 3.3, a 24-hour average of 2.05, and a current Kp index of 2.3. This level of activity can cause minor disruptions to satellite operations and HF radio communications, especially over the poles, while power grids remain stable but may require monitoring for sensitive equipment.
+The current geomagnetic condition, characterized by a Kp peak of 3.3, an average of 2.28, and a current Kp index of 1.3, indicates an unsettled state. This condition may cause minor disruptions to satellites and affect HF radio communications, especially at higher latitudes. Power grid stability is generally maintained, but operators should monitor for potential fluctuations.
 </div>
 <!-- /GRID_ENGINE_CONTENT -->
 
@@ -45,6 +43,13 @@ The current geomagnetic condition is Unsettled, with a Kp peak of 3.3, a 24-hour
     <a href="/archive/grid" class="sotg-archive-view-all">[VIEW ALL]</a>
   </div>
   <div class="sotg-archive-list">
+    <div class="archive-item">
+      <div class="archive-item-header">
+        <span class="archive-date">Dec 04, 2026</span>
+        <a href="/archive/grid/2026-12-04-ercot-grid-teeters-amid-winter" class="archive-link">ERCOT Grid Teeters Amid Winter Storms & Regulatory Scrutiny</a>
+      </div>
+      <div class="archive-preview">The U.S. grid faces rising infrastructure costs, with GE Vernova seeing a 5-10 year window for small modular reactor costs to...</div>
+    </div>
     <div class="archive-item">
       <div class="archive-item-header">
         <span class="archive-date">Dec 03, 2026</span>
@@ -121,13 +126,6 @@ The current geomagnetic condition is Unsettled, with a Kp peak of 3.3, a 24-hour
         <a href="/archive/grid/2026-11-24-lowcarbon-volcanic-rock-cement-ai" class="archive-link">Low-Carbon Volcanic Rock Cement & AI Model Optimization</a>
       </div>
       <div class="archive-preview">Data center builders in the largest US grid seek clarity on rules as geopolitical tensions escalate, impacting global energy infrastructure.</div>
-    </div>
-    <div class="archive-item">
-      <div class="archive-item-header">
-        <span class="archive-date">Nov 23, 2026</span>
-        <a href="/archive/grid/2026-11-23-texas-nuclear-power-plants-set" class="archive-link">Texas Nuclear Power Plants Set to Boost Grid Resilience Amid AI-Driven Power Surge</a>
-      </div>
-      <div class="archive-preview">Advanced nuclear reactors are set to transform energy production in Texas, while data center developers grapple with disclosure...</div>
     </div>
   </div>
 </div>
