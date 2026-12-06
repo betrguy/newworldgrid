@@ -14,6 +14,7 @@ description: "Historical intelligence archive for Final Frontier. Explore past s
 
 | Date | Headline & Link | Core Finding |
 | :--- | :--- | :--- |
+| **Dec 06, 2026** | [STARSHIP SOARS AS TESLA'S CHINA SALES PLUMMET](/archive/frontier/2026-12-06-starship-soars-as-teslas-china) | The successful static fire test of SpaceX's Starship upper stage and the ongoing preparations for Flight 17 Booster i... |
 | **Dec 05, 2026** | [NASA Contractor Faces Jail Time Amid Lunar Lander Heist & Global Space Race](/archive/frontier/2026-12-05-nasa-contractor-faces-jail-time) | As the U.S. navigates the complexities of the orbital economy, with a former NASA contractor facing jail time for ste... |
 | **Dec 04, 2026** | [SpaceX Set for Florida Launch Amid Global Battery Tech Push](/archive/frontier/2026-12-04-spacex-set-for-florida-launch) | The U.S. continues to drive advancements in the orbital economy with SpaceX set to launch from Florida, while global ... |
 | **Dec 03, 2026** | [AI Satellites Flood Earth's Orbit Amid Luxury EV Surge in India](/archive/frontier/2026-12-03-ai-satellites-flood-earths-orbit) | The U.S. plans to launch millions of AI satellites to bolster its orbital data centers, potentially crowding Earth's ... |

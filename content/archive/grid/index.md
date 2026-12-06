@@ -14,6 +14,7 @@ description: "Historical intelligence archive for State of the Grid. Explore pas
 
 | Date | Headline & Link | Core Finding |
 | :--- | :--- | :--- |
+| **Dec 06, 2026** | [MISO, PJM Push for Long-Term Contracts Amid FERC, DOE Pressure](/archive/grid/2026-12-06-miso-pjm-push-for-longterm) | Primary developments across the U.S. power grid continue to highlight the interplay between regional grid operators a... |
 | **Dec 05, 2026** | [DATA CENTER DEMAND FORECASTS CAST SHADOW OVER PJM POWER AUCTON](/archive/grid/2026-12-05-data-center-demand-forecasts-cast) | Consumer groups are lobbying FERC to delay a PJM power auction, citing concerns over data center demand forecasts. |
 | **Dec 04, 2026** | [ERCOT Grid Teeters Amid Winter Storms & Regulatory Scrutiny](/archive/grid/2026-12-04-ercot-grid-teeters-amid-winter) | Primary developments across the U.S. power grid continue to focus on regional grid operators and regulatory shifts. |
 | **Dec 03, 2026** | [CANADA, CALIFORNIA, MARYLAND & ERCA TO WEAVE DISTRIBUTED ENERGY INTO GRID](/archive/grid/2026-12-03-canada-california-maryland-erca-to) | Ontario's initiative to establish Canada's first multi-utility flexibility market and the ongoing efforts to plan for... |

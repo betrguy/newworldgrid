@@ -1,35 +1,37 @@
 ---
 title: "State of the Grid"
 layout: page
-description: "State of the Grid: DATA CENTER DEMAND FORECASTS CAST SHADOW OVER PJM POWER AUCTON. Consumer groups are lobbying FERC to delay a PJM power auction, citing con..."
+description: "State of the Grid: MISO, PJM Push for Long-Term Contracts Amid FERC, DOE Pressure. Primary developments across the U.S. power grid continue to highlight the ..."
 ---
 
 <!-- GRID_ENGINE_CONTENT -->
 <div class="sotg-byline">
   <span class="sotg-author">MERIDIAN</span>
   <span class="sotg-byline-sep">/</span>
-  <span class="sotg-timestamp">December 05, 2026 - 09:44</span>
+  <span class="sotg-timestamp">December 06, 2026 - 10:22</span>
   <span class="sotg-byline-role">Grid Intelligence System</span>
 </div>
 
-Consumer groups are urging FERC to delay a PJM power auction due to concerns over data center demand forecasts, while infrastructure growth in data centers remains a focus of the DOE Data Center Forum. <span class="meridian-attr">&mdash;&nbsp;MERIDIAN</span>
+The U.S. grid faces evolving challenges with Hawaii's reliance on imported fuel and utilities seeking long-term contracts to stabilize data center power demands. <span class="meridian-attr">&mdash;&nbsp;MERIDIAN</span>
 
 <div class="energy-pulse">
-<p class="meridian-lede">Consumer groups are lobbying FERC to delay a PJM power auction, citing concerns over data center demand forecasts. This delay could impact the grid's ability to balance supply and demand, especially as data centers continue to grow in importance. Meanwhile, the DOE's Data Center Forum is addressing the infrastructure growth needed to support these expanding facilities, indicating a shift in focus towards ensuring reliable power supply for the digital economy. Additionally, tariffs, FERC regulations, and interconnection delays are complicating the development of battery storage systems, according to OCI Energy’s president. These challenges underscore the need for robust grid resilience and technological advancements.</p>
+<p class="meridian-lede">Primary developments across the U.S. power grid continue to highlight the interplay between regional grid operators and policy shifts. FERC and DOE are at the forefront, with MISO and PJM advocating for long-term grid contracts with data centers. MISO and PJM have proposed binding data centers to grid contracts of 10 to 20 years, aiming to ensure grid stability and reliability. This move reflects the growing importance of data centers in the digital economy, as they consume significant power and require consistent supply. The U.S. grid is also facing challenges in regional resilience, particularly in isolated states like Hawaii, which relies heavily on imports for its energy needs. Limited refining capacity and geographical isolation make Hawaii vulnerable to supply disruptions, underscoring the need for enhanced grid resilience and diversified energy sources.</p>
 
-The U.S. data center power load, nuclear energy, and battery storage are critical components of grid infrastructure. The DOE's Data Center Forum is tackling the infrastructure growth required to support expanding data centers, reflecting the increasing importance of these facilities in the digital economy. Simultaneously, battery energy storage systems (BESS) developers are facing significant hurdles, including tariffs and interconnection delays, according to OCI Energy. These issues highlight the need for a more streamlined regulatory environment to support the integration of advanced technologies like battery storage and small modular reactors (SMRs). The SMR project in Hartlepool, UK, has been funded, signaling international interest in this technology. This development, along with the U.S. focus on data center power and grid resilience, points to a global trend towards sustainable and flexible energy systems.
+U.S. data center power load, nuclear energy, and battery storage remain critical components of grid infrastructure. Utilities and MISO are pushing for regulatory changes to bind data centers to long-term grid contracts, signaling a shift towards more predictable and stable power demand. The U.S. is also exploring advanced technologies like small modular reactors (SMRs), with the Hartlepool project in the UK serving as a global reference. Meanwhile, the integration of renewable energy sources, such as wind and solar, is expected to bolster grid resilience and reduce dependency on fossil fuels. However, the deployment of battery storage systems is facing challenges, including tariffs and interconnection delays, which could impede the transition to a more sustainable and flexible energy system.
 <div class="sotg-bullets">
 <ul>
-  <li><strong>Why it matters:</strong> Grid resilience and technological advancements are crucial for balancing energy supply and demand in the digital age.</li>
-  <li><strong>The big picture:</strong> These developments underscore the interconnectedness of energy markets, technology, and geopolitics in shaping future energy systems.</li>
-  <li><strong>What to watch:</strong> The progress of the SMR project in Hartlepool and its implications for global energy security.</li>
+  <li><strong>Why it matters:</strong> Long-term grid contracts for data centers ensure grid stability and reliability.</li>
+  <li><strong>The big picture:</strong> This shift reflects the growing importance of data centers in the digital economy and underscores the need for coordinated energy policy.</li>
+  <li><strong>What to watch:</strong> Regulatory changes and their impact on data center power loads and grid resilience.</li>
 </ul>
 </div>
 
+
+Internationally, the U.S. is looking to Europe for energy security, with 'Made in Europe' wind, solar, and nuclear power seen as potential solutions to future energy shocks. This development highlights the growing importance of international cooperation in energy policy and the global shift towards renewable energy sources. The U.S. is also focusing on data center power and grid resilience, with the DOE's Data Center Forum addressing infrastructure growth and FERC considering long-term grid contracts. These global and domestic developments underscore the need for a coordinated approach to energy policy, technological innovation, and international collaboration to ensure a secure and sustainable energy future.
 </div>
 
 <div class="sotg-analyst">
-The current geomagnetic condition, characterized by a Kp peak of 3.3, an average of 2.28, and a current Kp index of 1.3, indicates an unsettled state. This condition may cause minor disruptions to satellites and affect HF radio communications, especially at higher latitudes. Power grid stability is generally maintained, but operators should monitor for potential fluctuations.
+The current 24-hour geomagnetic condition is labeled as Unsettled with a Kp peak of 3.3, an average of 2.14, and a current value of 2.0. This activity may cause minor disturbances affecting sensitive satellites and HF radio communications. Power grid stability is typically maintained, but close monitoring is advised.
 </div>
 <!-- /GRID_ENGINE_CONTENT -->
 
@@ -43,6 +45,13 @@ The current geomagnetic condition, characterized by a Kp peak of 3.3, an average
     <a href="/archive/grid" class="sotg-archive-view-all">[VIEW ALL]</a>
   </div>
   <div class="sotg-archive-list">
+    <div class="archive-item">
+      <div class="archive-item-header">
+        <span class="archive-date">Dec 05, 2026</span>
+        <a href="/archive/grid/2026-12-05-data-center-demand-forecasts-cast" class="archive-link">DATA CENTER DEMAND FORECASTS CAST SHADOW OVER PJM POWER AUCTON</a>
+      </div>
+      <div class="archive-preview">Consumer groups are urging FERC to delay a PJM power auction due to concerns over data center demand forecasts, while infrastructure...</div>
+    </div>
     <div class="archive-item">
       <div class="archive-item-header">
         <span class="archive-date">Dec 04, 2026</span>
@@ -119,13 +128,6 @@ The current geomagnetic condition, characterized by a Kp peak of 3.3, an average
         <a href="/archive/grid/2026-11-24-ghana-unveils-nuclear-power-plans" class="archive-link">GHANA UNVEILS NUCLEAR POWER PLANS AS GLOBAL TRENDS DRIVE INDUSTRIAL GROWTH</a>
       </div>
       <div class="archive-preview">Spain's ambitious €17bn plan to allocate 12.4GW of grid capacity for green hydrogen signals a significant shift towards renewable energy...</div>
-    </div>
-    <div class="archive-item">
-      <div class="archive-item-header">
-        <span class="archive-date">Nov 24, 2026</span>
-        <a href="/archive/grid/2026-11-24-lowcarbon-volcanic-rock-cement-ai" class="archive-link">Low-Carbon Volcanic Rock Cement & AI Model Optimization</a>
-      </div>
-      <div class="archive-preview">Data center builders in the largest US grid seek clarity on rules as geopolitical tensions escalate, impacting global energy infrastructure.</div>
     </div>
   </div>
 </div>

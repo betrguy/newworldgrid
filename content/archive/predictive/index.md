@@ -14,6 +14,7 @@ description: "Historical intelligence archive for Predictive News. Explore past 
 
 | Date | Headline & Link | Core Finding |
 | :--- | :--- | :--- |
+| **Dec 06, 2026** | [RUSSIA UNLEASHES AERIAL WARFARE IN UKRAINE, ZELENSKY URGES US STRATEGY SHIFT](/archive/predictive/2026-12-06-russia-unleashes-aerial-warfare-in) | Russian airstrikes in Ukraine injure 24, as Zelensky presses the US for altered military strategy. |
 | **Dec 05, 2026** | [IRAN'S TENSIONS WITH US & ISRAEL REACH CRITICAL POINT](/archive/predictive/2026-12-05-irans-tensions-with-us-israel) | Iran's escalating tensions with the US and Israel, coupled with internal conflicts and regional alliances, represent ... |
 | **Dec 04, 2026** | [Strait of Hormuz Flow Discrepancies & Sovereign Energy Flows](/archive/predictive/2026-12-04-strait-of-hormuz-flow-discrepancies) | China's push for autonomous driving technology and the U.S. legislative efforts to ban vehicles, reflecting a strateg... |
 | **Dec 03, 2026** | [US-Iran Tensions Escalate Amid Drone Downing & Sanctions](/archive/predictive/2026-12-03-usiran-tensions-escalate-amid-drone) | Iran's Student Day celebrations and drone downing underscore growing tensions with the U.S. amid ongoing sanctions. |

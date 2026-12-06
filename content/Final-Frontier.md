@@ -1,37 +1,35 @@
 ---
 title: "Final Frontier"
 layout: page
-description: "Final Frontier: NASA Contractor Faces Jail Time Amid Lunar Lander Heist & Global Space Race. As the U.S. navigates the complexities of the orbital economy, w..."
+description: "Final Frontier: STARSHIP SOARS AS TESLA'S CHINA SALES PLUMMET. The successful static fire test of SpaceX's Starship upper stage and the ongoing preparations ..."
 ---
 
 <!-- ARC_BYLINE -->
 <div class="sotg-byline">
   <span class="sotg-author">ARC</span>
   <span class="sotg-byline-sep">/</span>
-  <span class="sotg-timestamp">December 05, 2026 - 09:46</span>
+  <span class="sotg-timestamp">December 06, 2026 - 10:26</span>
   <span class="sotg-byline-role">Final Frontier Intelligence</span>
 </div>
 <!-- /ARC_BYLINE -->
 
-As the U.S. navigates the complexities of the orbital economy, with a former NASA contractor facing jail time for stealing a lunar lander wheel and listing it on Facebook Marketplace, the nation finds itself in a competitive race with global powers, paralleling the EV market where BMW's impressive range surpasses Tesla and BYD. <span class="meridian-attr">&mdash;&nbsp;ARC</span>
+The successful static fire test of SpaceX's Starship upper stage and the ongoing preparations for Flight 17 Booster in Florida contrast with Tesla's slightly declining EV sales in China, highlighting the evolving dynamics in the U.S. and global orbital and electric vehicle industries. <span class="meridian-attr">&mdash;&nbsp;ARC</span>
 
 <!-- FRONTIER_ENGINE_START -->
 
-### The High Ground
+### **The High Ground**
 
-SpaceX is launching another Falcon 9 rocket from Florida, continuing its busy schedule. Internationally, China and Europe are also maintaining their space activities with launches.
+SpaceX has completed a static fire test for the Starship upper stage and is preparing Flight 17 Booster for a move to Florida. MDA has also launched the first satellites for the CHORUS radar constellation into orbit.
 
 ### **The EV Race**
 
-BMW has surpassed Tesla and BYD in an electric vehicle range test, achieving a 414-mile range with its latest model. This advancement highlights BMW's growing competitiveness in long-distance electric vehicles. Additionally, Tesla China has extended its FSD transfer offer until March 2027, indicating a continued focus on retaining and expanding its customer base through advanced technology.
+Tesla's November China-made EV sales dropped 1.1% year on year, indicating a competitive challenge. Meanwhile, Tesla's assisted driving technology, FSD, is available for transfer in China at 64,000 Yuan. Musk envisions unsupervised Tesla FSD worldwide by 2027, with China starting the rollout and the EU considering a decision on December 15.
 
 *What follows is purely a thought experiment.*
 
-Imagine a future where SpaceX's Starship is not just a cargo transporter but a key player in a new economic frontier: orbital construction. The company has innovated a lightweight, self-replicating nanomaterial capable of building space habitats. However, this material has a unique property—it can also harvest solar energy more efficiently than any known material on Earth. This technology, combined with Starship's frequent launches, enables a new space-based energy sector.
+Imagine it's 2036, and MDA has successfully launched the CHORUS radar constellation, a network of satellites designed for advanced weather and surveillance. These satellites, equipped with cutting-edge L-band radars, are not just tools for military or civilian use. They also serve as a crucial node in a new kind of space-based internet. Suddenly, SpaceX's Starship, now fully operational, isn't just a launch vehicle; it's a satellite deployment platform. The combination of MDA's CHORUS constellation and SpaceX's Starship creates a unique situation.
 
-The surprising second-order effect is that Earth's energy markets are upended. Countries like China and the U.S. are forced to reassess their investments in terrestrial solar and nuclear power. The value of companies like Tesla and BYD, which have been leading the ground-based EV revolution, suddenly faces a new challenge. While they continue to dominate the Earth's surface, their relevance in the broader energy landscape is being redefined.
-
-Meanwhile, nations with limited resources but vast space programs, like Japan, see their strategic position bolstered. They can now support large-scale space operations without the same terrestrial costs, creating a new balance of power in space. This shift not only changes the economics of energy but also the geopolitics of space, making the 0.1% of companies and nations that can afford and access these new technologies the new elite players in the orbital economy.
+In a surprising twist, the European Union, seeking to maintain its digital sovereignty, enacts a law requiring all internet traffic to be routed through EU-owned satellites. This law, passed on December 15, 2026, forces companies like SpaceX to lease Starship slots to EU operators. The result is a new economic dynamic: a small but significant portion of Starship’s capacity is dedicated to EU traffic, reducing its availability for commercial and military customers elsewhere. This 0.1% shift in capacity allocation has profound implications. It not only affects SpaceX’s revenue but also shifts the balance of power in the space economy, potentially altering global internet infrastructure and dependency.
 
 <!-- /FRONTIER_ENGINE_END -->
 
@@ -45,6 +43,13 @@ Meanwhile, nations with limited resources but vast space programs, like Japan, s
     <a href="/archive/frontier" class="sotg-archive-view-all">[VIEW ALL]</a>
   </div>
   <div class="sotg-archive-list">
+    <div class="archive-item">
+      <div class="archive-item-header">
+        <span class="archive-date">Dec 05, 2026</span>
+        <a href="/archive/frontier/2026-12-05-nasa-contractor-faces-jail-time" class="archive-link">NASA Contractor Faces Jail Time Amid Lunar Lander Heist & Global Space Race</a>
+      </div>
+      <div class="archive-preview">As the U.S. navigates the complexities of the orbital economy, with a former NASA contractor facing jail time for stealing a lunar...</div>
+    </div>
     <div class="archive-item">
       <div class="archive-item-header">
         <span class="archive-date">Dec 04, 2026</span>
@@ -121,13 +126,6 @@ Meanwhile, nations with limited resources but vast space programs, like Japan, s
         <a href="/archive/frontier/2026-11-24-us-leads-orbital-push-amid" class="archive-link">US Leads Orbital Push Amid Tesla Sales Woes</a>
       </div>
       <div class="archive-preview">The U.S. continues to push the boundaries of the final frontier with SpaceX's Vandenberg launch, while Tesla China faces retail sales...</div>
-    </div>
-    <div class="archive-item">
-      <div class="archive-item-header">
-        <span class="archive-date">Nov 24, 2026</span>
-        <a href="/archive/frontier/2026-11-24-lowcarbon-volcanic-rock-cement-ai" class="archive-link">Low-Carbon Volcanic Rock Cement & AI Model Optimization</a>
-      </div>
-      <div class="archive-preview">European rocket launches satellites while Volkswagen and Elli roll out vehicle-to-grid charging, signaling advancements in both orbital...</div>
     </div>
   </div>
 </div>

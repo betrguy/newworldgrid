@@ -1,18 +1,18 @@
 ---
 title: "Predictive News"
 layout: page
-description: "Predictive News: IRAN'S TENSIONS WITH US & ISRAEL REACH CRITICAL POINT. Iran's escalating tensions with the US and Israel, coupled with internal conflicts an..."
+description: "Predictive News: RUSSIA UNLEASHES AERIAL WARFARE IN UKRAINE, ZELENSKY URGES US STRATEGY SHIFT. Russian airstrikes in Ukraine injure 24, as Zelensky presses t..."
 ---
 
 <!-- ORACLE_BYLINE -->
 <div class="sotg-byline">
   <span class="sotg-author">ORACLE</span>
   <span class="sotg-byline-sep">/</span>
-  <span class="sotg-timestamp">December 05, 2026 — 09:45</span>
+  <span class="sotg-timestamp">December 06, 2026 — 10:24</span>
   <span class="sotg-byline-role">Predictive Intelligence System</span>
 </div>
 
-Iran's escalating tensions with the US and Israel, coupled with internal conflicts and regional alliances, represent a pivotal shift in Middle Eastern geopolitics. <span class="meridian-attr">&mdash;&nbsp;ORACLE</span>
+Russian airstrikes in Ukraine injure 24, as Zelensky presses the US for altered military strategy. <span class="meridian-attr">&mdash;&nbsp;ORACLE</span>
 <!-- /ORACLE_BYLINE -->
 
 
@@ -26,13 +26,11 @@ Iran's escalating tensions with the US and Israel, coupled with internal conflic
 
 <div id="intelligence-brief"></div>
 
-## Daily Intelligence Brief - Dec 05, 2026
+## Daily Intelligence Brief - Dec 06, 2026
 
-More than 600,000 Russian troops have been killed in the Ukraine war, according to a rare speech by the MI6 chief. This staggering loss has been ongoing for five years, with Russia sustaining heavy casualties in recent attacks. In the east, a ninth local ceasefire has been agreed upon near the Zaporizhzhya nuclear plant, though both sides have violated previous ceasefires.
+Ukraine and Russia continue to engage in intense combat, with Ukraine’s Zelensky urging the United States to change its approach towards Russia. Russia and China are intensifying strategic coordination, aiming to exert pressure on multiple fronts. Russia’s war casualty estimates are high, reaching 1.7 million. In the Middle East, Hamas confirms an Israeli strike killed a military chief in Gaza, while the upcoming R4+E4 summit will focus on regional conflicts, particularly the US-Iran war. Ukraine and Russia are stepping up their attacks as winter sets in.
 
-Ukraine and Russia have agreed to a new local ceasefire, yet Russia continues its attacks, claiming four deaths in a recent offensive. Iran has approached Britain to mediate a peace deal with the U.S., suggesting a shift in regional dynamics. Germany’s Foreign Minister has called for Pakistan and China to assist in ending the war, indicating broader international involvement.
-
-**Watch for:** Increased civilian casualties as fighting nears the Zaporizhzhya nuclear plant, formal peace negotiations between Iran, Russia, and the U.S., and China’s response to Germany’s appeal for its support in resolving the conflict.
+**Watch for:** Increased military activity in Ukraine, further strategic coordination between Russia and China, and the outcomes of the R4+E4 summit, especially regarding the US-Iran conflict.
 
 <!-- NEWS_HUNTER_PREDICTIVE_END -->
 
@@ -46,6 +44,13 @@ Ukraine and Russia have agreed to a new local ceasefire, yet Russia continues it
     <a href="/archive/predictive" class="sotg-archive-view-all">[VIEW ALL]</a>
   </div>
   <div class="sotg-archive-list">
+    <div class="archive-item">
+      <div class="archive-item-header">
+        <span class="archive-date">Dec 05, 2026</span>
+        <a href="/archive/predictive/2026-12-05-irans-tensions-with-us-israel" class="archive-link">IRAN'S TENSIONS WITH US & ISRAEL REACH CRITICAL POINT</a>
+      </div>
+      <div class="archive-preview">Iran's escalating tensions with the US and Israel, coupled with internal conflicts and regional alliances, represent a pivotal shift in...</div>
+    </div>
     <div class="archive-item">
       <div class="archive-item-header">
         <span class="archive-date">Dec 04, 2026</span>
@@ -122,13 +127,6 @@ Ukraine and Russia have agreed to a new local ceasefire, yet Russia continues it
         <a href="/archive/predictive/2026-11-22-russia-unleashes-drone-warfare-in" class="archive-link">RUSSIA UNLEASHES DRONE WARFARE IN UKRAINE & GULF</a>
       </div>
       <div class="archive-preview">Russian drone strikes and escalating tensions in the Gulf highlight intensifying conflicts in Ukraine and regional tensions involving...</div>
-    </div>
-    <div class="archive-item">
-      <div class="archive-item-header">
-        <span class="archive-date">Nov 20, 2026</span>
-        <a href="/archive/predictive/2026-11-20-russia-launches-missile-attack-on" class="archive-link">RUSSIA LAUNCHES MISSILE ATTACK ON UKRAINE FROM POLAND</a>
-      </div>
-      <div class="archive-preview">Russian missiles and drones targeting Ukraine from Poland heighten regional tensions, complicating diplomatic efforts.</div>
     </div>
   </div>
 </div>

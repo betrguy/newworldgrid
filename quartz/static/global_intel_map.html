@@ -38,12 +38,12 @@
     <div id="map"></div>
     <div id="header">
         <h1>Predictive News</h1>
-        <div class="meta">Generated 2026-12-05 09:45 UTC | 15 active regions</div>
+        <div class="meta">Generated 2026-12-06 10:23 UTC | 16 active regions</div>
     </div>
     <div class="controls">
         <button class="btn" onclick="fitBounds()">FIT VIEW</button>
     </div>
-    <div id="event-count">15 events tracked</div>
+    <div id="event-count">16 events tracked</div>
     <div id="ticker"><div id="ticker-content"></div></div>
 
     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
@@ -51,225 +51,229 @@
         // Embedded intel data (no backend required)
         var INTEL_DATA = [
   {
-    "title": "SITREP: SYRIA",
-    "summary": "Syria waits for new Israeli government; Israeli forces act in Wadi al-Raqad.",
-    "emojis": "",
-    "lat": 34.8,
-    "lng": 38.9,
-    "location": "SYRIA",
-    "actors": [
-      "Syria",
-      "Israel"
-    ],
-    "source_count": 2,
-    "timestamp": "09:44 AM"
-  },
-  {
     "title": "SITREP: IRAN",
-    "summary": "Iran accuses US-Israel of Hormuz disruption; seeks Lebanon war end; clashes with Azerbaijan.",
-    "emojis": "⚔️",
+    "summary": "Iran faces多重危机，包括学生起义、食品通胀和军事紧张。",
+    "emojis": "💥🚫",
     "lat": 32.4,
     "lng": 53.6,
     "location": "IRAN",
     "actors": [
-      "Iran",
-      "US",
-      "Israel",
-      "Azerbaijan"
+      "伊朗",
+      "美国",
+      "以色列",
+      "哈塔兹"
     ],
-    "source_count": 31,
-    "timestamp": "09:44 AM"
-  },
-  {
-    "title": "SITREP: ISRAEL",
-    "summary": "UN, Hezbollah, Saudi Arabia, and others react to Israel amid protests, missile threats, and internal issues.",
-    "emojis": "🚀⚔️",
-    "lat": 31.0,
-    "lng": 35.0,
-    "location": "ISRAEL",
-    "actors": [
-      "UN",
-      "Hezbollah",
-      "Saudi Arabia",
-      "Israel"
-    ],
-    "source_count": 27,
-    "timestamp": "09:44 AM"
-  },
-  {
-    "title": "SITREP: CHINA",
-    "summary": "Widespread grief/anger over chef killing; Tesla FSD offer; China's naval interest; Africa trade opportunities; Kim Jong-un visit; cyber attacks; space probe samples; missile intercept test.",
-    "emojis": "🚢⚔️🚀",
-    "lat": 35.8,
-    "lng": 104.1,
-    "location": "CHINA",
-    "actors": [
-      "Chinese chef",
-      "Tesla",
-      "China",
-      "Gabonese president",
-      "Kim Jong-un",
-      "US",
-      "China"
-    ],
-    "source_count": 27,
-    "timestamp": "09:44 AM"
+    "source_count": 21,
+    "timestamp": "10:22 AM"
   },
   {
     "title": "SITREP: UKRAINE",
-    "summary": "Ukraine, US, Europe ready for peace talks; Russia agrees to ceasefire; over 600,000 Russian troops reported killed.",
-    "emojis": "🪖⚔️💀",
+    "summary": "Russian airstrikes in Zaporizhzhia injure 24, Zelensky urges US to change Russia tactics.",
+    "emojis": "💥",
     "lat": 48.3,
     "lng": 31.1,
     "location": "UKRAINE",
     "actors": [
-      "Ukraine",
       "Russia",
-      "US",
-      "Europe"
+      "Zelenskiy",
+      "US"
     ],
-    "source_count": 23,
-    "timestamp": "09:44 AM"
+    "source_count": 9,
+    "timestamp": "10:22 AM"
   },
   {
     "title": "SITREP: US-CA",
-    "summary": "Early-morning California rocket launch expected to cause sonic boom.",
-    "emojis": "🚀",
+    "summary": "Tesla, Waymo, Zoox gain permission for driverless airport rides in California.",
+    "emojis": "",
     "lat": 34.05,
     "lng": -118.24,
     "location": "US-CA",
     "actors": [
-      "Ventura County Star",
-      "California"
+      "Tesla",
+      "Waymo",
+      "Zoox"
     ],
     "source_count": 1,
-    "timestamp": "09:44 AM"
+    "timestamp": "10:23 AM"
   },
   {
-    "title": "SITREP: RUSSIA",
-    "summary": "MI6 chief accuses Russia of sabotage, assassinations, cyber-attacks; China may alter Russia's European strategy.",
-    "emojis": "⚔️",
-    "lat": 61.5,
-    "lng": 105.3,
-    "location": "RUSSIA",
+    "title": "SITREP: ISRAEL",
+    "summary": "Israeli unity government offer; Palestinian activist jailed; new municipal areas approved.",
+    "emojis": "",
+    "lat": 31.0,
+    "lng": 35.0,
+    "location": "ISRAEL",
     "actors": [
-      "MI6 chief",
-      "Russia",
-      "China"
+      "Netanyahu",
+      "Palestinian student activist",
+      "Israel"
     ],
-    "source_count": 7,
-    "timestamp": "09:44 AM"
+    "source_count": 37,
+    "timestamp": "10:23 AM"
+  },
+  {
+    "title": "SITREP: SYRIA",
+    "summary": "Israeli helicopter crew continued to fire on terrorists in Syria.",
+    "emojis": "🔺",
+    "lat": 34.8,
+    "lng": 38.9,
+    "location": "SYRIA",
+    "actors": [
+      "IAF helicopter crew",
+      "Terrorists"
+    ],
+    "source_count": 1,
+    "timestamp": "10:23 AM"
   },
   {
     "title": "SITREP: US-TX",
-    "summary": "Trump's border wall threatens access to a site memorializing a Texas massacre.",
+    "summary": "Texas data center transparency discussed in newsletter.",
     "emojis": "",
     "lat": 30.26,
     "lng": -97.74,
     "location": "US-TX",
     "actors": [
-      "Trump",
-      "Families"
+      "Texas Energy and Power Newsletter"
     ],
     "source_count": 1,
-    "timestamp": "09:44 AM"
+    "timestamp": "10:23 AM"
   },
   {
-    "title": "SITREP: US-DC",
-    "summary": "25 states compete for U.S. Space Academy, Congress authorization needed.",
-    "emojis": "",
-    "lat": 38.9,
-    "lng": -77.03,
-    "location": "US-DC",
+    "title": "SITREP: CHINA",
+    "summary": "Chinese military, economic, and diplomatic activities in focus.",
+    "emojis": "🪖",
+    "lat": 35.8,
+    "lng": 104.1,
+    "location": "CHINA",
     "actors": [
-      "25 states",
-      "Congress"
+      "China",
+      "US"
     ],
-    "source_count": 1,
-    "timestamp": "09:44 AM"
-  },
-  {
-    "title": "SITREP: YEMEN",
-    "summary": "Houthi rebels attack Saudi Red Sea island port.",
-    "emojis": "💥⚔️",
-    "lat": 15.5,
-    "lng": 48.5,
-    "location": "YEMEN",
-    "actors": [
-      "Houthi rebels",
-      "Saudi Arabia"
-    ],
-    "source_count": 1,
-    "timestamp": "09:44 AM"
-  },
-  {
-    "title": "SITREP: US-NY",
-    "summary": "NYC theater community opposes harsh immigration courts, honoring a slain Chinese chef.",
-    "emojis": "",
-    "lat": 40.71,
-    "lng": -74.0,
-    "location": "US-NY",
-    "actors": [
-      "NYC theater community",
-      "WAI WAH CHIN"
-    ],
-    "source_count": 2,
-    "timestamp": "09:44 AM"
-  },
-  {
-    "title": "SITREP: FRANCE",
-    "summary": "France supports Tesla's assisted driving tech in EU.",
-    "emojis": "",
-    "lat": 46.2,
-    "lng": 2.2,
-    "location": "FRANCE",
-    "actors": [
-      "France",
-      "Tesla"
-    ],
-    "source_count": 1,
-    "timestamp": "09:44 AM"
-  },
-  {
-    "title": "SITREP: PAKISTAN",
-    "summary": "Militants kill 5, seize Australian and South African hostages in Pakistan mine attack.",
-    "emojis": "⚔️💀",
-    "lat": 30.3,
-    "lng": 69.3,
-    "location": "PAKISTAN",
-    "actors": [
-      "Militants",
-      "Pakistan"
-    ],
-    "source_count": 1,
-    "timestamp": "09:44 AM"
-  },
-  {
-    "title": "SITREP: INDIA",
-    "summary": "DHL launches India-wide EV and battery logistics network.",
-    "emojis": "",
-    "lat": 20.5,
-    "lng": 78.9,
-    "location": "INDIA",
-    "actors": [
-      "DHL"
-    ],
-    "source_count": 1,
-    "timestamp": "09:45 AM"
+    "source_count": 27,
+    "timestamp": "10:23 AM"
   },
   {
     "title": "SITREP: GAZA",
-    "summary": "Israeli drones use Gaza's desperation for weapons.",
-    "emojis": "✈️💣",
+    "summary": "Israeli strike kills Hamas military chief in Gaza.",
+    "emojis": "🪖💥",
     "lat": 31.5,
     "lng": 34.46,
     "location": "GAZA",
     "actors": [
       "Israel",
-      "Gaza"
+      "Hamas"
+    ],
+    "source_count": 7,
+    "timestamp": "10:23 AM"
+  },
+  {
+    "title": "SITREP: YEMEN",
+    "summary": "Saudi-led coalition intercepts 6 Houthi drones over Riyadh and southern region.",
+    "emojis": "✈️",
+    "lat": 15.5,
+    "lng": 48.5,
+    "location": "YEMEN",
+    "actors": [
+      "Saudi-led coalition",
+      "Houthi"
     ],
     "source_count": 1,
-    "timestamp": "09:45 AM"
+    "timestamp": "10:23 AM"
+  },
+  {
+    "title": "SITREP: VENEZUELA",
+    "summary": "US warns Venezuelan opposition leader against oil deal interference.",
+    "emojis": "⚔️",
+    "lat": 6.4,
+    "lng": -66.5,
+    "location": "VENEZUELA",
+    "actors": [
+      "White House",
+      "Machado"
+    ],
+    "source_count": 1,
+    "timestamp": "10:23 AM"
+  },
+  {
+    "title": "SITREP: RUSSIA",
+    "summary": "Russia attacks Ukraine energy, nuclear sites; war expected to continue.",
+    "emojis": "⚔️➡️☢️",
+    "lat": 61.5,
+    "lng": 105.3,
+    "location": "RUSSIA",
+    "actors": [
+      "Russia",
+      "Ukraine"
+    ],
+    "source_count": 15,
+    "timestamp": "10:23 AM"
+  },
+  {
+    "title": "SITREP: LEBANON",
+    "summary": "Lebanese president urges calm amid pro-Hezbollah protests.",
+    "emojis": "⚔️",
+    "lat": 33.8,
+    "lng": 35.8,
+    "location": "LEBANON",
+    "actors": [
+      "Lebanese president",
+      "pro-Hezbollah protesters"
+    ],
+    "source_count": 3,
+    "timestamp": "10:23 AM"
+  },
+  {
+    "title": "SITREP: UK",
+    "summary": "Janus converts diesel trucks to electric with quick battery swaps.",
+    "emojis": "",
+    "lat": 55.3,
+    "lng": -3.4,
+    "location": "UK",
+    "actors": [
+      "Janus"
+    ],
+    "source_count": 1,
+    "timestamp": "10:23 AM"
+  },
+  {
+    "title": "SITREP: US-IL",
+    "summary": "Marlyne Barrett, 'Chicago Med' actress, dies at 48 due to illness.",
+    "emojis": "",
+    "lat": 41.87,
+    "lng": -87.62,
+    "location": "US-IL",
+    "actors": [
+      "Marlyne Barrett"
+    ],
+    "source_count": 1,
+    "timestamp": "10:23 AM"
+  },
+  {
+    "title": "SITREP: US-NY",
+    "summary": "Schumer announces he won't seek 2028 reelection.",
+    "emojis": "",
+    "lat": 40.71,
+    "lng": -74.0,
+    "location": "US-NY",
+    "actors": [
+      "Chuck Schumer"
+    ],
+    "source_count": 1,
+    "timestamp": "10:23 AM"
+  },
+  {
+    "title": "SITREP: INDIA",
+    "summary": "Crude oil prices likely to remain low due to supply glut.",
+    "emojis": "⚡",
+    "lat": 20.5,
+    "lng": 78.9,
+    "location": "INDIA",
+    "actors": [
+      "Middle East",
+      "India"
+    ],
+    "source_count": 1,
+    "timestamp": "10:23 AM"
   }
 ];
 
