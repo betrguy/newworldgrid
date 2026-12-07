@@ -14,6 +14,7 @@ description: "Historical intelligence archive for State of the Grid. Explore pas
 
 | Date | Headline & Link | Core Finding |
 | :--- | :--- | :--- |
+| **Dec 07, 2026** | [GRID RESILIENCE GAINS GROUND AS ERCOT DROPS GPS FROM DATA-CENTER DISCLOSURE](/archive/grid/2026-12-07-grid-resilience-gains-ground-as) | ERCOT's decision to drop GPS from data-center disclosure highlights ongoing efforts to enhance grid resilience and se... |
 | **Dec 06, 2026** | [MISO, PJM Push for Long-Term Contracts Amid FERC, DOE Pressure](/archive/grid/2026-12-06-miso-pjm-push-for-longterm) | Primary developments across the U.S. power grid continue to highlight the interplay between regional grid operators a... |
 | **Dec 05, 2026** | [DATA CENTER DEMAND FORECASTS CAST SHADOW OVER PJM POWER AUCTON](/archive/grid/2026-12-05-data-center-demand-forecasts-cast) | Consumer groups are lobbying FERC to delay a PJM power auction, citing concerns over data center demand forecasts. |
 | **Dec 04, 2026** | [ERCOT Grid Teeters Amid Winter Storms & Regulatory Scrutiny](/archive/grid/2026-12-04-ercot-grid-teeters-amid-winter) | Primary developments across the U.S. power grid continue to focus on regional grid operators and regulatory shifts. |

@@ -1,37 +1,35 @@
 ---
 title: "State of the Grid"
 layout: page
-description: "State of the Grid: MISO, PJM Push for Long-Term Contracts Amid FERC, DOE Pressure. Primary developments across the U.S. power grid continue to highlight the ..."
+description: "State of the Grid: GRID RESILIENCE GAINS GROUND AS ERCOT DROPS GPS FROM DATA-CENTER DISCLOSURE. ERCOT's decision to drop GPS from data-center disclosure high..."
 ---
 
 <!-- GRID_ENGINE_CONTENT -->
 <div class="sotg-byline">
   <span class="sotg-author">MERIDIAN</span>
   <span class="sotg-byline-sep">/</span>
-  <span class="sotg-timestamp">December 06, 2026 - 10:22</span>
+  <span class="sotg-timestamp">December 07, 2026 - 08:01</span>
   <span class="sotg-byline-role">Grid Intelligence System</span>
 </div>
 
-The U.S. grid faces evolving challenges with Hawaii's reliance on imported fuel and utilities seeking long-term contracts to stabilize data center power demands. <span class="meridian-attr">&mdash;&nbsp;MERIDIAN</span>
+Studsvik's partnership for battery storage in U.S. nuclear power plants signals a significant shift in grid energy management, while ERCOT's data-center disclosure changes highlight evolving transparency requirements. <span class="meridian-attr">&mdash;&nbsp;MERIDIAN</span>
 
 <div class="energy-pulse">
-<p class="meridian-lede">Primary developments across the U.S. power grid continue to highlight the interplay between regional grid operators and policy shifts. FERC and DOE are at the forefront, with MISO and PJM advocating for long-term grid contracts with data centers. MISO and PJM have proposed binding data centers to grid contracts of 10 to 20 years, aiming to ensure grid stability and reliability. This move reflects the growing importance of data centers in the digital economy, as they consume significant power and require consistent supply. The U.S. grid is also facing challenges in regional resilience, particularly in isolated states like Hawaii, which relies heavily on imports for its energy needs. Limited refining capacity and geographical isolation make Hawaii vulnerable to supply disruptions, underscoring the need for enhanced grid resilience and diversified energy sources.</p>
+<p class="meridian-lede">ERCOT's decision to drop GPS from data-center disclosure highlights ongoing efforts to enhance grid resilience and security, particularly in Texas. This move follows broader trends in grid management, with PJM and MISO proposing long-term grid contracts to bind data centers to the grid, ensuring stability and reliability. The partnership between Studsvik and battery technology companies underscores the growing importance of energy storage in supporting grid operations, especially as data centers continue to expand their power demands. Northern Virginia's data center disconnect on July 22, the largest in PJM history, exemplifies the critical role of data centers in the U.S. grid, emphasizing the need for robust infrastructure and advanced technologies to manage peak loads.</p>
 
-U.S. data center power load, nuclear energy, and battery storage remain critical components of grid infrastructure. Utilities and MISO are pushing for regulatory changes to bind data centers to long-term grid contracts, signaling a shift towards more predictable and stable power demand. The U.S. is also exploring advanced technologies like small modular reactors (SMRs), with the Hartlepool project in the UK serving as a global reference. Meanwhile, the integration of renewable energy sources, such as wind and solar, is expected to bolster grid resilience and reduce dependency on fossil fuels. However, the deployment of battery storage systems is facing challenges, including tariffs and interconnection delays, which could impede the transition to a more sustainable and flexible energy system.
+Hyundai Engineering and Construction's focus on overseas growth through nuclear power and transmission grids signals international expansion efforts in the energy sector. This development aligns with global trends towards renewable and nuclear energy, as seen in the Hartlepool project in the UK. The U.S. is increasingly looking to European technologies and expertise to bolster its energy security and transition towards a more sustainable grid. These international collaborations and technological advancements are crucial for addressing the evolving challenges in the U.S. power grid, ensuring a reliable and resilient energy infrastructure for the future.
 <div class="sotg-bullets">
 <ul>
-  <li><strong>Why it matters:</strong> Long-term grid contracts for data centers ensure grid stability and reliability.</li>
-  <li><strong>The big picture:</strong> This shift reflects the growing importance of data centers in the digital economy and underscores the need for coordinated energy policy.</li>
-  <li><strong>What to watch:</strong> Regulatory changes and their impact on data center power loads and grid resilience.</li>
+  <li><strong>Why it matters:</strong> ERCOT's decision impacts grid security and data center operations, highlighting the intersection of energy markets and defense.</li>
+  <li><strong>The big picture:</strong> This move reflects broader trends in integrating data centers into grid management, enhancing overall resilience and stability.</li>
+  <li><strong>What to watch:</strong> The implementation of long-term grid contracts in PJM and MISO to ensure data center compliance and grid reliability.</li>
 </ul>
 </div>
 
-
-Internationally, the U.S. is looking to Europe for energy security, with 'Made in Europe' wind, solar, and nuclear power seen as potential solutions to future energy shocks. This development highlights the growing importance of international cooperation in energy policy and the global shift towards renewable energy sources. The U.S. is also focusing on data center power and grid resilience, with the DOE's Data Center Forum addressing infrastructure growth and FERC considering long-term grid contracts. These global and domestic developments underscore the need for a coordinated approach to energy policy, technological innovation, and international collaboration to ensure a secure and sustainable energy future.
 </div>
 
 <div class="sotg-analyst">
-The current 24-hour geomagnetic condition is labeled as Unsettled with a Kp peak of 3.3, an average of 2.14, and a current value of 2.0. This activity may cause minor disturbances affecting sensitive satellites and HF radio communications. Power grid stability is typically maintained, but close monitoring is advised.
+The current 24-hour geomagnetic condition is unsettled, with a Kp index of 3.0 (peak), 2.05 (average), and 1.7 (current). This level can cause mild to moderate disruptions in satellite operations and HF radio communications, particularly in high-latitude regions. Power grid stability may be impacted, requiring increased monitoring to maintain system integrity.
 </div>
 <!-- /GRID_ENGINE_CONTENT -->
 
@@ -45,6 +43,13 @@ The current 24-hour geomagnetic condition is labeled as Unsettled with a Kp peak
     <a href="/archive/grid" class="sotg-archive-view-all">[VIEW ALL]</a>
   </div>
   <div class="sotg-archive-list">
+    <div class="archive-item">
+      <div class="archive-item-header">
+        <span class="archive-date">Dec 06, 2026</span>
+        <a href="/archive/grid/2026-12-06-miso-pjm-push-for-longterm" class="archive-link">MISO, PJM Push for Long-Term Contracts Amid FERC, DOE Pressure</a>
+      </div>
+      <div class="archive-preview">The U.S. grid faces evolving challenges with Hawaii's reliance on imported fuel and utilities seeking long-term contracts to stabilize...</div>
+    </div>
     <div class="archive-item">
       <div class="archive-item-header">
         <span class="archive-date">Dec 05, 2026</span>
@@ -121,13 +126,6 @@ The current 24-hour geomagnetic condition is labeled as Unsettled with a Kp peak
         <a href="/archive/grid/2026-11-24-ferc-oks-miso-plan-to" class="archive-link">FERC OKs MISO Plan to Speed Renewable Interconnections Amid Grid Modernization Push</a>
       </div>
       <div class="archive-preview">The U.S. grid sees FERC approval for MISO plans to expedite interconnection studies, while Texas receives a landmark construction permit...</div>
-    </div>
-    <div class="archive-item">
-      <div class="archive-item-header">
-        <span class="archive-date">Nov 24, 2026</span>
-        <a href="/archive/grid/2026-11-24-ghana-unveils-nuclear-power-plans" class="archive-link">GHANA UNVEILS NUCLEAR POWER PLANS AS GLOBAL TRENDS DRIVE INDUSTRIAL GROWTH</a>
-      </div>
-      <div class="archive-preview">Spain's ambitious €17bn plan to allocate 12.4GW of grid capacity for green hydrogen signals a significant shift towards renewable energy...</div>
     </div>
   </div>
 </div>
