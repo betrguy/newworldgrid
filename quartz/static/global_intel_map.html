@@ -38,12 +38,12 @@
     <div id="map"></div>
     <div id="header">
         <h1>Predictive News</h1>
-        <div class="meta">Generated 2026-12-07 08:02 UTC | 12 active regions</div>
+        <div class="meta">Generated 2026-12-08 08:02 UTC | 17 active regions</div>
     </div>
     <div class="controls">
         <button class="btn" onclick="fitBounds()">FIT VIEW</button>
     </div>
-    <div id="event-count">12 events tracked</div>
+    <div id="event-count">17 events tracked</div>
     <div id="ticker"><div id="ticker-content"></div></div>
 
     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
@@ -51,172 +51,248 @@
         // Embedded intel data (no backend required)
         var INTEL_DATA = [
   {
-    "title": "SITREP: CHINA",
-    "summary": "China showcases military drones, expands asteroid sample collection, faces export challenges.",
-    "emojis": "🪖✈️",
-    "lat": 35.8,
-    "lng": 104.1,
-    "location": "CHINA",
-    "actors": [
-      "Solidigm",
-      "China",
-      "US"
-    ],
-    "source_count": 18,
-    "timestamp": "08:01 AM"
-  },
-  {
-    "title": "SITREP: IRAN",
-    "summary": "Israeli officials push for potential strike on Iran as tensions rise.",
-    "emojis": "💥⚔️⚡",
-    "lat": 32.4,
-    "lng": 53.6,
-    "location": "IRAN",
-    "actors": [
-      "Eisenkot",
-      "Israel"
-    ],
-    "source_count": 16,
-    "timestamp": "08:01 AM"
-  },
-  {
-    "title": "SITREP: UKRAINE",
-    "summary": "Ukraine reports Russian attacks; talks unlikely; US urged to pressure Russia.",
-    "emojis": "⚔️🕊️",
-    "lat": 48.3,
-    "lng": 31.1,
-    "location": "UKRAINE",
-    "actors": [
-      "Ukraine",
-      "Russia",
-      "US"
-    ],
-    "source_count": 7,
-    "timestamp": "08:01 AM"
-  },
-  {
-    "title": "SITREP: US-NY",
-    "summary": "Tesla and SpaceX abandon merger talks.",
-    "emojis": "",
-    "lat": 40.71,
-    "lng": -74.0,
-    "location": "US-NY",
-    "actors": [
-      "Tesla",
-      "SpaceX"
-    ],
-    "source_count": 3,
-    "timestamp": "08:01 AM"
-  },
-  {
     "title": "SITREP: ISRAEL",
-    "summary": "Netanyahu's ouster in Israel; Eisenkot seeks support; Gaza conflict continues.",
-    "emojis": "⚔️",
+    "summary": "U.S. officials urge Israel to hold settlers accountable amid growing criticism.",
+    "emojis": "🪖",
     "lat": 31.0,
     "lng": 35.0,
     "location": "ISRAEL",
     "actors": [
-      "Netanyahu",
-      "Eisenkot",
-      "Israel",
-      "Gaza"
+      "US envoy Huckabee",
+      "US ambassador",
+      "Israel"
     ],
-    "source_count": 17,
+    "source_count": 14,
     "timestamp": "08:01 AM"
   },
   {
-    "title": "SITREP: RUSSIA",
-    "summary": "Zelenskyy warns Russia threatens UK; climate talks, tourism losses reported.",
-    "emojis": "⚔️🔺",
-    "lat": 61.5,
-    "lng": 105.3,
-    "location": "RUSSIA",
+    "title": "SITREP: US-TX",
+    "summary": "Rival eyes $370K investment in Texas town.",
+    "emojis": "",
+    "lat": 30.26,
+    "lng": -97.74,
+    "location": "US-TX",
     "actors": [
-      "Zelenskyy",
-      "Russia"
+      "Tesla rival",
+      "Texas boomtown"
     ],
-    "source_count": 10,
+    "source_count": 1,
     "timestamp": "08:01 AM"
   },
   {
     "title": "SITREP: US-FL",
-    "summary": "$250M plan transforms Cape Canaveral museums; NASA sets to release Roman telescope images.",
+    "summary": "SpaceX ships first Starship booster to Florida’s Space Coast.",
     "emojis": "",
     "lat": 25.76,
     "lng": -80.19,
     "location": "US-FL",
     "actors": [
-      "NASA",
-      "US-FL"
+      "SpaceX"
     ],
     "source_count": 2,
     "timestamp": "08:01 AM"
   },
   {
-    "title": "SITREP: GERMANY",
-    "summary": "German 'White Tiger' online predator sentenced to over 9 years.",
-    "emojis": "",
-    "lat": 51.1,
-    "lng": 10.4,
-    "location": "GERMANY",
+    "title": "SITREP: IRAN",
+    "summary": "Iran facing多重外交与军事压力，国内局势紧张。",
+    "emojis": "⚔️",
+    "lat": 32.4,
+    "lng": 53.6,
+    "location": "IRAN",
     "actors": [
-      "White Tiger",
-      "Defendant"
+      "伊朗",
+      "欧洲",
+      "海湾国家",
+      "美国",
+      "澳大利亚"
     ],
-    "source_count": 1,
+    "source_count": 18,
+    "timestamp": "08:01 AM"
+  },
+  {
+    "title": "SITREP: CHINA",
+    "summary": "Tech and geopolitical developments in China",
+    "emojis": "",
+    "lat": 35.8,
+    "lng": 104.1,
+    "location": "CHINA",
+    "actors": [
+      "Sai Micro",
+      "China",
+      "Tesla",
+      "Japan",
+      "Nvidia"
+    ],
+    "source_count": 24,
+    "timestamp": "08:01 AM"
+  },
+  {
+    "title": "SITREP: INDIA",
+    "summary": "Honda expands EV presence in India, India's EV sales surge.",
+    "emojis": "",
+    "lat": 20.5,
+    "lng": 78.9,
+    "location": "INDIA",
+    "actors": [
+      "Honda",
+      "India"
+    ],
+    "source_count": 4,
+    "timestamp": "08:01 AM"
+  },
+  {
+    "title": "SITREP: RUSSIA",
+    "summary": "Russia showcases military tech; EU considers sanctions on KuCoin, tightens ties with China.",
+    "emojis": "🪖🚀🚫",
+    "lat": 61.5,
+    "lng": 105.3,
+    "location": "RUSSIA",
+    "actors": [
+      "Russia",
+      "EU",
+      "KuCoin"
+    ],
+    "source_count": 24,
     "timestamp": "08:02 AM"
   },
   {
     "title": "SITREP: UK",
-    "summary": "Zelenskyy accuses Russians of targeting UK, France in diplomatic process.",
-    "emojis": "",
+    "summary": "UK teachers warn of clampdown on pro-Palestine speech in schools.",
+    "emojis": "⚔️",
     "lat": 55.3,
     "lng": -3.4,
     "location": "UK",
     "actors": [
-      "Zelenskyy",
-      "Russians"
-    ],
-    "source_count": 1,
-    "timestamp": "08:02 AM"
-  },
-  {
-    "title": "SITREP: US-DC",
-    "summary": "Pentagon to stop using 'friendly fire' term.",
-    "emojis": "✈️",
-    "lat": 38.9,
-    "lng": -77.03,
-    "location": "US-DC",
-    "actors": [
-      "Pentagon"
+      "UK teachers",
+      "Middle East Eye"
     ],
     "source_count": 1,
     "timestamp": "08:02 AM"
   },
   {
     "title": "SITREP: GAZA",
-    "summary": "Rainstorms damage over 100,000 tents in Gaza.",
-    "emojis": "",
+    "summary": "Palestinian woman killed in Gaza wall collapse amid Catholic Church mobilization.",
+    "emojis": "💀",
     "lat": 31.5,
     "lng": 34.46,
     "location": "GAZA",
     "actors": [
-      "Rainstorms",
-      "Tents"
+      "Palestinian woman",
+      "Catholic Church"
+    ],
+    "source_count": 3,
+    "timestamp": "08:02 AM"
+  },
+  {
+    "title": "SITREP: UKRAINE",
+    "summary": "Zelenskyy questions allies' commitment; Russia escalates conflict.",
+    "emojis": "⚔️",
+    "lat": 48.3,
+    "lng": 31.1,
+    "location": "UKRAINE",
+    "actors": [
+      "Zelenskyy",
+      "Russia"
+    ],
+    "source_count": 12,
+    "timestamp": "08:02 AM"
+  },
+  {
+    "title": "SITREP: GERMANY",
+    "summary": "Ford pulls out, Tesla advances in Germany’s automotive scene.",
+    "emojis": "⬅️",
+    "lat": 51.1,
+    "lng": 10.4,
+    "location": "GERMANY",
+    "actors": [
+      "Ford",
+      "Tesla"
     ],
     "source_count": 1,
     "timestamp": "08:02 AM"
   },
   {
-    "title": "SITREP: INDIA",
-    "summary": "Pakistan accuses India's spy agency of copper mine attack; India denies involvement.",
-    "emojis": "⚔️💀",
-    "lat": 20.5,
-    "lng": 78.9,
-    "location": "INDIA",
+    "title": "SITREP: SYRIA",
+    "summary": "Life remains difficult in Syria 2 years post-Assad fall.",
+    "emojis": "",
+    "lat": 34.8,
+    "lng": 38.9,
+    "location": "SYRIA",
     "actors": [
-      "Pakistan",
-      "India"
+      "BBC"
+    ],
+    "source_count": 1,
+    "timestamp": "08:02 AM"
+  },
+  {
+    "title": "SITREP: TAIWAN",
+    "summary": "Chinese smugglers use Europe to evade US chip export restrictions.",
+    "emojis": "",
+    "lat": 23.6,
+    "lng": 120.9,
+    "location": "TAIWAN",
+    "actors": [
+      "Chinese smugglers",
+      "US"
+    ],
+    "source_count": 1,
+    "timestamp": "08:02 AM"
+  },
+  {
+    "title": "SITREP: PAKISTAN",
+    "summary": "Baloch rebels attack amid mineral wealth disputes.",
+    "emojis": "⚔️",
+    "lat": 30.3,
+    "lng": 69.3,
+    "location": "PAKISTAN",
+    "actors": [
+      "Baloch rebels",
+      "Pakistan"
+    ],
+    "source_count": 1,
+    "timestamp": "08:02 AM"
+  },
+  {
+    "title": "SITREP: US-NY",
+    "summary": "NY subway killing sparks harsh punishment calls; NYT sues SpaceX AI over copyright; Eisenkot's future hinges on military conscription.",
+    "emojis": "🪖",
+    "lat": 40.71,
+    "lng": -74.0,
+    "location": "US-NY",
+    "actors": [
+      "NYC Subway",
+      "Jacky Liang",
+      "SpaceX AI",
+      "NYT",
+      "Eisenkot"
+    ],
+    "source_count": 3,
+    "timestamp": "08:02 AM"
+  },
+  {
+    "title": "SITREP: US-CA",
+    "summary": "California lawmakers propose bills to slow AI development.",
+    "emojis": "",
+    "lat": 34.05,
+    "lng": -118.24,
+    "location": "US-CA",
+    "actors": [
+      "California officials",
+      "Lawmakers"
+    ],
+    "source_count": 1,
+    "timestamp": "08:02 AM"
+  },
+  {
+    "title": "SITREP: US-DC",
+    "summary": "Liberals consider El-Sayed's presidential run.",
+    "emojis": "",
+    "lat": 38.9,
+    "lng": -77.03,
+    "location": "US-DC",
+    "actors": [
+      "Liberals",
+      "El-Sayed"
     ],
     "source_count": 1,
     "timestamp": "08:02 AM"

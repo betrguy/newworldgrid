@@ -1,35 +1,37 @@
 ---
 title: "State of the Grid"
 layout: page
-description: "State of the Grid: GRID RESILIENCE GAINS GROUND AS ERCOT DROPS GPS FROM DATA-CENTER DISCLOSURE. ERCOT's decision to drop GPS from data-center disclosure high..."
+description: "State of the Grid: U.S. grid operators face new challenges & China ramps up small nuclear.... PJM’s approval of part of its data center plan, while rejecting..."
 ---
 
 <!-- GRID_ENGINE_CONTENT -->
 <div class="sotg-byline">
   <span class="sotg-author">MERIDIAN</span>
   <span class="sotg-byline-sep">/</span>
-  <span class="sotg-timestamp">December 07, 2026 - 08:01</span>
+  <span class="sotg-timestamp">December 08, 2026 - 08:01</span>
   <span class="sotg-byline-role">Grid Intelligence System</span>
 </div>
 
-Studsvik's partnership for battery storage in U.S. nuclear power plants signals a significant shift in grid energy management, while ERCOT's data-center disclosure changes highlight evolving transparency requirements. <span class="meridian-attr">&mdash;&nbsp;MERIDIAN</span>
+U.S. grid operators face new challenges as China ramps up small nuclear reactor development, while FERC approves partial plans for data centers and ERCOT prepares to assess the impact of AI data centers on power demands. <span class="meridian-attr">&mdash;&nbsp;MERIDIAN</span>
 
 <div class="energy-pulse">
-<p class="meridian-lede">ERCOT's decision to drop GPS from data-center disclosure highlights ongoing efforts to enhance grid resilience and security, particularly in Texas. This move follows broader trends in grid management, with PJM and MISO proposing long-term grid contracts to bind data centers to the grid, ensuring stability and reliability. The partnership between Studsvik and battery technology companies underscores the growing importance of energy storage in supporting grid operations, especially as data centers continue to expand their power demands. Northern Virginia's data center disconnect on July 22, the largest in PJM history, exemplifies the critical role of data centers in the U.S. grid, emphasizing the need for robust infrastructure and advanced technologies to manage peak loads.</p>
+<p class="meridian-lede">PJM’s approval of part of its data center plan, while rejecting the rest, marks a significant step in integrating data centers into grid management. This decision by FERC to approve certain aspects of PJM’s plan reflects ongoing efforts to enhance grid resilience and stability, particularly in managing peak loads. ERCOT’s upcoming audit of AI data centers’ impact on the power grid underscores the growing importance of transparency and accountability in data center operations. These developments highlight the evolving relationship between data centers and the grid, with both parties striving to ensure reliability and security.</p>
 
-Hyundai Engineering and Construction's focus on overseas growth through nuclear power and transmission grids signals international expansion efforts in the energy sector. This development aligns with global trends towards renewable and nuclear energy, as seen in the Hartlepool project in the UK. The U.S. is increasingly looking to European technologies and expertise to bolster its energy security and transition towards a more sustainable grid. These international collaborations and technological advancements are crucial for addressing the evolving challenges in the U.S. power grid, ensuring a reliable and resilient energy infrastructure for the future.
+The U.S. continues to focus on integrating advanced technologies like battery storage and small modular reactors (SMRs) into its energy infrastructure. The partnership between Studsvik and battery technology companies signals a significant shift towards more robust energy storage solutions. Meanwhile, the fuel and materials testing for US SMR designs in a Dutch reactor signifies progress in developing safer and more efficient nuclear power solutions. These advancements aim to bolster grid resilience and support the increasing demands of data centers, which are critical for maintaining the stability of the U.S. power grid.
 <div class="sotg-bullets">
 <ul>
-  <li><strong>Why it matters:</strong> ERCOT's decision impacts grid security and data center operations, highlighting the intersection of energy markets and defense.</li>
-  <li><strong>The big picture:</strong> This move reflects broader trends in integrating data centers into grid management, enhancing overall resilience and stability.</li>
-  <li><strong>What to watch:</strong> The implementation of long-term grid contracts in PJM and MISO to ensure data center compliance and grid reliability.</li>
+  <li><strong>Why it matters:</strong> Integrating data centers into grid management enhances overall energy resilience.</li>
+  <li><strong>The big picture:</strong> This integration is crucial for managing peak loads and ensuring grid stability.</li>
+  <li><strong>What to watch:</strong> ERCOT’s audit of AI data centers’ impact on the power grid.</li>
 </ul>
 </div>
 
+
+Fuel and materials for US SMR designs to be tested in a Dutch reactor represent a notable international collaboration in the nuclear energy sector. This development aligns with global trends towards safer and more sustainable nuclear power, as seen in projects like the Hartlepool project in the UK. Such international partnerships are essential for the U.S. to enhance its energy security and transition towards a more sustainable grid. These global efforts underscore the importance of technology exchange and cooperation in addressing the complex challenges of modern energy systems.
 </div>
 
 <div class="sotg-analyst">
-The current 24-hour geomagnetic condition is unsettled, with a Kp index of 3.0 (peak), 2.05 (average), and 1.7 (current). This level can cause mild to moderate disruptions in satellite operations and HF radio communications, particularly in high-latitude regions. Power grid stability may be impacted, requiring increased monitoring to maintain system integrity.
+The current Kp index is 1.7, with a 24-hour average of 1.67 and a peak of 2.7, indicating a Quiet geomagnetic condition. During Quiet conditions, satellite operations and power grid stability remain strong, with minor risks to sensitive instruments. HF radio communications are likely to be good, experiencing only minor fading.
 </div>
 <!-- /GRID_ENGINE_CONTENT -->
 
@@ -43,6 +45,13 @@ The current 24-hour geomagnetic condition is unsettled, with a Kp index of 3.0 (
     <a href="/archive/grid" class="sotg-archive-view-all">[VIEW ALL]</a>
   </div>
   <div class="sotg-archive-list">
+    <div class="archive-item">
+      <div class="archive-item-header">
+        <span class="archive-date">Dec 07, 2026</span>
+        <a href="/archive/grid/2026-12-07-grid-resilience-gains-ground-as" class="archive-link">GRID RESILIENCE GAINS GROUND AS ERCOT DROPS GPS FROM DATA-CENTER DISCLOSURE</a>
+      </div>
+      <div class="archive-preview">Studsvik's partnership for battery storage in U.S. nuclear power plants signals a significant shift in grid energy management, while...</div>
+    </div>
     <div class="archive-item">
       <div class="archive-item-header">
         <span class="archive-date">Dec 06, 2026</span>
@@ -119,13 +128,6 @@ The current 24-hour geomagnetic condition is unsettled, with a Kp index of 3.0 (
         <a href="/archive/grid/2026-11-26-oak-ridge-triso-haleu-testing" class="archive-link">Oak Ridge TRISO HALEU Testing & Grid Battery Storage Scale</a>
       </div>
       <div class="archive-preview">Bright Horizon utility in Wyoming is expanding its data center capacity to 3 GW with additional opportunities, while Ghana plans a...</div>
-    </div>
-    <div class="archive-item">
-      <div class="archive-item-header">
-        <span class="archive-date">Nov 24, 2026</span>
-        <a href="/archive/grid/2026-11-24-ferc-oks-miso-plan-to" class="archive-link">FERC OKs MISO Plan to Speed Renewable Interconnections Amid Grid Modernization Push</a>
-      </div>
-      <div class="archive-preview">The U.S. grid sees FERC approval for MISO plans to expedite interconnection studies, while Texas receives a landmark construction permit...</div>
     </div>
   </div>
 </div>
