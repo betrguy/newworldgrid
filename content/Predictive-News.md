@@ -1,18 +1,18 @@
 ---
 title: "Predictive News"
 layout: page
-description: "Predictive News: RUSSIA EXPANDED MILITARY PRESENCE IN EASTERN UKRAINE & SOUTHERN RUSSIA. Russian military assertiveness intensifies in Eastern Ukraine and So..."
+description: "Predictive News: Escalating violence across Ukraine and Russia & Heightened nuclear.... Escalating violence across Ukraine and Russia, coupled with heightene..."
 ---
 
 <!-- ORACLE_BYLINE -->
 <div class="sotg-byline">
   <span class="sotg-author">ORACLE</span>
   <span class="sotg-byline-sep">/</span>
-  <span class="sotg-timestamp">December 09, 2026 — 08:08</span>
+  <span class="sotg-timestamp">December 09, 2026 — 14:35</span>
   <span class="sotg-byline-role">Predictive Intelligence System</span>
 </div>
 
-Russian military assertiveness intensifies in Eastern Ukraine and Southern Russia, amid cyberattacks and health crises in Iran, and growing geopolitical pressures on China from multiple fronts. <span class="meridian-attr">&mdash;&nbsp;ORACLE</span>
+Escalating violence across Ukraine and Russia, coupled with heightened nuclear tensions between Iran and the West, has triggered a diplomatic crisis that threatens to fracture US alliances while Congress halts further military support for Israel amidst Gaza conflict pressures. <span class="meridian-attr">&mdash;&nbsp;ORACLE</span>
 <!-- /ORACLE_BYLINE -->
 
 
@@ -59,6 +59,13 @@ Watch for:
     <a href="/archive/predictive" class="sotg-archive-view-all">[VIEW ALL]</a>
   </div>
   <div class="sotg-archive-list">
+    <div class="archive-item">
+      <div class="archive-item-header">
+        <span class="archive-date">Dec 09, 2026</span>
+        <a href="/archive/predictive/2026-12-09-russia-expanded-military-presence-in" class="archive-link">RUSSIA EXPANDED MILITARY PRESENCE IN EASTERN UKRAINE & SOUTHERN RUSSIA</a>
+      </div>
+      <div class="archive-preview">Russian military assertiveness intensifies in Eastern Ukraine and Southern Russia, amid cyberattacks and health crises in Iran, and...</div>
+    </div>
     <div class="archive-item">
       <div class="archive-item-header">
         <span class="archive-date">Dec 08, 2026</span>
@@ -133,13 +140,6 @@ Watch for:
       <div class="archive-item-header">
         <span class="archive-date">Nov 24, 2026</span>
         <a href="/archive/predictive/2026-11-24-global-tensions-boil-over-as" class="archive-link">GLOBAL TENSIONS BOIL OVER AS IRAN, RUSSIA, AND CHINA FACE MULTIFACETED THREATS</a>
-      </div>
-      <div class="archive-preview">Tensions escalate globally, with Iran facing potential military conflict, Russia confronting increased NATO and U.S./Chinese...</div>
-    </div>
-    <div class="archive-item">
-      <div class="archive-item-header">
-        <span class="archive-date">Nov 23, 2026</span>
-        <a href="/archive/predictive/2026-11-23-tensions-escalate-globally-iran-facing" class="archive-link">Tensions escalate globally & Iran facing potential military conflict</a>
       </div>
       <div class="archive-preview">Tensions escalate globally, with Iran facing potential military conflict, Russia confronting increased NATO and U.S./Chinese...</div>
     </div>

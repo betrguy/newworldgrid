@@ -38,12 +38,12 @@
     <div id="map"></div>
     <div id="header">
         <h1>Predictive News</h1>
-        <div class="meta">Generated 2026-12-09 08:08 UTC | 10 active regions</div>
+        <div class="meta">Generated 2026-12-09 14:35 UTC | 14 active regions</div>
     </div>
     <div class="controls">
         <button class="btn" onclick="fitBounds()">FIT VIEW</button>
     </div>
-    <div id="event-count">10 events tracked</div>
+    <div id="event-count">14 events tracked</div>
     <div id="ticker"><div id="ticker-content"></div></div>
 
     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
@@ -52,146 +52,210 @@
         var INTEL_DATA = [
   {
     "title": "SITREP: ISRAEL",
-    "summary": "Israeli coalition strengthens against Netanyahu, arrests Palestinian leaders.",
-    "emojis": "⚔️",
+    "summary": "US Congress drops military ties plan amid Israel-Gaza conflict tensions.",
+    "emojis": "🪖⚔️⚡",
     "lat": 31.0,
     "lng": 35.0,
     "location": "ISRAEL",
     "actors": [
-      "Israel",
-      "Netanyahu",
-      "Palestinian leaders"
+      "US Congress",
+      "Israel"
     ],
-    "source_count": 27,
-    "timestamp": "08:07 AM"
-  },
-  {
-    "title": "SITREP: IRAN",
-    "summary": "Iran facing cyberattacks, fuel shortages, and health crises.",
-    "emojis": "⚔️",
-    "lat": 32.4,
-    "lng": 53.6,
-    "location": "IRAN",
-    "actors": [
-      "Iran",
-      "UK",
-      "US"
-    ],
-    "source_count": 28,
-    "timestamp": "08:07 AM"
-  },
-  {
-    "title": "SITREP: RUSSIA",
-    "summary": "Putin vows to conquer Zaporizhia and Donetsk, Russia faces declining fish catch.",
-    "emojis": "",
-    "lat": 61.5,
-    "lng": 105.3,
-    "location": "RUSSIA",
-    "actors": [
-      "Putin",
-      "Russia"
-    ],
-    "source_count": 26,
-    "timestamp": "08:07 AM"
-  },
-  {
-    "title": "SITREP: CHINA",
-    "summary": "China faces多重挑战，包括美国情报共享、北韩导弹测试及欧洲限制进口等。",
-    "emojis": "🚀",
-    "lat": 35.8,
-    "lng": 104.1,
-    "location": "CHINA",
-    "actors": [
-      "美国",
-      "北韩",
-      "欧盟"
-    ],
-    "source_count": 16,
-    "timestamp": "08:07 AM"
+    "source_count": 19,
+    "timestamp": "02:33 PM"
   },
   {
     "title": "SITREP: UKRAINE",
-    "summary": "Russia claims Europe hinders Ukraine peace talks.",
-    "emojis": "🕊️",
+    "summary": "Rubio clashes over Ukraine aid; Russia intensifies attacks as diplomacy continues.",
+    "emojis": "⚔️",
     "lat": 48.3,
     "lng": 31.1,
     "location": "UKRAINE",
     "actors": [
-      "Russia",
-      "Europe"
+      "US (Trump, Rubio)",
+      "Ukraine (Zelensky)",
+      "Russia"
     ],
-    "source_count": 1,
-    "timestamp": "08:07 AM"
+    "source_count": 8,
+    "timestamp": "02:33 PM"
   },
   {
-    "title": "SITREP: LEBANON",
-    "summary": "Beirut roads reopen post-largest Hezbollah protest day.",
+    "title": "SITREP: US-FL",
+    "summary": "SpaceX transports booster; Space Force hosts arena event at Florida base.",
     "emojis": "",
-    "lat": 33.8,
-    "lng": 35.8,
-    "location": "LEBANON",
+    "lat": 25.76,
+    "lng": -80.19,
+    "location": "US-FL",
     "actors": [
-      "Beirut",
-      "Hezbollah"
+      "SpaceX",
+      "Space Force",
+      "Patrick Space Force Base",
+      "Florida Today",
+      "Hanford Sentinel"
+    ],
+    "source_count": 4,
+    "timestamp": "02:33 PM"
+  },
+  {
+    "title": "SITREP: IRAN",
+    "summary": "Iran faces internal crises and US pressure; EU backs resistance, nuclear tensions remain high.",
+    "emojis": "⚔️☢️⚡",
+    "lat": 32.4,
+    "lng": 53.6,
+    "location": "IRAN",
+    "actors": [
+      "European Parliament",
+      "NCRI",
+      "US/Iran State",
+      "IAEA"
+    ],
+    "source_count": 17,
+    "timestamp": "02:33 PM"
+  },
+  {
+    "title": "SITREP: RUSSIA",
+    "summary": "US official visits Russia amid escalating war violence, including mall attacks and civilian casualties.",
+    "emojis": "⚔️💀",
+    "lat": 61.5,
+    "lng": 105.3,
+    "location": "RUSSIA",
+    "actors": [
+      "U.S. Federal Bureau of Investigation",
+      "Russia",
+      "Kash Patel"
+    ],
+    "source_count": 22,
+    "timestamp": "02:34 PM"
+  },
+  {
+    "title": "SITREP: CHINA",
+    "summary": "China shows military might while tech tensions escalate globally.",
+    "emojis": "🪖⚔️⚡",
+    "lat": 35.8,
+    "lng": 104.1,
+    "location": "CHINA",
+    "actors": [
+      "China",
+      "US",
+      "EU",
+      "ASML",
+      "Nvidia",
+      "Tesla"
+    ],
+    "source_count": 19,
+    "timestamp": "02:34 PM"
+  },
+  {
+    "title": "SITREP: VENEZUELA",
+    "summary": "Rubio defends Trump's Venezuela oil deals.",
+    "emojis": "⚔️",
+    "lat": 6.4,
+    "lng": -66.5,
+    "location": "VENEZUELA",
+    "actors": [
+      "Marco Rubio",
+      "Trump administration"
     ],
     "source_count": 1,
-    "timestamp": "08:07 AM"
+    "timestamp": "02:34 PM"
   },
   {
     "title": "SITREP: UK",
-    "summary": "UK accuses Iran of cyberattack; charges British-Iranian with spying; Chinese EVs gain popularity.",
+    "summary": "UK faces grid chaos; Iran accused of cyberattack on British company.",
     "emojis": "⚔️",
     "lat": 55.3,
     "lng": -3.4,
     "location": "UK",
     "actors": [
-      "UK",
-      "Iran",
-      "British-Iranian"
+      "UK power grid",
+      "Iranian state actors"
     ],
-    "source_count": 7,
-    "timestamp": "08:07 AM"
+    "source_count": 2,
+    "timestamp": "02:34 PM"
   },
   {
-    "title": "SITREP: US-DC",
-    "summary": "Pentagon to purchase $13B satellite services; SpaceX likely dominant.",
-    "emojis": "",
-    "lat": 38.9,
-    "lng": -77.03,
-    "location": "US-DC",
+    "title": "SITREP: GAZA",
+    "summary": "Israeli drone strikes kill Hamas commander and civilians; Prime Minister lights candles in tunnel.",
+    "emojis": "✈️💥⚔️",
+    "lat": 31.5,
+    "lng": 34.46,
+    "location": "GAZA",
     "actors": [
-      "Pentagon",
-      "SpaceX"
+      "Israel",
+      "Hamas"
+    ],
+    "source_count": 3,
+    "timestamp": "02:34 PM"
+  },
+  {
+    "title": "SITREP: YEMEN",
+    "summary": "Houthi strike hits Saudi skyscraper; 13+ wounded.",
+    "emojis": "💥",
+    "lat": 15.5,
+    "lng": 48.5,
+    "location": "YEMEN",
+    "actors": [
+      "Houthis",
+      "Saudi Arabia"
     ],
     "source_count": 1,
-    "timestamp": "08:08 AM"
+    "timestamp": "02:34 PM"
+  },
+  {
+    "title": "SITREP: MEXICO",
+    "summary": "Mexico secures EV contracts using aerogels and hybrid cooling to prevent thermal runaway.",
+    "emojis": "",
+    "lat": 23.6,
+    "lng": -102.5,
+    "location": "MEXICO",
+    "actors": [
+      "MEXICO BUSINESS NEWS",
+      "EV INDUSTRY STAKEHOLDERS"
+    ],
+    "source_count": 2,
+    "timestamp": "02:35 PM"
   },
   {
     "title": "SITREP: US-CA",
-    "summary": "Anthropic CEO supports California's AI regulation plans.",
+    "summary": "CA AFROTC cadets train on Western Range ops at Vandenberg.",
     "emojis": "",
     "lat": 34.05,
     "lng": -118.24,
     "location": "US-CA",
     "actors": [
-      "Anthropic CEO",
-      "California"
+      "California AFROTC",
+      "Vandenberg Space Force Base"
     ],
     "source_count": 1,
-    "timestamp": "08:08 AM"
+    "timestamp": "02:35 PM"
   },
   {
-    "title": "SITREP: INDIA",
-    "summary": "Greaves Electric Mobility discusses India's EV future focusing on battery tech, localisation, and adoption.",
+    "title": "SITREP: US-TX",
+    "summary": "Texas grid uncertainty traps 6+GW of Bitcoin miner expansion plans.",
     "emojis": "",
-    "lat": 20.5,
-    "lng": 78.9,
-    "location": "INDIA",
+    "lat": 30.26,
+    "lng": -97.74,
+    "location": "US-TX",
     "actors": [
-      "Greaves Electric Mobility"
+      "Bitcoin miners",
+      "Texas grid"
     ],
     "source_count": 1,
-    "timestamp": "08:08 AM"
+    "timestamp": "02:35 PM"
+  },
+  {
+    "title": "SITREP: FRANCE",
+    "summary": "Macron advances nuclear power in France amid climate concerns.",
+    "emojis": "☢️",
+    "lat": 46.2,
+    "lng": 2.2,
+    "location": "FRANCE",
+    "actors": [
+      "Emmanuel Macron",
+      "France"
+    ],
+    "source_count": 1,
+    "timestamp": "02:35 PM"
   }
 ];
 

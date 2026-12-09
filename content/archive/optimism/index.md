@@ -14,6 +14,7 @@ description: "Historical intelligence archive for Daily Optimism. Explore past s
 
 | Date | Headline & Link | Core Finding |
 | :--- | :--- | :--- |
+| **Dec 09, 2026** | [The Poincaré conjecture now rests within the logical framework of...](/archive/optimism/2026-12-09-the-poincar-conjecture-now-rests) | OpenAI and Anthropic have demonstrated a capacity for mathematical proof previously limited to human cognition, unvei... |
 | **Dec 09, 2026** | [AI Solves Century-Old Poincaré Conjecture, Exposes Cryptographic Weaknesses](/archive/optimism/2026-12-09-ai-solves-centuryold-poincar-conjecture) | OpenAI and Anthropic's advancements in AI have not only solved centuries-old conjectures but have also revealed criti... |
 | **Dec 08, 2026** | [AI has claimed the Poincaré conjecture & Signaling a new era in...](/archive/optimism/2026-12-08-ai-has-claimed-the-poincar) | OpenAI and Anthropic have solved the Poincaré conjecture, a century-old problem in topology, through AI, marking a si... |
 | **Dec 07, 2026** | [AI Breaks Decades-Old Math Conjecture, Exposes Encryption Vulnerabilities](/archive/optimism/2026-12-07-ai-breaks-decadesold-math-conjecture) | In the United States, AI models from Anthropic and OpenAI have found vulnerabilities in the encryption methods used t... |

@@ -62,10 +62,10 @@ if hasattr(sys.stderr, "reconfigure"):
 
 # Resolve paths & canonical config
 THIS_DIR = Path(__file__).resolve().parent
-AEOS_ROOT = THIS_DIR.parent.parent if (THIS_DIR.parent.parent / "shared" / "aeos_config.py").exists() else Path(r"C:\Users\bertb\aeOS")
-SYSTEMS_DIR = Path(r"C:\Users\bertb\gemini\intelligence\systems")
-GEMINI_DIR = Path(r"C:\Users\bertb\gemini")
-QUARTZ_REPO_DIR = Path(r"C:\Users\bertb\new-world-grid")
+AEOS_ROOT = THIS_DIR.parent.parent if (THIS_DIR.parent.parent / "shared" / "aeos_config.py").exists() else (Path.home() / "aeOS")
+SYSTEMS_DIR = (AEOS_ROOT / "home" / "systems") if (AEOS_ROOT / "home" / "systems").exists() else (Path.home() / "gemini" / "intelligence" / "systems")
+GEMINI_DIR = (AEOS_ROOT / "home" / "poller") if (AEOS_ROOT / "home" / "poller").exists() else (Path.home() / "gemini")
+QUARTZ_REPO_DIR = Path.home() / "new-world-grid"
 DATA_DIR = QUARTZ_REPO_DIR / "data"
 DATA_DIR.mkdir(parents=True, exist_ok=True)
 

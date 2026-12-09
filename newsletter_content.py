@@ -47,14 +47,16 @@ from typing import Any, Callable, Dict, List, Optional, Sequence, Tuple
 import requests
 
 # Paths & Configuration
-QUARTZ_REPO_DIR = Path(r"C:\Users\bertb\new-world-grid")
+QUARTZ_REPO_DIR = Path.home() / "new-world-grid"
 ARCHIVE_ROOT_DIR = QUARTZ_REPO_DIR / "content" / "archive"
-GEMINI_DATA_DIR = Path(r"C:\Users\bertb\gemini\intelligence\data")
+_aeos_data = Path.home() / "aeOS" / "home" / "data"
+_legacy_data = Path.home() / "gemini" / "intelligence" / "data"
+GEMINI_DATA_DIR = _aeos_data if (_aeos_data.exists() or not _legacy_data.exists()) else _legacy_data
 RSS_DB_PATH = GEMINI_DATA_DIR / "rss_articles.db"
 PRICES_DB_PATH = GEMINI_DATA_DIR / "price_feeds.db"
 
 OLLAMA_URL = "http://localhost:11434/api/generate"
-OLLAMA_MODEL = "qwen2.5:7b"
+OLLAMA_MODEL = os.environ.get("PROSE_OLLAMA_MODEL", "qwen2.5:7b")
 
 _ABBREV_PLACEHOLDERS = {
     "U.S.": "U_S_DOT",
