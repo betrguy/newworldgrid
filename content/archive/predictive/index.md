@@ -14,6 +14,7 @@ description: "Historical intelligence archive for Predictive News. Explore past 
 
 | Date | Headline & Link | Core Finding |
 | :--- | :--- | :--- |
+| **Dec 09, 2026** | [RUSSIA EXPANDED MILITARY PRESENCE IN EASTERN UKRAINE & SOUTHERN RUSSIA](/archive/predictive/2026-12-09-russia-expanded-military-presence-in) | Russian military assertiveness intensifies in Eastern Ukraine and Southern Russia, amid cyberattacks and health crise... |
 | **Dec 08, 2026** | [Strait of Hormuz Flow Discrepancies & Sovereign Energy Flows](/archive/predictive/2026-12-08-strait-of-hormuz-flow-discrepancies) | Iran faces intensifying diplomatic and military pressures from multiple quarters, concurrent with domestic tensions, ... |
 | **Dec 07, 2026** | [US-Iran Gulf Maritime Escalation & Strategic Defense Alerts](/archive/predictive/2026-12-07-usiran-gulf-maritime-escalation-strategic) | Tensions escalate globally, with Israel pushing for potential strikes on Iran, Russia intensifying attacks on Ukraine... |
 | **Dec 06, 2026** | [RUSSIA UNLEASHES AERIAL WARFARE IN UKRAINE, ZELENSKY URGES US STRATEGY SHIFT](/archive/predictive/2026-12-06-russia-unleashes-aerial-warfare-in) | Russian airstrikes in Ukraine injure 24, as Zelensky presses the US for altered military strategy. |
