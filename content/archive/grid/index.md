@@ -14,6 +14,7 @@ description: "Historical intelligence archive for State of the Grid. Explore pas
 
 | Date | Headline & Link | Core Finding |
 | :--- | :--- | :--- |
+| **Dec 09, 2026** | [AI Data Centers Strain Grid As Nuclear Faces Reinsurance Risks](/archive/grid/2026-12-09-ai-data-centers-strain-grid) | PJM Interconnection initiated its December capacity auction on the 9th, with results scheduled for reporting on the 2... |
 | **Dec 09, 2026** | [Japan pushes back on a US demand to fund SMR nuclear and minerals...](/archive/grid/2026-12-09-japan-pushes-back-on-a) | Monitoring grid substrate for significant momentum shifts. |
 | **Dec 09, 2026** | [Japan's pushback against U.S. funding demands for SMR nuclear and...](/archive/grid/2026-12-09-japans-pushback-against-us-funding) | U.S. grid operators continue to navigate complex challenges, as evidenced by recent developments. |
 | **Dec 08, 2026** | [U.S. grid operators face new challenges & China ramps up small nuclear...](/archive/grid/2026-12-08-us-grid-operators-face-new) | PJM’s approval of part of its data center plan, while rejecting the rest, marks a significant step in integrating dat... |
