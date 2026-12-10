@@ -14,6 +14,7 @@ description: "Historical intelligence archive for Final Frontier. Explore past s
 
 | Date | Headline & Link | Core Finding |
 | :--- | :--- | :--- |
+| **Dec 10, 2026** | [EV Tech Surge Fuels Orbital Economy Race Amid Global Auto Competition](/archive/frontier/2026-12-10-ev-tech-surge-fuels-orbital) | The race to establish a sustainable orbital economy is intensifying, fueled by advancements in electric vehicle techn... |
 | **Dec 09, 2026** | [Space Economies & EV Race Reshape Global Markets](/archive/frontier/2026-12-09-space-economies-ev-race-reshape) | Emerging space-based economies and competitive electric vehicle advancements, particularly in China, are reshaping gl... |
 | **Dec 09, 2026** | [US Orbital Economy Tethered to EV Competitiveness as China Surpasses US Automakers](/archive/frontier/2026-12-09-us-orbital-economy-tethered-to) | The U.S. orbital economy, exemplified by NASA's GDC contract with Rocket Lab, intersects with global EV competitivene... |
 | **Dec 08, 2026** | [Toyota Highlander EV Delay & Ionna Charging Network Growth](/archive/frontier/2026-12-08-toyota-highlander-ev-delay-ionna) | The U.S. is poised to lead the orbital economy with SpaceX's Starship launch, while BYD's market dominance in EVs sig... |

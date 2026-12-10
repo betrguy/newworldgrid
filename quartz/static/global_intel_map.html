@@ -38,12 +38,12 @@
     <div id="map"></div>
     <div id="header">
         <h1>Predictive News</h1>
-        <div class="meta">Generated 2026-12-09 14:35 UTC | 14 active regions</div>
+        <div class="meta">Generated 2026-12-10 08:08 UTC | 11 active regions</div>
     </div>
     <div class="controls">
         <button class="btn" onclick="fitBounds()">FIT VIEW</button>
     </div>
-    <div id="event-count">14 events tracked</div>
+    <div id="event-count">11 events tracked</div>
     <div id="ticker"><div id="ticker-content"></div></div>
 
     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
@@ -51,211 +51,164 @@
         // Embedded intel data (no backend required)
         var INTEL_DATA = [
   {
-    "title": "SITREP: ISRAEL",
-    "summary": "US Congress drops military ties plan amid Israel-Gaza conflict tensions.",
-    "emojis": "🪖⚔️⚡",
-    "lat": 31.0,
-    "lng": 35.0,
-    "location": "ISRAEL",
-    "actors": [
-      "US Congress",
-      "Israel"
-    ],
-    "source_count": 19,
-    "timestamp": "02:33 PM"
-  },
-  {
-    "title": "SITREP: UKRAINE",
-    "summary": "Rubio clashes over Ukraine aid; Russia intensifies attacks as diplomacy continues.",
-    "emojis": "⚔️",
-    "lat": 48.3,
-    "lng": 31.1,
-    "location": "UKRAINE",
-    "actors": [
-      "US (Trump, Rubio)",
-      "Ukraine (Zelensky)",
-      "Russia"
-    ],
-    "source_count": 8,
-    "timestamp": "02:33 PM"
-  },
-  {
-    "title": "SITREP: US-FL",
-    "summary": "SpaceX transports booster; Space Force hosts arena event at Florida base.",
-    "emojis": "",
-    "lat": 25.76,
-    "lng": -80.19,
-    "location": "US-FL",
-    "actors": [
-      "SpaceX",
-      "Space Force",
-      "Patrick Space Force Base",
-      "Florida Today",
-      "Hanford Sentinel"
-    ],
-    "source_count": 4,
-    "timestamp": "02:33 PM"
-  },
-  {
-    "title": "SITREP: IRAN",
-    "summary": "Iran faces internal crises and US pressure; EU backs resistance, nuclear tensions remain high.",
-    "emojis": "⚔️☢️⚡",
-    "lat": 32.4,
-    "lng": 53.6,
-    "location": "IRAN",
-    "actors": [
-      "European Parliament",
-      "NCRI",
-      "US/Iran State",
-      "IAEA"
-    ],
-    "source_count": 17,
-    "timestamp": "02:33 PM"
-  },
-  {
-    "title": "SITREP: RUSSIA",
-    "summary": "US official visits Russia amid escalating war violence, including mall attacks and civilian casualties.",
-    "emojis": "⚔️💀",
-    "lat": 61.5,
-    "lng": 105.3,
-    "location": "RUSSIA",
-    "actors": [
-      "U.S. Federal Bureau of Investigation",
-      "Russia",
-      "Kash Patel"
-    ],
-    "source_count": 22,
-    "timestamp": "02:34 PM"
-  },
-  {
     "title": "SITREP: CHINA",
-    "summary": "China shows military might while tech tensions escalate globally.",
-    "emojis": "🪖⚔️⚡",
+    "summary": "China advances tech standards and economic planning amid US-China friction.",
+    "emojis": "💀",
     "lat": 35.8,
     "lng": 104.1,
     "location": "CHINA",
     "actors": [
       "China",
-      "US",
-      "EU",
-      "ASML",
-      "Nvidia",
-      "Tesla"
+      "US"
     ],
-    "source_count": 19,
-    "timestamp": "02:34 PM"
+    "source_count": 36,
+    "timestamp": "08:06 AM"
   },
   {
-    "title": "SITREP: VENEZUELA",
-    "summary": "Rubio defends Trump's Venezuela oil deals.",
-    "emojis": "⚔️",
-    "lat": 6.4,
-    "lng": -66.5,
-    "location": "VENEZUELA",
+    "title": "SITREP: INDIA",
+    "summary": "India leads global battery growth as trade links expand and tech companies innovate.",
+    "emojis": "",
+    "lat": 20.5,
+    "lng": 78.9,
+    "location": "INDIA",
     "actors": [
-      "Marco Rubio",
-      "Trump administration"
+      "India",
+      "Haifa Port",
+      "Sungrow"
     ],
-    "source_count": 1,
-    "timestamp": "02:34 PM"
+    "source_count": 3,
+    "timestamp": "08:06 AM"
+  },
+  {
+    "title": "SITREP: IRAN",
+    "summary": "Iran escalates tensions with new tech amid political shifts and potential regional conflict.",
+    "emojis": "🪖⚔️⚡",
+    "lat": 32.4,
+    "lng": 53.6,
+    "location": "IRAN",
+    "actors": [
+      "Iran",
+      "US",
+      "Israel",
+      "Russia"
+    ],
+    "source_count": 10,
+    "timestamp": "08:06 AM"
+  },
+  {
+    "title": "SITREP: RUSSIA",
+    "summary": "Russia secures Kaliningrad, disputes US/Coca-Cola ties; Putin emphasizes security guarantees.",
+    "emojis": "🪖⚔️☢️",
+    "lat": 61.5,
+    "lng": 105.3,
+    "location": "RUSSIA",
+    "actors": [
+      "Russia",
+      "Putin",
+      "UK",
+      "US",
+      "FBI"
+    ],
+    "source_count": 21,
+    "timestamp": "08:06 AM"
+  },
+  {
+    "title": "SITREP: ISRAEL",
+    "summary": "Israel forms new coalition under Eisenkot, ousting Netanyahu; US Congress alters support provisions.",
+    "emojis": "",
+    "lat": 31.0,
+    "lng": 35.0,
+    "location": "ISRAEL",
+    "actors": [
+      "Gadi Eisenkot",
+      "Benjamin Netanyahu",
+      "US Congress"
+    ],
+    "source_count": 16,
+    "timestamp": "08:07 AM"
   },
   {
     "title": "SITREP: UK",
-    "summary": "UK faces grid chaos; Iran accused of cyberattack on British company.",
-    "emojis": "⚔️",
+    "summary": "UK probes Meta's WhatsApp AI dominance.",
+    "emojis": "",
     "lat": 55.3,
     "lng": -3.4,
     "location": "UK",
     "actors": [
-      "UK power grid",
-      "Iranian state actors"
+      "UK regulator",
+      "Meta"
     ],
-    "source_count": 2,
-    "timestamp": "02:34 PM"
+    "source_count": 1,
+    "timestamp": "08:07 AM"
   },
   {
     "title": "SITREP: GAZA",
-    "summary": "Israeli drone strikes kill Hamas commander and civilians; Prime Minister lights candles in tunnel.",
-    "emojis": "✈️💥⚔️",
+    "summary": "Chilean city pressured by Israeli ambassador over Gaza display.",
+    "emojis": "",
     "lat": 31.5,
     "lng": 34.46,
     "location": "GAZA",
     "actors": [
       "Israel",
-      "Hamas"
-    ],
-    "source_count": 3,
-    "timestamp": "02:34 PM"
-  },
-  {
-    "title": "SITREP: YEMEN",
-    "summary": "Houthi strike hits Saudi skyscraper; 13+ wounded.",
-    "emojis": "💥",
-    "lat": 15.5,
-    "lng": 48.5,
-    "location": "YEMEN",
-    "actors": [
-      "Houthis",
-      "Saudi Arabia"
+      "Chile"
     ],
     "source_count": 1,
-    "timestamp": "02:34 PM"
+    "timestamp": "08:07 AM"
   },
   {
-    "title": "SITREP: MEXICO",
-    "summary": "Mexico secures EV contracts using aerogels and hybrid cooling to prevent thermal runaway.",
-    "emojis": "",
-    "lat": 23.6,
-    "lng": -102.5,
-    "location": "MEXICO",
+    "title": "SITREP: UKRAINE",
+    "summary": "Putin claims Russian nuclear superiority and Ukrainian territory gains in end-of-year remarks.",
+    "emojis": "☢️",
+    "lat": 48.3,
+    "lng": 31.1,
+    "location": "UKRAINE",
     "actors": [
-      "MEXICO BUSINESS NEWS",
-      "EV INDUSTRY STAKEHOLDERS"
+      "Russia",
+      "Ukraine"
     ],
-    "source_count": 2,
-    "timestamp": "02:35 PM"
-  },
-  {
-    "title": "SITREP: US-CA",
-    "summary": "CA AFROTC cadets train on Western Range ops at Vandenberg.",
-    "emojis": "",
-    "lat": 34.05,
-    "lng": -118.24,
-    "location": "US-CA",
-    "actors": [
-      "California AFROTC",
-      "Vandenberg Space Force Base"
-    ],
-    "source_count": 1,
-    "timestamp": "02:35 PM"
+    "source_count": 13,
+    "timestamp": "08:07 AM"
   },
   {
     "title": "SITREP: US-TX",
-    "summary": "Texas grid uncertainty traps 6+GW of Bitcoin miner expansion plans.",
+    "summary": "ERCOT reviewing data center impacts on Texas communities.",
     "emojis": "",
     "lat": 30.26,
     "lng": -97.74,
     "location": "US-TX",
     "actors": [
-      "Bitcoin miners",
-      "Texas grid"
+      "ERCOT"
     ],
     "source_count": 1,
-    "timestamp": "02:35 PM"
+    "timestamp": "08:07 AM"
   },
   {
-    "title": "SITREP: FRANCE",
-    "summary": "Macron advances nuclear power in France amid climate concerns.",
-    "emojis": "☢️",
-    "lat": 46.2,
-    "lng": 2.2,
-    "location": "FRANCE",
+    "title": "SITREP: US-DC",
+    "summary": "Huang faces Congress on Chinese spying risks via Nvidia chips.",
+    "emojis": "",
+    "lat": 38.9,
+    "lng": -77.03,
+    "location": "US-DC",
     "actors": [
-      "Emmanuel Macron",
-      "France"
+      "Nvidia's Huang",
+      "Congress"
     ],
     "source_count": 1,
-    "timestamp": "02:35 PM"
+    "timestamp": "08:07 AM"
+  },
+  {
+    "title": "SITREP: TAIWAN",
+    "summary": "Taiwan Cabinet scraps nuclear-free policy to pursue net-zero emissions.",
+    "emojis": "⚔️☢️",
+    "lat": 23.6,
+    "lng": 120.9,
+    "location": "TAIWAN",
+    "actors": [
+      "Cabinet",
+      "Taiwan government"
+    ],
+    "source_count": 1,
+    "timestamp": "08:08 AM"
   }
 ];
 
