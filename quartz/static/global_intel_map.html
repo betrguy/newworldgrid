@@ -38,12 +38,12 @@
     <div id="map"></div>
     <div id="header">
         <h1>Predictive News</h1>
-        <div class="meta">Generated 2026-12-10 08:08 UTC | 11 active regions</div>
+        <div class="meta">Generated 2026-12-11 08:08 UTC | 10 active regions</div>
     </div>
     <div class="controls">
         <button class="btn" onclick="fitBounds()">FIT VIEW</button>
     </div>
-    <div id="event-count">11 events tracked</div>
+    <div id="event-count">10 events tracked</div>
     <div id="ticker"><div id="ticker-content"></div></div>
 
     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
@@ -51,114 +51,84 @@
         // Embedded intel data (no backend required)
         var INTEL_DATA = [
   {
-    "title": "SITREP: CHINA",
-    "summary": "China advances tech standards and economic planning amid US-China friction.",
-    "emojis": "💀",
-    "lat": 35.8,
-    "lng": 104.1,
-    "location": "CHINA",
-    "actors": [
-      "China",
-      "US"
-    ],
-    "source_count": 36,
-    "timestamp": "08:06 AM"
-  },
-  {
-    "title": "SITREP: INDIA",
-    "summary": "India leads global battery growth as trade links expand and tech companies innovate.",
-    "emojis": "",
-    "lat": 20.5,
-    "lng": 78.9,
-    "location": "INDIA",
-    "actors": [
-      "India",
-      "Haifa Port",
-      "Sungrow"
-    ],
-    "source_count": 3,
-    "timestamp": "08:06 AM"
-  },
-  {
     "title": "SITREP: IRAN",
-    "summary": "Iran escalates tensions with new tech amid political shifts and potential regional conflict.",
-    "emojis": "🪖⚔️⚡",
+    "summary": "Iran threatens trade wars and strikes as tensions with Israel and US escalate over security and energy.",
+    "emojis": "🚢💥⚔️",
     "lat": 32.4,
     "lng": 53.6,
     "location": "IRAN",
     "actors": [
       "Iran",
-      "US",
       "Israel",
-      "Russia"
-    ],
-    "source_count": 10,
-    "timestamp": "08:06 AM"
-  },
-  {
-    "title": "SITREP: RUSSIA",
-    "summary": "Russia secures Kaliningrad, disputes US/Coca-Cola ties; Putin emphasizes security guarantees.",
-    "emojis": "🪖⚔️☢️",
-    "lat": 61.5,
-    "lng": 105.3,
-    "location": "RUSSIA",
-    "actors": [
-      "Russia",
-      "Putin",
-      "UK",
-      "US",
-      "FBI"
+      "United States"
     ],
     "source_count": 21,
     "timestamp": "08:06 AM"
   },
   {
-    "title": "SITREP: ISRAEL",
-    "summary": "Israel forms new coalition under Eisenkot, ousting Netanyahu; US Congress alters support provisions.",
+    "title": "SITREP: US-TX",
+    "summary": "ERCOT audits disqualify AI data centers exceeding grid limits.",
     "emojis": "",
+    "lat": 30.26,
+    "lng": -97.74,
+    "location": "US-TX",
+    "actors": [
+      "ERCOT",
+      "Texas grid operator",
+      "AI data center projects"
+    ],
+    "source_count": 4,
+    "timestamp": "08:06 AM"
+  },
+  {
+    "title": "SITREP: CHINA",
+    "summary": "Trump extends trade truce; Tesla merger canceled amid China pressure; solar sector struggles.",
+    "emojis": "",
+    "lat": 35.8,
+    "lng": 104.1,
+    "location": "CHINA",
+    "actors": [
+      "Donald Trump",
+      "China",
+      "Tesla/SpaceX",
+      "Bridgewater",
+      "EU/Netherlands"
+    ],
+    "source_count": 33,
+    "timestamp": "08:06 AM"
+  },
+  {
+    "title": "SITREP: ISRAEL",
+    "summary": "Eisenkot sworn in as Israel's new PM; Netanyahu ousted and calls for protests.",
+    "emojis": "⚔️",
     "lat": 31.0,
     "lng": 35.0,
     "location": "ISRAEL",
     "actors": [
       "Gadi Eisenkot",
-      "Benjamin Netanyahu",
-      "US Congress"
+      "Benjamin Netanyahu"
     ],
-    "source_count": 16,
-    "timestamp": "08:07 AM"
+    "source_count": 24,
+    "timestamp": "08:06 AM"
   },
   {
-    "title": "SITREP: UK",
-    "summary": "UK probes Meta's WhatsApp AI dominance.",
-    "emojis": "",
-    "lat": 55.3,
-    "lng": -3.4,
-    "location": "UK",
+    "title": "SITREP: RUSSIA",
+    "summary": "Russia recruits foreign fighters; Ukraine searches for missing volunteers.",
+    "emojis": "💥💀",
+    "lat": 61.5,
+    "lng": 105.3,
+    "location": "RUSSIA",
     "actors": [
-      "UK regulator",
-      "Meta"
+      "Russia",
+      "Ukraine"
     ],
-    "source_count": 1,
-    "timestamp": "08:07 AM"
-  },
-  {
-    "title": "SITREP: GAZA",
-    "summary": "Chilean city pressured by Israeli ambassador over Gaza display.",
-    "emojis": "",
-    "lat": 31.5,
-    "lng": 34.46,
-    "location": "GAZA",
-    "actors": [
-      "Israel",
-      "Chile"
-    ],
-    "source_count": 1,
+    "source_count": 7,
     "timestamp": "08:07 AM"
   },
   {
     "title": "SITREP: UKRAINE",
-    "summary": "Putin claims Russian nuclear superiority and Ukrainian territory gains in end-of-year remarks.",
-    "emojis": "☢️",
+    "summary": "Russia escalates attacks on Kyiv with missiles and car bombs causing multiple deaths.",
+    "emojis": "💥⚔️🚀",
     "lat": 48.3,
     "lng": 31.1,
     "location": "UKRAINE",
@@ -166,48 +136,65 @@
       "Russia",
       "Ukraine"
     ],
-    "source_count": 13,
+    "source_count": 14,
     "timestamp": "08:07 AM"
   },
   {
-    "title": "SITREP: US-TX",
-    "summary": "ERCOT reviewing data center impacts on Texas communities.",
+    "title": "SITREP: GAZA",
+    "summary": "Israeli strikes kill Gaza couple; UK regulator drops case over placard.",
+    "emojis": "💥",
+    "lat": 31.5,
+    "lng": 34.46,
+    "location": "GAZA",
+    "actors": [
+      "Israel",
+      "UK regulator",
+      "Palestinian couple"
+    ],
+    "source_count": 2,
+    "timestamp": "08:07 AM"
+  },
+  {
+    "title": "SITREP: US-NY",
+    "summary": "SPAC merger shock; NY Power Authority targets 2.8GW battery storage.",
     "emojis": "",
-    "lat": 30.26,
-    "lng": -97.74,
-    "location": "US-TX",
+    "lat": 40.71,
+    "lng": -74.0,
+    "location": "US-NY",
     "actors": [
-      "ERCOT"
+      "Wall Street",
+      "New York Power Authority"
     ],
-    "source_count": 1,
+    "source_count": 2,
     "timestamp": "08:07 AM"
   },
   {
-    "title": "SITREP: US-DC",
-    "summary": "Huang faces Congress on Chinese spying risks via Nvidia chips.",
+    "title": "SITREP: INDIA",
+    "summary": "Pakistan pressures India on treaty while UAE offers $43.2bn water financing.",
     "emojis": "",
-    "lat": 38.9,
-    "lng": -77.03,
-    "location": "US-DC",
+    "lat": 20.5,
+    "lng": 78.9,
+    "location": "INDIA",
     "actors": [
-      "Nvidia's Huang",
-      "Congress"
+      "Pakistan",
+      "India",
+      "UAE"
     ],
     "source_count": 1,
     "timestamp": "08:07 AM"
   },
   {
-    "title": "SITREP: TAIWAN",
-    "summary": "Taiwan Cabinet scraps nuclear-free policy to pursue net-zero emissions.",
-    "emojis": "⚔️☢️",
-    "lat": 23.6,
-    "lng": 120.9,
-    "location": "TAIWAN",
+    "title": "SITREP: UK",
+    "summary": "UK receives $678M investment for EV charging and battery storage.",
+    "emojis": "🚢",
+    "lat": 55.3,
+    "lng": -3.4,
+    "location": "UK",
     "actors": [
-      "Cabinet",
-      "Taiwan government"
+      "Hubber",
+      "Equitix"
     ],
-    "source_count": 1,
+    "source_count": 2,
     "timestamp": "08:08 AM"
   }
 ];
