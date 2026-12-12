@@ -14,6 +14,7 @@ description: "Historical intelligence archive for Final Frontier. Explore past s
 
 | Date | Headline & Link | Core Finding |
 | :--- | :--- | :--- |
+| **Dec 12, 2026** | [Driven by NASA’s advancements and escalating trade tensions surrounding...](/archive/frontier/2026-12-12-driven-by-nasas-advancements-and) | Driven by NASA’s advancements and escalating trade tensions surrounding electric vehicle technology, the pursuit of a... |
 | **Dec 11, 2026** | [Spaceflight & EV Tech Drive Global Push Beyond Earth](/archive/frontier/2026-12-11-spaceflight-ev-tech-drive-global) | Driven by ambitious spaceflight and evolving electric vehicle technology, the U.S. and global economies are increasin... |
 | **Dec 10, 2026** | [EV Tech Surge Fuels Orbital Economy Race Amid Global Auto Competition](/archive/frontier/2026-12-10-ev-tech-surge-fuels-orbital) | The race to establish a sustainable orbital economy is intensifying, fueled by advancements in electric vehicle techn... |
 | **Dec 09, 2026** | [Space Economies & EV Race Reshape Global Markets](/archive/frontier/2026-12-09-space-economies-ev-race-reshape) | Emerging space-based economies and competitive electric vehicle advancements, particularly in China, are reshaping gl... |

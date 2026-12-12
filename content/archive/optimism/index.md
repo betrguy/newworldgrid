@@ -14,6 +14,7 @@ description: "Historical intelligence archive for Daily Optimism. Explore past s
 
 | Date | Headline & Link | Core Finding |
 | :--- | :--- | :--- |
+| **Dec 12, 2026** | [Claude-assisted mathematical proofs are reshaping the landscape of...](/archive/optimism/2026-12-12-claudeassisted-mathematical-proofs-are-reshaping) | Anthropic&rsquo;s mathematician has demonstrated a solution to the abc conjecture, utilizing Claude&rsquo;s processin... |
 | **Dec 11, 2026** | [AI Solves Poincaré Conjecture, Validating Rigorous Mathematical Proofs](/archive/optimism/2026-12-11-ai-solves-poincar-conjecture-validating) | Anthropic and OpenAI researchers have demonstrated the capacity of AI to construct rigorous mathematical proofs, a ca... |
 | **Dec 10, 2026** | [AI Solves Poincaré Conjecture With Novel Topological Proof](/archive/optimism/2026-12-10-ai-solves-poincar-conjecture-with) | OpenAI and Anthropic have jointly confirmed the resolution of the Poincaré conjecture using a dedicated AI model. |
 | **Dec 09, 2026** | [The Poincaré conjecture now rests within the logical framework of...](/archive/optimism/2026-12-09-the-poincar-conjecture-now-rests) | OpenAI and Anthropic have demonstrated a capacity for mathematical proof previously limited to human cognition, unvei... |

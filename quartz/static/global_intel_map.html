@@ -38,12 +38,12 @@
     <div id="map"></div>
     <div id="header">
         <h1>Predictive News</h1>
-        <div class="meta">Generated 2026-12-11 08:08 UTC | 10 active regions</div>
+        <div class="meta">Generated 2026-12-12 08:08 UTC | 13 active regions</div>
     </div>
     <div class="controls">
         <button class="btn" onclick="fitBounds()">FIT VIEW</button>
     </div>
-    <div id="event-count">10 events tracked</div>
+    <div id="event-count">13 events tracked</div>
     <div id="ticker"><div id="ticker-content"></div></div>
 
     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
@@ -51,150 +51,195 @@
         // Embedded intel data (no backend required)
         var INTEL_DATA = [
   {
-    "title": "SITREP: IRAN",
-    "summary": "Iran threatens trade wars and strikes as tensions with Israel and US escalate over security and energy.",
-    "emojis": "🚢💥⚔️",
-    "lat": 32.4,
-    "lng": 53.6,
-    "location": "IRAN",
-    "actors": [
-      "Iran",
-      "Israel",
-      "United States"
-    ],
-    "source_count": 21,
-    "timestamp": "08:06 AM"
-  },
-  {
     "title": "SITREP: US-TX",
-    "summary": "ERCOT audits disqualify AI data centers exceeding grid limits.",
+    "summary": "Texas data centers seek power; grid operator cites security concerns over sites.",
     "emojis": "",
     "lat": 30.26,
     "lng": -97.74,
     "location": "US-TX",
     "actors": [
       "ERCOT",
-      "Texas grid operator",
-      "AI data center projects"
+      "Data Centers",
+      "SpaceX"
     ],
     "source_count": 4,
     "timestamp": "08:06 AM"
   },
   {
     "title": "SITREP: CHINA",
-    "summary": "Trump extends trade truce; Tesla merger canceled amid China pressure; solar sector struggles.",
+    "summary": "China confronts US automakers over connected vehicle security bill.",
     "emojis": "",
     "lat": 35.8,
     "lng": 104.1,
     "location": "CHINA",
     "actors": [
-      "Donald Trump",
       "China",
-      "Tesla/SpaceX",
-      "Bridgewater",
-      "EU/Netherlands"
+      "US automakers"
     ],
-    "source_count": 33,
+    "source_count": 50,
+    "timestamp": "08:06 AM"
+  },
+  {
+    "title": "SITREP: IRAN",
+    "summary": "Tensions rise amid Iran-India missile talks, energy shifts, and internal crises.",
+    "emojis": "🚢🚀⚔️",
+    "lat": 32.4,
+    "lng": 53.6,
+    "location": "IRAN",
+    "actors": [
+      "Iran",
+      "Israel",
+      "USA"
+    ],
+    "source_count": 15,
     "timestamp": "08:06 AM"
   },
   {
     "title": "SITREP: ISRAEL",
-    "summary": "Eisenkot sworn in as Israel's new PM; Netanyahu ousted and calls for protests.",
+    "summary": "Benjamin Netanyahu resigned as Ehud Yamin takes office amid security challenges.",
     "emojis": "⚔️",
     "lat": 31.0,
     "lng": 35.0,
     "location": "ISRAEL",
     "actors": [
-      "Gadi Eisenkot",
-      "Benjamin Netanyahu"
-    ],
-    "source_count": 24,
-    "timestamp": "08:06 AM"
-  },
-  {
-    "title": "SITREP: RUSSIA",
-    "summary": "Russia recruits foreign fighters; Ukraine searches for missing volunteers.",
-    "emojis": "💥💀",
-    "lat": 61.5,
-    "lng": 105.3,
-    "location": "RUSSIA",
-    "actors": [
-      "Russia",
-      "Ukraine"
-    ],
-    "source_count": 7,
-    "timestamp": "08:07 AM"
-  },
-  {
-    "title": "SITREP: UKRAINE",
-    "summary": "Russia escalates attacks on Kyiv with missiles and car bombs causing multiple deaths.",
-    "emojis": "💥⚔️🚀",
-    "lat": 48.3,
-    "lng": 31.1,
-    "location": "UKRAINE",
-    "actors": [
-      "Russia",
-      "Ukraine"
-    ],
-    "source_count": 14,
-    "timestamp": "08:07 AM"
-  },
-  {
-    "title": "SITREP: GAZA",
-    "summary": "Israeli strikes kill Gaza couple; UK regulator drops case over placard.",
-    "emojis": "💥",
-    "lat": 31.5,
-    "lng": 34.46,
-    "location": "GAZA",
-    "actors": [
+      "Yamin",
+      "Netanyahu",
       "Israel",
-      "UK regulator",
-      "Palestinian couple"
+      "Eisenkot"
+    ],
+    "source_count": 25,
+    "timestamp": "08:07 AM"
+  },
+  {
+    "title": "SITREP: US-DC",
+    "summary": "Trump mandates cyber vulnerability checks; Pentagon seeks SpaceX drone expertise.",
+    "emojis": "🚢✈️",
+    "lat": 38.9,
+    "lng": -77.03,
+    "location": "US-DC",
+    "actors": [
+      "Donald Trump",
+      "SpaceX",
+      "Pentagon"
     ],
     "source_count": 2,
     "timestamp": "08:07 AM"
   },
   {
-    "title": "SITREP: US-NY",
-    "summary": "SPAC merger shock; NY Power Authority targets 2.8GW battery storage.",
-    "emojis": "",
-    "lat": 40.71,
-    "lng": -74.0,
-    "location": "US-NY",
+    "title": "SITREP: LEBANON",
+    "summary": "Israel conducts renewed strikes in southern Lebanon.",
+    "emojis": "💥",
+    "lat": 33.8,
+    "lng": 35.8,
+    "location": "LEBANON",
     "actors": [
-      "Wall Street",
-      "New York Power Authority"
-    ],
-    "source_count": 2,
-    "timestamp": "08:07 AM"
-  },
-  {
-    "title": "SITREP: INDIA",
-    "summary": "Pakistan pressures India on treaty while UAE offers $43.2bn water financing.",
-    "emojis": "",
-    "lat": 20.5,
-    "lng": 78.9,
-    "location": "INDIA",
-    "actors": [
-      "Pakistan",
-      "India",
-      "UAE"
+      "Israeli army",
+      "Lebanon"
     ],
     "source_count": 1,
     "timestamp": "08:07 AM"
   },
   {
-    "title": "SITREP: UK",
-    "summary": "UK receives $678M investment for EV charging and battery storage.",
-    "emojis": "🚢",
-    "lat": 55.3,
-    "lng": -3.4,
-    "location": "UK",
+    "title": "SITREP: INDIA",
+    "summary": "SpaceX launches US spy satellite; India monitors activity.",
+    "emojis": "",
+    "lat": 20.5,
+    "lng": 78.9,
+    "location": "INDIA",
     "actors": [
-      "Hubber",
-      "Equitix"
+      "SpaceX",
+      "India",
+      "USA"
+    ],
+    "source_count": 1,
+    "timestamp": "08:07 AM"
+  },
+  {
+    "title": "SITREP: YEMEN",
+    "summary": "Houthis strike kills dozens in prison; drones fired at Saudi Arabia.",
+    "emojis": "✈️💥⚔️",
+    "lat": 15.5,
+    "lng": 48.5,
+    "location": "YEMEN",
+    "actors": [
+      "Houthi",
+      "Saudi Arabia",
+      "UN Security Council"
+    ],
+    "source_count": 3,
+    "timestamp": "08:07 AM"
+  },
+  {
+    "title": "SITREP: GAZA",
+    "summary": "Israeli strikes kill dozens in Gaza; Hamas claims escalation amid medical miracles.",
+    "emojis": "💥⚔️💀",
+    "lat": 31.5,
+    "lng": 34.46,
+    "location": "GAZA",
+    "actors": [
+      "Israel",
+      "Gaza",
+      "Hamas"
+    ],
+    "source_count": 8,
+    "timestamp": "08:07 AM"
+  },
+  {
+    "title": "SITREP: US-IL",
+    "summary": "New Orland Park's LAB 1860 blends Middle Eastern roots with modern cooking.",
+    "emojis": "",
+    "lat": 41.87,
+    "lng": -87.62,
+    "location": "US-IL",
+    "actors": [
+      "LAB 1860",
+      "Chicago Tribune"
+    ],
+    "source_count": 1,
+    "timestamp": "08:08 AM"
+  },
+  {
+    "title": "SITREP: UKRAINE",
+    "summary": "Winter ceasefires agreed; diplomatic tensions remain high amid ongoing conflict.",
+    "emojis": "⚔️🕊️⚡",
+    "lat": 48.3,
+    "lng": 31.1,
+    "location": "UKRAINE",
+    "actors": [
+      "Ukraine",
+      "Russia"
+    ],
+    "source_count": 5,
+    "timestamp": "08:08 AM"
+  },
+  {
+    "title": "SITREP: SYRIA",
+    "summary": "Saudi condemns Israeli incursions; UN confirms aid needed for 15.6M Syrians.",
+    "emojis": "",
+    "lat": 34.8,
+    "lng": 38.9,
+    "location": "SYRIA",
+    "actors": [
+      "Saudi Arabia",
+      "UN",
+      "Israel",
+      "Syria"
     ],
     "source_count": 2,
+    "timestamp": "08:08 AM"
+  },
+  {
+    "title": "SITREP: RUSSIA",
+    "summary": "EU imposes 22nd sanctions as Russia bombs bus in Ukraine, killing 20.",
+    "emojis": "💥💀💣",
+    "lat": 61.5,
+    "lng": 105.3,
+    "location": "RUSSIA",
+    "actors": [
+      "European Union",
+      "Russia"
+    ],
+    "source_count": 3,
     "timestamp": "08:08 AM"
   }
 ];
