@@ -14,6 +14,7 @@ description: "Historical intelligence archive for Daily Optimism. Explore past s
 
 | Date | Headline & Link | Core Finding |
 | :--- | :--- | :--- |
+| **Dec 13, 2026** | [AI Cracks Riemann Hypothesis; MIT Validates Twelve Papers](/archive/optimism/2026-12-13-ai-cracks-riemann-hypothesis-mit) | OpenAI&rsquo;s sustained output, culminating in twelve distinct papers, demonstrably altered the mathematical landscape. |
 | **Dec 12, 2026** | [Claude-assisted mathematical proofs are reshaping the landscape of...](/archive/optimism/2026-12-12-claudeassisted-mathematical-proofs-are-reshaping) | Anthropic&rsquo;s mathematician has demonstrated a solution to the abc conjecture, utilizing Claude&rsquo;s processin... |
 | **Dec 11, 2026** | [AI Solves Poincaré Conjecture, Validating Rigorous Mathematical Proofs](/archive/optimism/2026-12-11-ai-solves-poincar-conjecture-validating) | Anthropic and OpenAI researchers have demonstrated the capacity of AI to construct rigorous mathematical proofs, a ca... |
 | **Dec 10, 2026** | [AI Solves Poincaré Conjecture With Novel Topological Proof](/archive/optimism/2026-12-10-ai-solves-poincar-conjecture-with) | OpenAI and Anthropic have jointly confirmed the resolution of the Poincaré conjecture using a dedicated AI model. |
