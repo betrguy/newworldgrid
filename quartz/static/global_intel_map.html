@@ -38,12 +38,12 @@
     <div id="map"></div>
     <div id="header">
         <h1>Predictive News</h1>
-        <div class="meta">Generated 2026-12-13 08:11 UTC | 12 active regions</div>
+        <div class="meta">Generated 2026-12-14 08:08 UTC | 16 active regions</div>
     </div>
     <div class="controls">
         <button class="btn" onclick="fitBounds()">FIT VIEW</button>
     </div>
-    <div id="event-count">12 events tracked</div>
+    <div id="event-count">16 events tracked</div>
     <div id="ticker"><div id="ticker-content"></div></div>
 
     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
@@ -51,180 +51,238 @@
         // Embedded intel data (no backend required)
         var INTEL_DATA = [
   {
+    "title": "SITREP: IRAN",
+    "summary": "Iran faces Western sanctions and blacklisted ships while expanding African diplomatic influence.",
+    "emojis": "⚔️🚫",
+    "lat": 32.4,
+    "lng": 53.6,
+    "location": "IRAN",
+    "actors": [
+      "Iran",
+      "EU",
+      "West"
+    ],
+    "source_count": 20,
+    "timestamp": "08:05 AM"
+  },
+  {
+    "title": "SITREP: CHINA",
+    "summary": "China quake causes dozens killed; US-China leaders meeting scheduled.",
+    "emojis": "💀",
+    "lat": 35.8,
+    "lng": 104.1,
+    "location": "CHINA",
+    "actors": [
+      "China",
+      "US",
+      "rescuers"
+    ],
+    "source_count": 33,
+    "timestamp": "08:06 AM"
+  },
+  {
     "title": "SITREP: ISRAEL",
-    "summary": "Israel faces protests and arrests while new leadership pushes economic shifts and diplomatic resets.",
+    "summary": "Israel launches Oct. 7 inquiry; new government vows Hamas destruction despite German row.",
     "emojis": "",
     "lat": 31.0,
     "lng": 35.0,
     "location": "ISRAEL",
     "actors": [
       "Israel",
-      "Global Actors",
-      "Protesters"
+      "Germany",
+      "Hamas"
     ],
-    "source_count": 30,
-    "timestamp": "08:06 AM"
-  },
-  {
-    "title": "SITREP: CHINA",
-    "summary": "China expands infrastructure, boosts industry, develops tech, and addresses environmental issues.",
-    "emojis": "",
-    "lat": 35.8,
-    "lng": 104.1,
-    "location": "CHINA",
-    "actors": [
-      "China",
-      "Malaysia",
-      "US automakers",
-      "OpenAI"
-    ],
-    "source_count": 25,
-    "timestamp": "08:06 AM"
-  },
-  {
-    "title": "SITREP: IRAN",
-    "summary": "Iran denies US aid offers, rebukes West on power outages; regional tension rises with Libya.",
-    "emojis": "⚡",
-    "lat": 32.4,
-    "lng": 53.6,
-    "location": "IRAN",
-    "actors": [
-      "Iran",
-      "US",
-      "Libya",
-      "West"
-    ],
-    "source_count": 27,
+    "source_count": 20,
     "timestamp": "08:06 AM"
   },
   {
     "title": "SITREP: RUSSIA",
-    "summary": "Ukraine warns against welcoming Russia back amidst Trump's deal pressure.",
-    "emojis": "⚔️🕊️",
+    "summary": "Russia accused of cyberattacks; tensions rise, sanctions increase.",
+    "emojis": "⚔️🚀☢️",
     "lat": 61.5,
     "lng": 105.3,
     "location": "RUSSIA",
     "actors": [
-      "Zelenskyy",
-      "Trump",
-      "Russia"
+      "Russia",
+      "EU"
     ],
-    "source_count": 21,
-    "timestamp": "08:07 AM"
+    "source_count": 20,
+    "timestamp": "08:06 AM"
   },
   {
-    "title": "SITREP: US-FL",
-    "summary": "SpaceX and Blue Origin update rocket infrastructure in Florida.",
-    "emojis": "🚀",
-    "lat": 25.76,
-    "lng": -80.19,
-    "location": "US-FL",
+    "title": "SITREP: COLOMBIA",
+    "summary": "Colombian army reports drone attacks killing six soldiers, occurring after election.",
+    "emojis": "🪖✈️💥",
+    "lat": 4.57,
+    "lng": -74.29,
+    "location": "COLOMBIA",
     "actors": [
-      "SpaceX",
-      "Blue Origin"
+      "Colombian Army",
+      "Abelardo de la Escalera"
     ],
-    "source_count": 2,
-    "timestamp": "08:07 AM"
+    "source_count": 1,
+    "timestamp": "08:06 AM"
   },
   {
     "title": "SITREP: UKRAINE",
-    "summary": "Zelensky warns allies of Russian attacks, G20 called for Russia as aggressor.",
-    "emojis": "⚔️🕊️",
+    "summary": "Russia intensifies attacks and proposes US-funded reconstruction; hybrid threats continue.",
+    "emojis": "💥⚔️",
     "lat": 48.3,
     "lng": 31.1,
     "location": "UKRAINE",
     "actors": [
-      "Ukraine/Zelenskiy",
       "Russia",
-      "G20/Allies"
+      "Ukraine",
+      "US",
+      "NATO"
     ],
-    "source_count": 16,
+    "source_count": 7,
     "timestamp": "08:07 AM"
   },
   {
-    "title": "SITREP: GAZA",
-    "summary": "Israeli forces arrest suspect and kill two militants in Gaza.",
-    "emojis": "🔺",
-    "lat": 31.5,
-    "lng": 34.46,
-    "location": "GAZA",
+    "title": "SITREP: IRAQ",
+    "summary": "Iraq's air defence plans hampered by geopolitical tensions with neighbors.",
+    "emojis": "⚡",
+    "lat": 33.2,
+    "lng": 43.6,
+    "location": "IRAQ",
     "actors": [
-      "Israel",
-      "Gaza"
-    ],
-    "source_count": 2,
-    "timestamp": "08:08 AM"
-  },
-  {
-    "title": "SITREP: GERMANY",
-    "summary": "Germany plans large munitions purchase, including Israeli rockets.",
-    "emojis": "🚀",
-    "lat": 51.1,
-    "lng": 10.4,
-    "location": "GERMANY",
-    "actors": [
-      "Germany",
-      "Israel"
+      "Iraq",
+      "Arab nations"
     ],
     "source_count": 1,
-    "timestamp": "08:09 AM"
+    "timestamp": "08:07 AM"
   },
   {
-    "title": "SITREP: US-NY",
-    "summary": "US reports on theology, Ukraine's seizure of vessel, and Artemis II moon joy.",
-    "emojis": "",
-    "lat": 40.71,
-    "lng": -74.0,
-    "location": "US-NY",
+    "title": "SITREP: US-DC",
+    "summary": "US bans Chinese 3D printers at nuclear labs amid security concerns.",
+    "emojis": "☢️",
+    "lat": 38.9,
+    "lng": -77.03,
+    "location": "US-DC",
     "actors": [
-      "Theologians",
-      "Ukraine",
-      "NASA/Artemis astronauts"
-    ],
-    "source_count": 3,
-    "timestamp": "08:09 AM"
-  },
-  {
-    "title": "SITREP: SYRIA",
-    "summary": "Israeli soldiers charged for arms smuggling from Syria.",
-    "emojis": "🪖",
-    "lat": 34.8,
-    "lng": 38.9,
-    "location": "SYRIA",
-    "actors": [
-      "Israel",
-      "Syria"
+      "US Pentagon",
+      "China"
     ],
     "source_count": 1,
-    "timestamp": "08:10 AM"
-  },
-  {
-    "title": "SITREP: US-CA",
-    "summary": "NASA finds hidden lunar history via rock patterns.",
-    "emojis": "",
-    "lat": 34.05,
-    "lng": -118.24,
-    "location": "US-CA",
-    "actors": [
-      "NASA",
-      "Moon"
-    ],
-    "source_count": 1,
-    "timestamp": "08:10 AM"
+    "timestamp": "08:07 AM"
   },
   {
     "title": "SITREP: UK",
-    "summary": "UK drivers rate top EV chargers in 'This is Money' report.",
+    "summary": "UK considering duties on Chinese EVs while expanding charging infrastructure and reviewing new policies.",
     "emojis": "",
     "lat": 55.3,
     "lng": -3.4,
     "location": "UK",
     "actors": [
-      "This is Money",
-      "UK drivers"
+      "UK government",
+      "BYD",
+      "Be.EV",
+      "Kia",
+      "Electric vehicle industry"
+    ],
+    "source_count": 6,
+    "timestamp": "08:07 AM"
+  },
+  {
+    "title": "SITREP: GAZA",
+    "summary": "US politicians debate actions regarding Israel's Gaza policy amid calls to address alleged genocide.",
+    "emojis": "",
+    "lat": 31.5,
+    "lng": 34.46,
+    "location": "GAZA",
+    "actors": [
+      "Democrats",
+      "Israeli Government",
+      "US"
+    ],
+    "source_count": 2,
+    "timestamp": "08:07 AM"
+  },
+  {
+    "title": "SITREP: MEXICO",
+    "summary": "VinFast investing $370m in Mexico factory, signaling bold US market expansion.",
+    "emojis": "",
+    "lat": 23.6,
+    "lng": -102.5,
+    "location": "MEXICO",
+    "actors": [
+      "VinFast",
+      "Mexico"
     ],
     "source_count": 1,
-    "timestamp": "08:11 AM"
+    "timestamp": "08:07 AM"
+  },
+  {
+    "title": "SITREP: LEBANON",
+    "summary": "Lebanon central bank warns protests threaten economic stability.",
+    "emojis": "⚔️",
+    "lat": 33.8,
+    "lng": 35.8,
+    "location": "LEBANON",
+    "actors": [
+      "Lebanon Central Bank",
+      "Protesters"
+    ],
+    "source_count": 1,
+    "timestamp": "08:08 AM"
+  },
+  {
+    "title": "SITREP: INDIA",
+    "summary": "AI bypasses classic encryption; internet unprepared for this shift.",
+    "emojis": "",
+    "lat": 20.5,
+    "lng": 78.9,
+    "location": "INDIA",
+    "actors": [
+      "Artificial Intelligence",
+      "Internet Infrastructure"
+    ],
+    "source_count": 1,
+    "timestamp": "08:08 AM"
+  },
+  {
+    "title": "SITREP: VENEZUELA",
+    "summary": "Venezuela's power grid faces no quick fixes amid ongoing payment issues.",
+    "emojis": "",
+    "lat": 6.4,
+    "lng": -66.5,
+    "location": "VENEZUELA",
+    "actors": [
+      "Lufkin Daily News",
+      "Venezuela"
+    ],
+    "source_count": 1,
+    "timestamp": "08:08 AM"
+  },
+  {
+    "title": "SITREP: US-TX",
+    "summary": "Tesla builds Austin robotaxi Supercharger hubs; Texas plans grid cost shifts.",
+    "emojis": "",
+    "lat": 30.26,
+    "lng": -97.74,
+    "location": "US-TX",
+    "actors": [
+      "Tesla",
+      "Texas officials"
+    ],
+    "source_count": 2,
+    "timestamp": "08:08 AM"
+  },
+  {
+    "title": "SITREP: US-CA",
+    "summary": "Trump threatens California oil deals and funding over SpaceX, per Bloomberg.",
+    "emojis": "",
+    "lat": 34.05,
+    "lng": -118.24,
+    "location": "US-CA",
+    "actors": [
+      "Donald Trump",
+      "California",
+      "SpaceX"
+    ],
+    "source_count": 1,
+    "timestamp": "08:08 AM"
   }
 ];
 

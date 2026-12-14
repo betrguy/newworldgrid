@@ -14,6 +14,7 @@ description: "Historical intelligence archive for State of the Grid. Explore pas
 
 | Date | Headline & Link | Core Finding |
 | :--- | :--- | :--- |
+| **Dec 14, 2026** | [The U.S. power grid faces a dual transformation & Commercial small modular...](/archive/grid/2026-12-14-the-us-power-grid-faces) | The U.S. power grid continues to face interconnection bottlenecks and regulatory fragmentation across major regions. |
 | **Dec 13, 2026** | [Texas Grid Usage to Triple by 2032 Amid Data Center Interconnection Secrecy](/archive/grid/2026-12-13-texas-grid-usage-to-triple) | ERCOT is withholding specific data center interconnection locations, citing national security concerns to restrict pu... |
 | **Dec 12, 2026** | [Texas grid operator ERCOT is withholding data center locations amid rising...](/archive/grid/2026-12-12-texas-grid-operator-ercot-is) | Texas grid operator ERCOT is restricting public access to proposed data center interconnection sites, citing national... |
 | **Dec 11, 2026** | [NY Nuclear Risk Shields & Virginia Unveils Grid Data](/archive/grid/2026-12-11-ny-nuclear-risk-shields-virginia) | Nuclear developers targeting New York are formalizing risk mitigation strategies to shield ratepayers from cost overr... |
