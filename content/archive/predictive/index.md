@@ -14,6 +14,7 @@ description: "Historical intelligence archive for Predictive News. Explore past 
 
 | Date | Headline & Link | Core Finding |
 | :--- | :--- | :--- |
+| **Dec 15, 2026** | [Gaza-Ukraine Fracture & China-Texas Geopolitical Tensions](/archive/predictive/2026-12-15-gazaukraine-fracture-chinatexas-geopolitical-tensions) | Geopolitical stability is increasingly fractured by divergent regional crises, from escalating tensions in Gaza and U... |
 | **Dec 14, 2026** | [Rising geopolitical friction is characterized by escalating cyber tensions...](/archive/predictive/2026-12-14-rising-geopolitical-friction-is-characterized) | Rising geopolitical friction is characterized by escalating cyber tensions between Russia and the West, simultaneous ... |
 | **Dec 13, 2026** | [Iran-Libya Tensions Escalate Amid Ukraine Stalemate & US-China Infrastructure Race](/archive/predictive/2026-12-13-iranlibya-tensions-escalate-amid-ukraine) | Geopolitical friction is intensifying as regional tensions escalate between Iran and Libya while diplomatic stalemate... |
 | **Dec 12, 2026** | [US-Iran Gulf Maritime Escalation & Strategic Defense Alerts](/archive/predictive/2026-12-12-usiran-gulf-maritime-escalation-strategic) | Geopolitical stability is fracturing as US-Texas grid security concerns intersect with China's automotive sanctions, ... |

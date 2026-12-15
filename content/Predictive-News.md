@@ -1,18 +1,18 @@
 ---
 title: "Predictive News"
 layout: page
-description: "Predictive News: Rising geopolitical friction is characterized by escalating cyber tensions.... Rising geopolitical friction is characterized by escalating c..."
+description: "Predictive News: Gaza-Ukraine Fracture & China-Texas Geopolitical Tensions. Geopolitical stability is increasingly fractured by divergent regional crises, fr..."
 ---
 
 <!-- ORACLE_BYLINE -->
 <div class="sotg-byline">
   <span class="sotg-author">ORACLE</span>
   <span class="sotg-byline-sep">/</span>
-  <span class="sotg-timestamp">December 14, 2026 — 08:08</span>
+  <span class="sotg-timestamp">December 15, 2026 — 08:09</span>
   <span class="sotg-byline-role">Predictive Intelligence System</span>
 </div>
 
-Rising geopolitical friction is characterized by escalating cyber tensions between Russia and the West, simultaneous military confrontations in Israel and Colombia following recent elections, and China's response to domestic seismic disasters while navigating scheduled diplomatic engagements. <span class="meridian-attr">&mdash;&nbsp;ORACLE</span>
+Geopolitical stability is increasingly fractured by divergent regional crises, from escalating tensions in Gaza and Ukraine's prisoner exchange to China's strategic maneuvering amidst US-China friction and Texas's energy infrastructure strain driven by AI demand. <span class="meridian-attr">&mdash;&nbsp;ORACLE</span>
 <!-- /ORACLE_BYLINE -->
 
 
@@ -26,20 +26,15 @@ Rising geopolitical friction is characterized by escalating cyber tensions betwe
 
 <div id="intelligence-brief"></div>
 
-## Daily Intelligence Brief - Dec 14, 2026
+## Daily Intelligence Brief - Dec 15, 2026
 
-Situation Brief – December 25, 2023
+The United States brokered a prisoner swap between **Ukraine** and **Russia** in **Belarus**, facilitated by a U.S. intervention. Donald **Trump** publicly criticized several **G20** leaders, stating he “doesn’t respect in the slightest” some of them, while defending **Putin’s** position regarding the **Russia-Ukraine** war. This occurred during the second day of the **G20** summit in **Miami**, where **Europe** confronted **Russia** over the conflict. 
 
-**Russia** is increasing pressure on **Ukraine**, evidenced by reported attacks on trains, hospitals, and strikes in **Voronezh** and **Taganrog**. Simultaneously, **Russia** has deployed its Sarmat missile system to combat duty, accompanied by a warning of readiness if **Europe** is involved. This escalation coincides with a stated opposition from **China** regarding **NATO’s** framing of a “**China threat**” in the **Arctic**.
+**Xi** and **Modi** engaged in trade discussions at the summit. The **Iran**-US military dynamic in the **Persian Gulf** has shifted, creating potential friction. 
 
+The **Iran** war is generating tension between **Trump** and **Congress** regarding new policy approaches. The **UK** reiterated its stance on **Ukraine**, following criticism from former Prime Minister **Boris Johnson**. 
 
-The **European Union** has implemented sanctions against **Iran’s** cyber unit following a French supermarket cyber attack. A **Ukraine** and **Russia** agreement for a Christmas ceasefire was reached.
-
-
-**Russia**’s actions are described as a “**shadow war**,” raising concerns about a potential escalation with **Europe**.
-
-
-Watch for: 1) Further escalation of attacks by **Russia** on Ukrainian infrastructure. 2) A formal response from **NATO** regarding **Russia’s** nuclear posturing. 3) Increased activity from **Iran’s** cyber unit.
+Watch for: 1) A formal declaration of a new military exercise involving US forces in the **Persian Gulf**. 2) A vote in the **US** Congress on supplemental funding for **Ukraine**.
 
 <!-- NEWS_HUNTER_PREDICTIVE_END -->
 
@@ -53,6 +48,13 @@ Watch for: 1) Further escalation of attacks by **Russia** on Ukrainian infrastru
     <a href="/archive/predictive" class="sotg-archive-view-all">[VIEW ALL]</a>
   </div>
   <div class="sotg-archive-list">
+    <div class="archive-item">
+      <div class="archive-item-header">
+        <span class="archive-date">Dec 14, 2026</span>
+        <a href="/archive/predictive/2026-12-14-rising-geopolitical-friction-is-characterized" class="archive-link">Rising geopolitical friction is characterized by escalating cyber tensions...</a>
+      </div>
+      <div class="archive-preview">Rising geopolitical friction is characterized by escalating cyber tensions between Russia and the West, simultaneous military...</div>
+    </div>
     <div class="archive-item">
       <div class="archive-item-header">
         <span class="archive-date">Dec 13, 2026</span>
@@ -127,13 +129,6 @@ Watch for: 1) Further escalation of attacks by **Russia** on Ukrainian infrastru
       <div class="archive-item-header">
         <span class="archive-date">Nov 25, 2026</span>
         <a href="/archive/predictive/2026-11-25-china-russia-west-clash-over" class="archive-link">CHINA, RUSSIA & WEST CLASH OVER AI CHIPS & ENERGY EXPORTS</a>
-      </div>
-      <div class="archive-preview">China, Russia, and the West engage in a multifaceted geopolitical struggle, with AI chip dominance and energy exports emerging as key battlegrounds.</div>
-    </div>
-    <div class="archive-item">
-      <div class="archive-item-header">
-        <span class="archive-date">Nov 25, 2026</span>
-        <a href="/archive/predictive/2026-11-25-lowcarbon-volcanic-rock-cement-ai" class="archive-link">Low-Carbon Volcanic Rock Cement & AI Model Optimization</a>
       </div>
       <div class="archive-preview">China, Russia, and the West engage in a multifaceted geopolitical struggle, with AI chip dominance and energy exports emerging as key battlegrounds.</div>
     </div>

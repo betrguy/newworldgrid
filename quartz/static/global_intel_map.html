@@ -38,12 +38,12 @@
     <div id="map"></div>
     <div id="header">
         <h1>Predictive News</h1>
-        <div class="meta">Generated 2026-12-14 08:08 UTC | 16 active regions</div>
+        <div class="meta">Generated 2026-12-15 08:09 UTC | 15 active regions</div>
     </div>
     <div class="controls">
         <button class="btn" onclick="fitBounds()">FIT VIEW</button>
     </div>
-    <div id="event-count">16 events tracked</div>
+    <div id="event-count">15 events tracked</div>
     <div id="ticker"><div id="ticker-content"></div></div>
 
     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
@@ -51,238 +51,229 @@
         // Embedded intel data (no backend required)
         var INTEL_DATA = [
   {
-    "title": "SITREP: IRAN",
-    "summary": "Iran faces Western sanctions and blacklisted ships while expanding African diplomatic influence.",
-    "emojis": "⚔️🚫",
-    "lat": 32.4,
-    "lng": 53.6,
-    "location": "IRAN",
+    "title": "SITREP: US-TX",
+    "summary": "Texas data center power plants face ERCOT scrutiny and water restrictions amid AI demand.",
+    "emojis": "",
+    "lat": 30.26,
+    "lng": -97.74,
+    "location": "US-TX",
     "actors": [
-      "Iran",
-      "EU",
-      "West"
+      "ERCOT",
+      "Navitas",
+      "Chevron",
+      "Texas lawmakers"
     ],
-    "source_count": 20,
-    "timestamp": "08:05 AM"
+    "source_count": 4,
+    "timestamp": "08:06 AM"
   },
   {
     "title": "SITREP: CHINA",
-    "summary": "China quake causes dozens killed; US-China leaders meeting scheduled.",
-    "emojis": "💀",
+    "summary": "Global news covers AI sales, UK-China relations, earthquakes in China, and US-China ties.",
+    "emojis": "",
     "lat": 35.8,
     "lng": 104.1,
     "location": "CHINA",
     "actors": [
       "China",
+      "UK",
       "US",
-      "rescuers"
+      "Lawmakers"
     ],
-    "source_count": 33,
+    "source_count": 25,
     "timestamp": "08:06 AM"
   },
   {
+    "title": "SITREP: GAZA",
+    "summary": "Israel kills two in Gaza; UK press criticizes Israeli oversight.",
+    "emojis": "",
+    "lat": 31.5,
+    "lng": 34.46,
+    "location": "GAZA",
+    "actors": [
+      "Israel",
+      "UK"
+    ],
+    "source_count": 4,
+    "timestamp": "08:06 AM"
+  },
+  {
+    "title": "SITREP: UKRAINE",
+    "summary": "Largest war prisoner swap executes in Belarus; G20 tensions persist.",
+    "emojis": "⚔️⚡",
+    "lat": 48.3,
+    "lng": 31.1,
+    "location": "UKRAINE",
+    "actors": [
+      "Russia",
+      "Ukraine"
+    ],
+    "source_count": 15,
+    "timestamp": "08:07 AM"
+  },
+  {
+    "title": "SITREP: INDIA",
+    "summary": "India advances energy and strategic partnerships while managing infrastructure crises.",
+    "emojis": "✈️",
+    "lat": 20.5,
+    "lng": 78.9,
+    "location": "INDIA",
+    "actors": [
+      "India",
+      "Vaayum",
+      "Air India",
+      "Middle East",
+      "Europe"
+    ],
+    "source_count": 5,
+    "timestamp": "08:07 AM"
+  },
+  {
     "title": "SITREP: ISRAEL",
-    "summary": "Israel launches Oct. 7 inquiry; new government vows Hamas destruction despite German row.",
+    "summary": "Israel explores diplomacy with Morocco, Saudi Arabia, EU, and Turkey amid internal inquiries.",
     "emojis": "",
     "lat": 31.0,
     "lng": 35.0,
     "location": "ISRAEL",
     "actors": [
       "Israel",
-      "Germany",
-      "Hamas"
+      "Morocco",
+      "Saudi Arabia",
+      "EU",
+      "Turkey"
     ],
     "source_count": 20,
-    "timestamp": "08:06 AM"
-  },
-  {
-    "title": "SITREP: RUSSIA",
-    "summary": "Russia accused of cyberattacks; tensions rise, sanctions increase.",
-    "emojis": "⚔️🚀☢️",
-    "lat": 61.5,
-    "lng": 105.3,
-    "location": "RUSSIA",
-    "actors": [
-      "Russia",
-      "EU"
-    ],
-    "source_count": 20,
-    "timestamp": "08:06 AM"
-  },
-  {
-    "title": "SITREP: COLOMBIA",
-    "summary": "Colombian army reports drone attacks killing six soldiers, occurring after election.",
-    "emojis": "🪖✈️💥",
-    "lat": 4.57,
-    "lng": -74.29,
-    "location": "COLOMBIA",
-    "actors": [
-      "Colombian Army",
-      "Abelardo de la Escalera"
-    ],
-    "source_count": 1,
-    "timestamp": "08:06 AM"
-  },
-  {
-    "title": "SITREP: UKRAINE",
-    "summary": "Russia intensifies attacks and proposes US-funded reconstruction; hybrid threats continue.",
-    "emojis": "💥⚔️",
-    "lat": 48.3,
-    "lng": 31.1,
-    "location": "UKRAINE",
-    "actors": [
-      "Russia",
-      "Ukraine",
-      "US",
-      "NATO"
-    ],
-    "source_count": 7,
     "timestamp": "08:07 AM"
   },
   {
-    "title": "SITREP: IRAQ",
-    "summary": "Iraq's air defence plans hampered by geopolitical tensions with neighbors.",
-    "emojis": "⚡",
-    "lat": 33.2,
-    "lng": 43.6,
-    "location": "IRAQ",
-    "actors": [
-      "Iraq",
-      "Arab nations"
-    ],
-    "source_count": 1,
-    "timestamp": "08:07 AM"
-  },
-  {
-    "title": "SITREP: US-DC",
-    "summary": "US bans Chinese 3D printers at nuclear labs amid security concerns.",
-    "emojis": "☢️",
-    "lat": 38.9,
-    "lng": -77.03,
-    "location": "US-DC",
-    "actors": [
-      "US Pentagon",
-      "China"
-    ],
-    "source_count": 1,
-    "timestamp": "08:07 AM"
-  },
-  {
-    "title": "SITREP: UK",
-    "summary": "UK considering duties on Chinese EVs while expanding charging infrastructure and reviewing new policies.",
+    "title": "SITREP: SYRIA",
+    "summary": "Syria approves SpaceX Starlink services as Russia resumes oil shipments.",
     "emojis": "",
-    "lat": 55.3,
-    "lng": -3.4,
-    "location": "UK",
+    "lat": 34.8,
+    "lng": 38.9,
+    "location": "SYRIA",
     "actors": [
-      "UK government",
-      "BYD",
-      "Be.EV",
-      "Kia",
-      "Electric vehicle industry"
-    ],
-    "source_count": 6,
-    "timestamp": "08:07 AM"
-  },
-  {
-    "title": "SITREP: GAZA",
-    "summary": "US politicians debate actions regarding Israel's Gaza policy amid calls to address alleged genocide.",
-    "emojis": "",
-    "lat": 31.5,
-    "lng": 34.46,
-    "location": "GAZA",
-    "actors": [
-      "Democrats",
-      "Israeli Government",
-      "US"
+      "Syria",
+      "SpaceX",
+      "Russia"
     ],
     "source_count": 2,
     "timestamp": "08:07 AM"
   },
   {
-    "title": "SITREP: MEXICO",
-    "summary": "VinFast investing $370m in Mexico factory, signaling bold US market expansion.",
-    "emojis": "",
-    "lat": 23.6,
-    "lng": -102.5,
-    "location": "MEXICO",
+    "title": "SITREP: IRAN",
+    "summary": "Iran breaks US oil blockade amid war threats; Trump, Congress clash on strategy.",
+    "emojis": "🚢⚔️",
+    "lat": 32.4,
+    "lng": 53.6,
+    "location": "IRAN",
     "actors": [
-      "VinFast",
-      "Mexico"
+      "Iran",
+      "US",
+      "Trump",
+      "Congress"
     ],
-    "source_count": 1,
+    "source_count": 12,
     "timestamp": "08:07 AM"
   },
   {
-    "title": "SITREP: LEBANON",
-    "summary": "Lebanon central bank warns protests threaten economic stability.",
-    "emojis": "⚔️",
-    "lat": 33.8,
-    "lng": 35.8,
-    "location": "LEBANON",
+    "title": "SITREP: RUSSIA",
+    "summary": "Russia engages in nuclear plant reviews, business promotion, and military readiness discussions.",
+    "emojis": "🪖☢️",
+    "lat": 61.5,
+    "lng": 105.3,
+    "location": "RUSSIA",
     "actors": [
-      "Lebanon Central Bank",
-      "Protesters"
+      "Russia",
+      "Lukashenka's family",
+      "Bangladesh",
+      "UK"
     ],
-    "source_count": 1,
+    "source_count": 4,
     "timestamp": "08:08 AM"
   },
   {
-    "title": "SITREP: INDIA",
-    "summary": "AI bypasses classic encryption; internet unprepared for this shift.",
-    "emojis": "",
-    "lat": 20.5,
-    "lng": 78.9,
-    "location": "INDIA",
+    "title": "SITREP: UK",
+    "summary": "UK lowers 2030 EV sales target from 80% to 53% amid auto industry pressure.",
+    "emojis": "⚔️",
+    "lat": 55.3,
+    "lng": -3.4,
+    "location": "UK",
     "actors": [
-      "Artificial Intelligence",
-      "Internet Infrastructure"
+      "UK Government",
+      "Auto Manufacturers"
+    ],
+    "source_count": 4,
+    "timestamp": "08:08 AM"
+  },
+  {
+    "title": "SITREP: US-DC",
+    "summary": "Altman and Brockman pitch new AI agencies to US federal government.",
+    "emojis": "",
+    "lat": 38.9,
+    "lng": -77.03,
+    "location": "US-DC",
+    "actors": [
+      "OpenAI",
+      "US Government"
     ],
     "source_count": 1,
     "timestamp": "08:08 AM"
   },
   {
     "title": "SITREP: VENEZUELA",
-    "summary": "Venezuela's power grid faces no quick fixes amid ongoing payment issues.",
+    "summary": "Venezuela releases over 141 political prisoners detained for protests.",
     "emojis": "",
     "lat": 6.4,
     "lng": -66.5,
     "location": "VENEZUELA",
     "actors": [
-      "Lufkin Daily News",
-      "Venezuela"
+      "Venezuela Government"
     ],
     "source_count": 1,
     "timestamp": "08:08 AM"
   },
   {
-    "title": "SITREP: US-TX",
-    "summary": "Tesla builds Austin robotaxi Supercharger hubs; Texas plans grid cost shifts.",
+    "title": "SITREP: US-FL",
+    "summary": "Rep pushes Trump to block China chip access",
     "emojis": "",
-    "lat": 30.26,
-    "lng": -97.74,
-    "location": "US-TX",
+    "lat": 25.76,
+    "lng": -80.19,
+    "location": "US-FL",
     "actors": [
-      "Tesla",
-      "Texas officials"
-    ],
-    "source_count": 2,
-    "timestamp": "08:08 AM"
-  },
-  {
-    "title": "SITREP: US-CA",
-    "summary": "Trump threatens California oil deals and funding over SpaceX, per Bloomberg.",
-    "emojis": "",
-    "lat": 34.05,
-    "lng": -118.24,
-    "location": "US-CA",
-    "actors": [
-      "Donald Trump",
-      "California",
-      "SpaceX"
+      "Republican lawmaker",
+      "Trump administration",
+      "China"
     ],
     "source_count": 1,
     "timestamp": "08:08 AM"
+  },
+  {
+    "title": "SITREP: LEBANON",
+    "summary": "Hezbollah survival struggle risks destabilizing Lebanon further.",
+    "emojis": "",
+    "lat": 33.8,
+    "lng": 35.8,
+    "location": "LEBANON",
+    "actors": [
+      "Hezbollah",
+      "Lebanon"
+    ],
+    "source_count": 1,
+    "timestamp": "08:08 AM"
+  },
+  {
+    "title": "SITREP: US-NY",
+    "summary": "Basis uses AI voice tech to monitor NY employees.",
+    "emojis": "",
+    "lat": 40.71,
+    "lng": -74.0,
+    "location": "US-NY",
+    "actors": [
+      "Basis",
+      "US tech workers"
+    ],
+    "source_count": 1,
+    "timestamp": "08:09 AM"
   }
 ];
 
