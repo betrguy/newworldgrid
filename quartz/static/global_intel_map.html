@@ -38,12 +38,12 @@
     <div id="map"></div>
     <div id="header">
         <h1>Predictive News</h1>
-        <div class="meta">Generated 2026-12-16 08:08 UTC | 13 active regions</div>
+        <div class="meta">Generated 2026-12-17 08:09 UTC | 15 active regions</div>
     </div>
     <div class="controls">
         <button class="btn" onclick="fitBounds()">FIT VIEW</button>
     </div>
-    <div id="event-count">13 events tracked</div>
+    <div id="event-count">15 events tracked</div>
     <div id="ticker"><div id="ticker-content"></div></div>
 
     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
@@ -51,196 +51,227 @@
         // Embedded intel data (no backend required)
         var INTEL_DATA = [
   {
-    "title": "SITREP: UKRAINE",
-    "summary": "US envoys oversee large Russia-Ukraine prisoner swap; Starlink funding threatened.",
-    "emojis": "",
-    "lat": 48.3,
-    "lng": 31.1,
-    "location": "UKRAINE",
+    "title": "SITREP: RUSSIA",
+    "summary": "Global sanctions intensify, Thai recruits confirmed, cyber attacks continue as West rallies behind Ukraine.",
+    "emojis": "⚔️🚫",
+    "lat": 61.5,
+    "lng": 105.3,
+    "location": "RUSSIA",
     "actors": [
-      "Trump envoys",
+      "EU",
+      "Thailand",
       "Russia",
-      "Ukraine"
+      "Ukraine",
+      "Finland",
+      "US"
     ],
-    "source_count": 24,
+    "source_count": 16,
     "timestamp": "08:06 AM"
   },
   {
-    "title": "SITREP: IRAN",
-    "summary": "Iran defies US blockade while seeking negotiations; regional tensions rise with Israel-Iran diplomatic focus.",
-    "emojis": "🚢⚡",
-    "lat": 32.4,
-    "lng": 53.6,
-    "location": "IRAN",
+    "title": "SITREP: US-DC",
+    "summary": "Congress poised to override Trump's veto on Epstein transparency act.",
+    "emojis": "",
+    "lat": 38.9,
+    "lng": -77.03,
+    "location": "US-DC",
     "actors": [
-      "Iran",
-      "United States",
-      "Israel",
-      "Qatar"
+      "Congress",
+      "Trump"
     ],
-    "source_count": 14,
+    "source_count": 1,
     "timestamp": "08:06 AM"
-  },
-  {
-    "title": "SITREP: CHINA",
-    "summary": "China accelerates EV/battery growth while negotiating chip deals and trade truces with the US.",
-    "emojis": "⚔️",
-    "lat": 35.8,
-    "lng": 104.1,
-    "location": "CHINA",
-    "actors": [
-      "China",
-      "United States",
-      "Volkswagen"
-    ],
-    "source_count": 30,
-    "timestamp": "08:06 AM"
-  },
-  {
-    "title": "SITREP: ISRAEL",
-    "summary": "Criticism grows as UK policy fails, journalists jailed, and Israel's role debated globally.",
-    "emojis": "⚔️",
-    "lat": 31.0,
-    "lng": 35.0,
-    "location": "ISRAEL",
-    "actors": [
-      "UK",
-      "Israel",
-      "International Community"
-    ],
-    "source_count": 7,
-    "timestamp": "08:06 AM"
-  },
-  {
-    "title": "SITREP: MEXICO",
-    "summary": "Mexico navigates energy and tech shifts via ESG amid global geopolitics.",
-    "emojis": "",
-    "lat": 23.6,
-    "lng": -102.5,
-    "location": "MEXICO",
-    "actors": [
-      "Mexico",
-      "Global Geopolitics"
-    ],
-    "source_count": 1,
-    "timestamp": "08:07 AM"
-  },
-  {
-    "title": "SITREP: PAKISTAN",
-    "summary": "Pakistan's K-2 reactor achieves 505 days continuous operation, setting a national record.",
-    "emojis": "☢️",
-    "lat": 30.3,
-    "lng": 69.3,
-    "location": "PAKISTAN",
-    "actors": [
-      "Pakistan",
-      "K-2 Reactor"
-    ],
-    "source_count": 1,
-    "timestamp": "08:07 AM"
-  },
-  {
-    "title": "SITREP: UK",
-    "summary": "UK lowers EV targets amid industry pushback, while Rehlko and BYD expand capacity and profits.",
-    "emojis": "",
-    "lat": 55.3,
-    "lng": -3.4,
-    "location": "UK",
-    "actors": [
-      "UK Government",
-      "Charging & Auto Industry",
-      "Rehlko",
-      "BYD UK"
-    ],
-    "source_count": 3,
-    "timestamp": "08:07 AM"
-  },
-  {
-    "title": "SITREP: GAZA",
-    "summary": "UK blocking Hamas appeal to reverse terrorist status.",
-    "emojis": "🔺",
-    "lat": 31.5,
-    "lng": 34.46,
-    "location": "GAZA",
-    "actors": [
-      "UK",
-      "Hamas"
-    ],
-    "source_count": 1,
-    "timestamp": "08:07 AM"
-  },
-  {
-    "title": "SITREP: US-NY",
-    "summary": "US official witnesses Russian-Polish prisoner swap in Belarus.",
-    "emojis": "",
-    "lat": 40.71,
-    "lng": -74.0,
-    "location": "US-NY",
-    "actors": [
-      "US official",
-      "Russian-Polish prisoners"
-    ],
-    "source_count": 1,
-    "timestamp": "08:07 AM"
-  },
-  {
-    "title": "SITREP: GERMANY",
-    "summary": "German far-right gaining support amid US gas plant construction race.",
-    "emojis": "",
-    "lat": 51.1,
-    "lng": 10.4,
-    "location": "GERMANY",
-    "actors": [
-      "Far Right in Germany",
-      "US data center developers"
-    ],
-    "source_count": 2,
-    "timestamp": "08:07 AM"
   },
   {
     "title": "SITREP: INDIA",
-    "summary": "Miners trapped in West Bengal await rescue while startup Chargze raises pre-seed funding for EV network.",
+    "summary": "Tata Motors raises EV prices; Chargze gets pre-seed funding to expand network.",
     "emojis": "",
     "lat": 20.5,
     "lng": 78.9,
     "location": "INDIA",
     "actors": [
-      "BBC South Asia",
-      "Chargze",
-      "West Bengal families of miners"
+      "Tata Motors",
+      "Chargze"
     ],
-    "source_count": 3,
-    "timestamp": "08:08 AM"
+    "source_count": 2,
+    "timestamp": "08:06 AM"
+  },
+  {
+    "title": "SITREP: UKRAINE",
+    "summary": "Ukraine-Russia prisoner swap continues amid US involvement, while EU imposes sanctions on Russia.",
+    "emojis": "💥🚫",
+    "lat": 48.3,
+    "lng": 31.1,
+    "location": "UKRAINE",
+    "actors": [
+      "Ukraine",
+      "Russia",
+      "US",
+      "EU"
+    ],
+    "source_count": 7,
+    "timestamp": "08:07 AM"
+  },
+  {
+    "title": "SITREP: GERMANY",
+    "summary": "EnBW constructs 2.7 GWh battery storage at former nuclear site.",
+    "emojis": "☢️",
+    "lat": 51.1,
+    "lng": 10.4,
+    "location": "GERMANY",
+    "actors": [
+      "EnBW"
+    ],
+    "source_count": 2,
+    "timestamp": "08:07 AM"
+  },
+  {
+    "title": "SITREP: ISRAEL",
+    "summary": "Political violence erupts as Netanyahu faces internal threats, approves settlements, and manages diplomatic tension.",
+    "emojis": "🪖⚡",
+    "lat": 31.0,
+    "lng": 35.0,
+    "location": "ISRAEL",
+    "actors": [
+      "Netanyahu",
+      "Shin Bet",
+      "Amazon",
+      "Arab News readers"
+    ],
+    "source_count": 16,
+    "timestamp": "08:07 AM"
   },
   {
     "title": "SITREP: US-TX",
-    "summary": "Bimergen Energy secures conditional Texas power supply; Starship launch remains possible.",
+    "summary": "Tech firms invest billions; Texas and NZ partner on space.",
     "emojis": "",
     "lat": 30.26,
     "lng": -97.74,
     "location": "US-TX",
     "actors": [
-      "Bimergen Energy Corporation",
+      "Texas",
+      "New Zealand",
+      "Samsung",
       "SpaceX"
+    ],
+    "source_count": 3,
+    "timestamp": "08:07 AM"
+  },
+  {
+    "title": "SITREP: IRAN",
+    "summary": "Tensions rise as Israel blocks US strike, Iran tightens Hormuz, and military-civilian splits emerge.",
+    "emojis": "🪖💥⚔️",
+    "lat": 32.4,
+    "lng": 53.6,
+    "location": "IRAN",
+    "actors": [
+      "Iran",
+      "Israel",
+      "United States",
+      "Hamas"
+    ],
+    "source_count": 21,
+    "timestamp": "08:08 AM"
+  },
+  {
+    "title": "SITREP: CHINA",
+    "summary": "US chips face China export crackdown amid diplomatic tensions and trade reports.",
+    "emojis": "✈️⚔️⚡",
+    "lat": 35.8,
+    "lng": 104.1,
+    "location": "CHINA",
+    "actors": [
+      "United States",
+      "China"
+    ],
+    "source_count": 19,
+    "timestamp": "08:08 AM"
+  },
+  {
+    "title": "SITREP: GAZA",
+    "summary": "Gaza faces worsening crisis; Oscars shortlist film honoring victims. New floods intensify suffering.",
+    "emojis": "",
+    "lat": 31.5,
+    "lng": 34.46,
+    "location": "GAZA",
+    "actors": [
+      "Gaza authorities",
+      "Hind Rajab",
+      "Oscars Academy"
+    ],
+    "source_count": 2,
+    "timestamp": "08:08 AM"
+  },
+  {
+    "title": "SITREP: UK",
+    "summary": "Missing tankers, electric car jobs, and UK-Turkey nuclear cooperation.",
+    "emojis": "⚔️☢️",
+    "lat": 55.3,
+    "lng": -3.4,
+    "location": "UK",
+    "actors": [
+      "Djibouti",
+      "UK automakers",
+      "UK diplomat"
     ],
     "source_count": 3,
     "timestamp": "08:08 AM"
   },
   {
-    "title": "SITREP: RUSSIA",
-    "summary": "Trump promises aid for Japan on detained journalist; Zelenskyy offers resignation if Russia ends war.",
-    "emojis": "⚔️",
-    "lat": 61.5,
-    "lng": 105.3,
-    "location": "RUSSIA",
+    "title": "SITREP: US-FL",
+    "summary": "SpaceX launches Starship/Amazon missions; United Hatzalah holds gala in Florida.",
+    "emojis": "",
+    "lat": 25.76,
+    "lng": -80.19,
+    "location": "US-FL",
     "actors": [
-      "Trump",
-      "Zelenskyy",
-      "Russia",
-      "Japan"
+      "SpaceX",
+      "United Hatzalah"
     ],
-    "source_count": 2,
+    "source_count": 4,
     "timestamp": "08:08 AM"
+  },
+  {
+    "title": "SITREP: US-CA",
+    "summary": "SpaceX launched a classified US Space Force mission from California.",
+    "emojis": "",
+    "lat": 34.05,
+    "lng": -118.24,
+    "location": "US-CA",
+    "actors": [
+      "SpaceX",
+      "US Space Force"
+    ],
+    "source_count": 1,
+    "timestamp": "08:09 AM"
+  },
+  {
+    "title": "SITREP: MEXICO",
+    "summary": "Democratic governors plan to challenge Trump's National Guard deployment.",
+    "emojis": "🚀",
+    "lat": 23.6,
+    "lng": -102.5,
+    "location": "MEXICO",
+    "actors": [
+      "Democratic governors",
+      "President Trump"
+    ],
+    "source_count": 1,
+    "timestamp": "08:09 AM"
+  },
+  {
+    "title": "SITREP: SYRIA",
+    "summary": "Israeli strike on UN troops in Syria amid ongoing conflict.",
+    "emojis": "🪖💥⚔️",
+    "lat": 34.8,
+    "lng": 38.9,
+    "location": "SYRIA",
+    "actors": [
+      "Israel",
+      "United Nations"
+    ],
+    "source_count": 1,
+    "timestamp": "08:09 AM"
   }
 ];
 
