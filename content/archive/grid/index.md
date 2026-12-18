@@ -14,6 +14,7 @@ description: "Historical intelligence archive for State of the Grid. Explore pas
 
 | Date | Headline & Link | Core Finding |
 | :--- | :--- | :--- |
+| **Dec 18, 2026** | [The U.S. power grid faces mounting pressure & Texas data centers expand](/archive/grid/2026-12-18-the-us-power-grid-faces) | PJM's 13 state and DC constituents are formally requesting FERC to overhaul the regional grid's governing board, sign... |
 | **Dec 17, 2026** | [Data center demand is reshaping the U.S. power landscape & PJM considers...](/archive/grid/2026-12-17-data-center-demand-is-reshaping) | PJM is proposing to cancel its May 2027 capacity auction, citing that data center demand has overwhelmed the Northeas... |
 | **Dec 16, 2026** | [Korean Nuclear Plant & Data Centers Expand Amid ERCOT Grid Strain](/archive/grid/2026-12-16-korean-nuclear-plant-data-centers) | ERCOT faces escalating strain as three data centers break ground in Cameron County, validating its projection of a ma... |
 | **Dec 15, 2026** | [Texas utilities face mounting strain & Data center demand surges](/archive/grid/2026-12-15-texas-utilities-face-mounting-strain) | ERCOT has released a State and Community Impact Report alongside a Batch Zero Eligibility Verification Report, confir... |
