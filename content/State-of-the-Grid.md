@@ -1,37 +1,37 @@
 ---
 title: "State of the Grid"
 layout: page
-description: "State of the Grid: The U.S. power grid faces mounting pressure & Texas data centers expand. PJM's 13 state and DC constituents are formally requesting FERC t..."
+description: "State of the Grid: Ohio Joins States to Petition FERC Over PJM Congestion Amid Data Center Surge. Ohio has formally joined a growing coalition of states peti..."
 ---
 
 <!-- GRID_ENGINE_CONTENT -->
 <div class="sotg-byline">
   <span class="sotg-author">MERIDIAN</span>
   <span class="sotg-byline-sep">/</span>
-  <span class="sotg-timestamp">December 18, 2026 - 08:05</span>
+  <span class="sotg-timestamp">December 19, 2026 - 08:05</span>
   <span class="sotg-byline-role">Grid Intelligence System</span>
 </div>
 
-The U.S. power grid faces mounting pressure as Texas data centers expand while PJM regulators demand an overhaul of its governance structure to accommodate surging compute loads and emerging nuclear buildouts. <span class="meridian-attr">&mdash;&nbsp;MERIDIAN</span>
+Record-breaking battery storage deployment continues to surge across the U.S. grid even as policy rollbacks intensify and massive data centers strain regional utilities like PJM and ERCOT. <span class="meridian-attr">&mdash;&nbsp;MERIDIAN</span>
 
 <div class="energy-pulse">
-<p class="meridian-lede">PJM's 13 state and DC constituents are formally requesting FERC to overhaul the regional grid's governing board, signaling a fundamental shift in how the nation's largest transmission system approaches resource adequacy. This regulatory pressure follows the operator's consideration of canceling its May 2027 capacity auction, driven by persistent congestion that data center loads have created across the Northeast corridor. The move indicates that traditional market mechanisms are failing to manage thermal and electrical stress, necessitating a structural reform of FERC's oversight to better align with the physical realities of modern compute demand.</p>
+<p class="meridian-lede">Ohio has formally joined a growing coalition of states petitioning FERC to restructure PJM Interconnection's governance, citing persistent congestion and inadequate resource adequacy mechanisms that fail to accommodate surging compute loads. This regulatory escalation follows the operator's consideration of canceling its May 2027 capacity auction, signaling a fundamental shift in how the Northeast corridor manages thermal stress. The state's complaint underscores the friction between traditional market mechanics and the physical reality of modern data center expansion, pressuring regulators to align oversight with the infrastructure demands driving grid instability.</p>
 
-Simultaneously, Tract Energy and X-energy are advancing partnerships to deploy small modular reactor (SMR) plants specifically within U.S. data center campuses, targeting the Texas region where hyperscalers are expanding capacity without guaranteed transmission access. These agreements address critical baseload reliability gaps by integrating nuclear fuel supply chains with high-density compute facilities, moving beyond demand-response strategies toward firm generation assets. Utilities in ERCOT and PJM are accelerating this transition to stabilize markets where server energy consumption outpaces conventional addition rates, utilizing SMR technology to mitigate the volatility inherent in current interconnection queues.
+Concurrently, battery storage deployment has reached record levels across the U.S., providing critical firm capacity despite concurrent policy rollbacks that threaten long-term project viability. Simultaneously, a county-sited $10 billion data center in San Angelo successfully navigated major ERCOT hurdles, demonstrating hyperscalers' ability to secure transmission access even as grid operators struggle with interconnection queues. These developments highlight a dual trajectory where utility-scale storage and massive distributed compute facilities are converging to create new baseload requirements, forcing regional operators like PJM and ERCOT to prioritize firm generation assets over demand-response strategies to prevent thermal overload.
 <div class="sotg-bullets">
 <ul>
-  <li><strong>Why it matters:</strong> Data center expansion is creating unprecedented thermal and electrical stress that traditional market mechanisms cannot manage, forcing a fundamental shift in how the PJM grid approaches resource adequacy.</li>
-  <li><strong>The big picture:</strong> The convergence of hyperscale compute demand and infrastructure failure is driving a systemic transition from demand-response strategies to firm baseload generation via small modular reactors and distributed storage.</li>
-  <li><strong>What to watch:</strong> The outcome of the May 2027 capacity auction in PJM and the regulatory response regarding the restructuring of FERC's oversight board.</li>
+  <li><strong>Why it matters:</strong> The friction between surging compute loads and traditional PJM market mechanics threatens to destabilize the Northeast grid's ability to manage thermal stress.</li>
+  <li><strong>The big picture:</strong> This cross-domain tension forces a systemic shift from demand-response strategies toward securing firm generation assets to prevent cascading outages.</li>
+  <li><strong>What to watch:</strong> The outcome of FERC's review of PJM's proposed governance restructuring and its potential cancellation of the May 2027 capacity auction.</li>
 </ul>
 </div>
 
 
-In Puerto Rico, grid operators have successfully connected the island's ailing infrastructure to its largest solar energy and battery storage project, marking a pivotal step toward restoring reliability through localized renewable integration. This deployment leverages existing transmission capacity to inject gigawatt-hours of flexible storage directly into the microgrid, reducing dependence on aging thermal units. The project serves as a model for how distributed storage can stabilize isolated systems facing acute outages, complementing broader U.S. efforts to diversify generation vectors without relying solely on imported fuel or cross-border interconnections.
+In Denmark, recent analysis indicates that nuclear power remains significantly more expensive than wind and solar for electricity generation, reinforcing the global preference for variable renewables in markets with established transmission infrastructure. This cost differential suggests that while nuclear maintains its role in baseload reliability within specific U.S. contexts like Texas data center hubs, international grids continue to favor lower-cost intermittent resources where grid flexibility is managed through diverse renewable portfolios rather than firm thermal or fission inputs.
 </div>
 
 <div class="sotg-analyst">
-The current geomagnetic window exhibits a Kp index peak of 2.3 with a 24-hour average of 1.14 and a current value of 0.7, classifying the event as "Quiet." This low-level activity indicates minimal solar disturbance, ensuring stable operations for satellites in Low Earth Orbit without significant drag or radiation exposure risks while High-Frequency (HF) radio communications remain unaffected by ionospheric irregularities. Power grid stability is preserved due to negligible geomagnetic induction currents threatening transformers or causing voltage fluctuations, and the absence of substorm activity confirms a return to baseline conditions favorable for critical infrastructure and space-based assets.
+The current geomagnetic window exhibits a Kp=2.7 peak value, a 24-hour average of 1.14, and a peak equal to the current index of 2.7, classifying the condition as Quiet. This low-level activity indicates minimal solar storm influence, ensuring stable operation for satellites in Low Earth Orbit without requiring anomaly mitigation protocols while High-Frequency radio communications remain unaffected by ionospheric disturbances. Power grid stability is preserved with no risk of geomagnetically induced currents causing outages or equipment damage, and the absence of significant magnetic fluctuations confirms a benign environment for both space-based and terrestrial infrastructure operations throughout the forecast period.
 </div>
 <!-- /GRID_ENGINE_CONTENT -->
 
@@ -45,6 +45,13 @@ The current geomagnetic window exhibits a Kp index peak of 2.3 with a 24-hour av
     <a href="/archive/grid" class="sotg-archive-view-all">[VIEW ALL]</a>
   </div>
   <div class="sotg-archive-list">
+    <div class="archive-item">
+      <div class="archive-item-header">
+        <span class="archive-date">Dec 18, 2026</span>
+        <a href="/archive/grid/2026-12-18-the-us-power-grid-faces" class="archive-link">The U.S. power grid faces mounting pressure & Texas data centers expand</a>
+      </div>
+      <div class="archive-preview">The U.S. power grid faces mounting pressure as Texas data centers expand while PJM regulators demand an overhaul of its governance...</div>
+    </div>
     <div class="archive-item">
       <div class="archive-item-header">
         <span class="archive-date">Dec 17, 2026</span>
@@ -121,13 +128,6 @@ The current geomagnetic window exhibits a Kp index peak of 2.3 with a 24-hour av
         <a href="/archive/grid/2026-12-09-japans-pushback-against-us-funding" class="archive-link">Japan's pushback against U.S. funding demands for SMR nuclear and...</a>
       </div>
       <div class="archive-preview">Japan's pushback against U.S. funding demands for SMR nuclear and minerals deals signals a potential shift in international cooperation...</div>
-    </div>
-    <div class="archive-item">
-      <div class="archive-item-header">
-        <span class="archive-date">Dec 08, 2026</span>
-        <a href="/archive/grid/2026-12-08-us-grid-operators-face-new" class="archive-link">U.S. grid operators face new challenges & China ramps up small nuclear...</a>
-      </div>
-      <div class="archive-preview">U.S. grid operators face new challenges as China ramps up small nuclear reactor development, while FERC approves partial plans for data...</div>
     </div>
   </div>
 </div>
