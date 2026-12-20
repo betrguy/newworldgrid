@@ -14,6 +14,7 @@ description: "Historical intelligence archive for Predictive News. Explore past 
 
 | Date | Headline & Link | Core Finding |
 | :--- | :--- | :--- |
+| **Dec 20, 2026** | [Israel-Iran Escalation & Gaza Diplomacy Amid Ukraine's Crimea Push](/archive/predictive/2026-12-20-israeliran-escalation-gaza-diplomacy-amid) | Escalating regional tensions between Israel and Iran have intensified as diplomatic efforts in Gaza intersect with re... |
 | **Dec 19, 2026** | [Strait of Hormuz Flow Discrepancies & Sovereign Energy Flows](/archive/predictive/2026-12-19-strait-of-hormuz-flow-discrepancies) | Escalating Israeli strikes on Lebanon and Syria have triggered regional fragmentation as Iran faces internal dissent ... |
 | **Dec 18, 2026** | [US-Iran Gulf Maritime Escalation & Strategic Defense Alerts](/archive/predictive/2026-12-18-usiran-gulf-maritime-escalation-strategic) | Geopolitical tensions are escalating as Ukraine intensifies pressure on Crimea while Israel seeks advanced US militar... |
 | **Dec 15, 2026** | [Gaza-Ukraine Fracture & China-Texas Geopolitical Tensions](/archive/predictive/2026-12-15-gazaukraine-fracture-chinatexas-geopolitical-tensions) | Geopolitical stability is increasingly fractured by divergent regional crises, from escalating tensions in Gaza and U... |

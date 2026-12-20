@@ -14,6 +14,7 @@ description: "Historical intelligence archive for State of the Grid. Explore pas
 
 | Date | Headline & Link | Core Finding |
 | :--- | :--- | :--- |
+| **Dec 20, 2026** | [AI Data Surge Forces Grid Operators to Challenge FERC & Rush Nuclear Power](/archive/grid/2026-12-20-ai-data-surge-forces-grid) | Regional grid operators face escalating regulatory pressure as thirteen governors petition FERC to restructure PJM In... |
 | **Dec 19, 2026** | [Ohio Joins States to Petition FERC Over PJM Congestion Amid Data Center Surge](/archive/grid/2026-12-19-ohio-joins-states-to-petition) | Ohio has formally joined a growing coalition of states petitioning FERC to restructure PJM Interconnection's governan... |
 | **Dec 18, 2026** | [The U.S. power grid faces mounting pressure & Texas data centers expand](/archive/grid/2026-12-18-the-us-power-grid-faces) | PJM's 13 state and DC constituents are formally requesting FERC to overhaul the regional grid's governing board, sign... |
 | **Dec 17, 2026** | [Data center demand is reshaping the U.S. power landscape & PJM considers...](/archive/grid/2026-12-17-data-center-demand-is-reshaping) | PJM is proposing to cancel its May 2027 capacity auction, citing that data center demand has overwhelmed the Northeas... |
