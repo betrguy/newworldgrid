@@ -38,12 +38,12 @@
     <div id="map"></div>
     <div id="header">
         <h1>Predictive News</h1>
-        <div class="meta">Generated 2026-12-20 08:09 UTC | 13 active regions</div>
+        <div class="meta">Generated 2026-12-21 08:11 UTC | 8 active regions</div>
     </div>
     <div class="controls">
         <button class="btn" onclick="fitBounds()">FIT VIEW</button>
     </div>
-    <div id="event-count">13 events tracked</div>
+    <div id="event-count">8 events tracked</div>
     <div id="ticker"><div id="ticker-content"></div></div>
 
     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
@@ -51,196 +51,125 @@
         // Embedded intel data (no backend required)
         var INTEL_DATA = [
   {
+    "title": "SITREP: CHINA",
+    "summary": "China-Japan and US-China tensions rise amid trade, energy, and tech disputes.",
+    "emojis": "⚡",
+    "lat": 35.8,
+    "lng": 104.1,
+    "location": "CHINA",
+    "actors": [
+      "China",
+      "Japan",
+      "United States",
+      "International Business Environment"
+    ],
+    "source_count": 28,
+    "timestamp": "08:08 AM"
+  },
+  {
     "title": "SITREP: ISRAEL",
-    "summary": "Netanyahu government protests erupt as protesters clash with state authorities.",
+    "summary": "Protests divide Israel; new diplomatic ties form; France urges Gaza policy reset.",
     "emojis": "",
     "lat": 31.0,
     "lng": 35.0,
     "location": "ISRAEL",
     "actors": [
-      "Israel government",
-      "Protesters"
+      "Israel",
+      "France",
+      "Netanyahu",
+      "Lapid",
+      "GOP",
+      "NPR",
+      "Germany"
     ],
-    "source_count": 38,
-    "timestamp": "08:06 AM"
+    "source_count": 27,
+    "timestamp": "08:08 AM"
   },
   {
     "title": "SITREP: GAZA",
-    "summary": "Eisenkot combines Trump's diplomacy with renewed war threats in Gaza strategy.",
-    "emojis": "⚔️",
+    "summary": "Israel-Egypt discuss Gaza peace; France visits crossing amid strikes and collapse risks.",
+    "emojis": "💥⚔️🕊️",
     "lat": 31.5,
     "lng": 34.46,
     "location": "GAZA",
     "actors": [
-      "Eisenkot",
-      "Trump"
+      "Israel",
+      "Egypt",
+      "France"
     ],
-    "source_count": 1,
-    "timestamp": "08:06 AM"
+    "source_count": 11,
+    "timestamp": "08:09 AM"
   },
   {
-    "title": "SITREP: UKRAINE",
-    "summary": "Pope supports Ceasefire as Kyiv attacks Crimea bridge while Russia holds casualties.",
-    "emojis": "⚔️💀🕊️",
-    "lat": 48.3,
-    "lng": 31.1,
-    "location": "UKRAINE",
+    "title": "SITREP: RUSSIA",
+    "summary": "Russia reports Crimea bridge repairs and oil cut due to attacks.",
+    "emojis": "⚔️",
+    "lat": 61.5,
+    "lng": 105.3,
+    "location": "RUSSIA",
     "actors": [
-      "Pope Francis",
       "Russia",
-      "Ukraine",
-      "Cuba"
+      "Western media",
+      "Serbia",
+      "U.S. intelligence"
     ],
-    "source_count": 18,
-    "timestamp": "08:06 AM"
-  },
-  {
-    "title": "SITREP: GERMANY",
-    "summary": "Tesla hires thousands at Giga Berlin for Cybercab.",
-    "emojis": "",
-    "lat": 51.1,
-    "lng": 10.4,
-    "location": "GERMANY",
-    "actors": [
-      "Tesla",
-      "Giga Berlin"
-    ],
-    "source_count": 1,
-    "timestamp": "08:07 AM"
+    "source_count": 10,
+    "timestamp": "08:10 AM"
   },
   {
     "title": "SITREP: IRAN",
-    "summary": "Iran faces energy crises and security threats amid regional tensions involving Israel and the US.",
-    "emojis": "💀💥⚡",
+    "summary": "Iran and Hezbollah advance regional influence; political issues in Iraq and Gaza persist.",
+    "emojis": "✈️",
     "lat": 32.4,
     "lng": 53.6,
     "location": "IRAN",
     "actors": [
       "Iran",
-      "Israel",
-      "US",
-      "International Powers"
+      "Hezbollah"
     ],
-    "source_count": 24,
-    "timestamp": "08:07 AM"
+    "source_count": 8,
+    "timestamp": "08:11 AM"
   },
   {
-    "title": "SITREP: INDIA",
-    "summary": "Schmidt acquired failing rocket firm; Honda faces EV hurdles.",
-    "emojis": "🚀",
-    "lat": 20.5,
-    "lng": 78.9,
-    "location": "INDIA",
+    "title": "SITREP: UKRAINE",
+    "summary": "Russia and Ukraine continue exchanging airstrikes on infrastructure despite ceasefire.",
+    "emojis": "💥🕊️",
+    "lat": 48.3,
+    "lng": 31.1,
+    "location": "UKRAINE",
     "actors": [
-      "Eric Schmidt",
-      "Honda"
+      "Russia",
+      "Ukraine"
     ],
     "source_count": 5,
-    "timestamp": "08:07 AM"
+    "timestamp": "08:11 AM"
   },
   {
     "title": "SITREP: US-TX",
-    "summary": "SpaceX and Tesla cancel merger plans, status uncertain.",
+    "summary": "Houston lawyer central to SpaceX's historic IPO.",
     "emojis": "",
     "lat": 30.26,
     "lng": -97.74,
     "location": "US-TX",
     "actors": [
       "SpaceX",
-      "Tesla"
+      "Houston Lawyer"
     ],
     "source_count": 1,
-    "timestamp": "08:07 AM"
+    "timestamp": "08:11 AM"
   },
   {
-    "title": "SITREP: US-DC",
-    "summary": "Democrats scrutinize SpaceX; defense bill stalls as NASA seeks Moon base approval.",
+    "title": "SITREP: GERMANY",
+    "summary": "Germany's battery storage capacity to double by 2026.",
     "emojis": "",
-    "lat": 38.9,
-    "lng": -77.03,
-    "location": "US-DC",
+    "lat": 51.1,
+    "lng": 10.4,
+    "location": "GERMANY",
     "actors": [
-      "Democrats",
-      "SpaceX",
-      "Congress"
-    ],
-    "source_count": 4,
-    "timestamp": "08:07 AM"
-  },
-  {
-    "title": "SITREP: RUSSIA",
-    "summary": "Russia faces sanctions, drone strikes, and military alerts while engaging in diplomatic tensions.",
-    "emojis": "🪖✈️💥",
-    "lat": 61.5,
-    "lng": 105.3,
-    "location": "RUSSIA",
-    "actors": [
-      "Russia",
-      "US",
-      "Ukraine",
-      "Turkey"
-    ],
-    "source_count": 15,
-    "timestamp": "08:08 AM"
-  },
-  {
-    "title": "SITREP: LEBANON",
-    "summary": "Lebanese protests against Hezbollah funding clash with UNIFIL deployment concerns.",
-    "emojis": "🚀",
-    "lat": 33.8,
-    "lng": 35.8,
-    "location": "LEBANON",
-    "actors": [
-      "Hezbollah",
-      "UNIFIL",
-      "Protesters"
-    ],
-    "source_count": 2,
-    "timestamp": "08:08 AM"
-  },
-  {
-    "title": "SITREP: CHINA",
-    "summary": "China advances in health, energy, shipping and cultural exports while facing regulatory scrutiny.",
-    "emojis": "🚢",
-    "lat": 35.8,
-    "lng": 104.1,
-    "location": "CHINA",
-    "actors": [
-      "Chinese Government",
-      "Bloomberg",
-      "CGTN",
-      "South China Morning Post"
-    ],
-    "source_count": 23,
-    "timestamp": "08:08 AM"
-  },
-  {
-    "title": "SITREP: SYRIA",
-    "summary": "Nepal's FM visits injured UN peacekeepers struck in Syria",
-    "emojis": "⚔️🕊️",
-    "lat": 34.8,
-    "lng": 38.9,
-    "location": "SYRIA",
-    "actors": [
-      "Nepalese foreign minister",
-      "UN peacekeepers"
+      "Germany"
     ],
     "source_count": 1,
-    "timestamp": "08:08 AM"
-  },
-  {
-    "title": "SITREP: US-CA",
-    "summary": "Ceasefire negotiations in Lebanon amid ongoing Israeli fire.",
-    "emojis": "🕊️",
-    "lat": 34.05,
-    "lng": -118.24,
-    "location": "US-CA",
-    "actors": [
-      "Lebanese village",
-      "Israeli military"
-    ],
-    "source_count": 3,
-    "timestamp": "08:09 AM"
+    "timestamp": "08:11 AM"
   }
 ];
 
