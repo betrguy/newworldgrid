@@ -14,6 +14,7 @@ description: "Historical intelligence archive for State of the Grid. Explore pas
 
 | Date | Headline & Link | Core Finding |
 | :--- | :--- | :--- |
+| **Dec 22, 2026** | [Data Center Demand Strains Grid Amid Nuclear Expansion & New Federal Legislation](/archive/grid/2026-12-22-data-center-demand-strains-grid) | FERC and state regulators face heightened scrutiny as PJM Interconnection warns of blackout risks stemming from data ... |
 | **Dec 21, 2026** | [Bitcoin Miners Secure 9.4 GW Base Load in ERCOT Amid Ohio's PJM Regulatory Push](/archive/grid/2026-12-21-bitcoin-miners-secure-94-gw) | Ohio has joined a growing coalition of states formally complaining to federal regulators about PJM Interconnection's ... |
 | **Dec 20, 2026** | [AI Data Surge Forces Grid Operators to Challenge FERC & Rush Nuclear Power](/archive/grid/2026-12-20-ai-data-surge-forces-grid) | Regional grid operators face escalating regulatory pressure as thirteen governors petition FERC to restructure PJM In... |
 | **Dec 19, 2026** | [Ohio Joins States to Petition FERC Over PJM Congestion Amid Data Center Surge](/archive/grid/2026-12-19-ohio-joins-states-to-petition) | Ohio has formally joined a growing coalition of states petitioning FERC to restructure PJM Interconnection's governan... |
