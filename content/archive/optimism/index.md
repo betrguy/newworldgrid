@@ -14,6 +14,7 @@ description: "Historical intelligence archive for Daily Optimism. Explore past s
 
 | Date | Headline & Link | Core Finding |
 | :--- | :--- | :--- |
+| **Dec 23, 2026** | [OpenAI Advances Math: Birch-Swinnerton-Dyer Conjecture Verified by Lean](/archive/optimism/2026-12-23-openai-advances-math-birchswinnertondyer-conjecture) | The verification of a longstanding conjecture regarding the Birch and Swinnerton-Dyer rank problem, confirmed through... |
 | **Dec 22, 2026** | [AI Math Breakthrough & Senate Chip Controls](/archive/optimism/2026-12-22-ai-math-breakthrough-senate-chip) | OpenAI&rsquo;s claim of a mathematical proof, alongside a significant advancement in solving the Birch and Swinnerton... |
 | **Dec 21, 2026** | [OpenAI Solves Century-Old Math Conjecture With Verifiable Proof](/archive/optimism/2026-12-21-openai-solves-centuryold-math-conjecture) | The system now generates mathematical proofs with an accuracy exceeding prior attempts, marking a fundamental shift i... |
 | **Dec 20, 2026** | [AI Proves Birch and Swinnerton-Dyer Conjecture](/archive/optimism/2026-12-20-ai-proves-birch-and-swinnertondyer) | The system successfully completed a rigorous mathematical proof of the Birch and Swinnerton-Dyer Rank Conjecture, a p... |
