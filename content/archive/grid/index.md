@@ -14,6 +14,7 @@ description: "Historical intelligence archive for State of the Grid. Explore pas
 
 | Date | Headline & Link | Core Finding |
 | :--- | :--- | :--- |
+| **Dec 24, 2026** | [PJM Enforces Hard Cap on Unprepared AI Data Centers Amid Doubled Power Shortfalls](/archive/grid/2026-12-24-pjm-enforces-hard-cap-on) | PJM Interconnection is enforcing a hard cap on new data center interconnections lacking sufficient capacity, marking ... |
 | **Dec 23, 2026** | [FERC Approves Early Data Center Interconnection As PJM Shortfalls Double](/archive/grid/2026-12-23-ferc-approves-early-data-center) | FERC has authorized a conditional service under the Southwest Power Pool (SPP) framework to facilitate early data cen... |
 | **Dec 22, 2026** | [Data Center Demand Strains Grid Amid Nuclear Expansion & New Federal Legislation](/archive/grid/2026-12-22-data-center-demand-strains-grid) | FERC and state regulators face heightened scrutiny as PJM Interconnection warns of blackout risks stemming from data ... |
 | **Dec 21, 2026** | [Bitcoin Miners Secure 9.4 GW Base Load in ERCOT Amid Ohio's PJM Regulatory Push](/archive/grid/2026-12-21-bitcoin-miners-secure-94-gw) | Ohio has joined a growing coalition of states formally complaining to federal regulators about PJM Interconnection's ... |

@@ -38,12 +38,12 @@
     <div id="map"></div>
     <div id="header">
         <h1>Predictive News</h1>
-        <div class="meta">Generated 2026-12-23 08:08 UTC | 10 active regions</div>
+        <div class="meta">Generated 2026-12-24 08:08 UTC | 12 active regions</div>
     </div>
     <div class="controls">
         <button class="btn" onclick="fitBounds()">FIT VIEW</button>
     </div>
-    <div id="event-count">10 events tracked</div>
+    <div id="event-count">12 events tracked</div>
     <div id="ticker"><div id="ticker-content"></div></div>
 
     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
@@ -51,147 +51,179 @@
         // Embedded intel data (no backend required)
         var INTEL_DATA = [
   {
-    "title": "SITREP: CHINA",
-    "summary": "US-China trade tensions intensify over chips and minerals while China expands global scientific and diplomatic reach.",
-    "emojis": "⚡",
-    "lat": 35.8,
-    "lng": 104.1,
-    "location": "CHINA",
-    "actors": [
-      "United States",
-      "China"
-    ],
-    "source_count": 30,
-    "timestamp": "08:06 AM"
-  },
-  {
-    "title": "SITREP: SYRIA",
-    "summary": "Trump suggests Israeli withdrawal from Syria after Eisenkot talks.",
-    "emojis": "",
-    "lat": 34.8,
-    "lng": 38.9,
-    "location": "SYRIA",
-    "actors": [
-      "Trump",
-      "Israel"
-    ],
-    "source_count": 1,
-    "timestamp": "08:06 AM"
-  },
-  {
-    "title": "SITREP: ISRAEL",
-    "summary": "Israel builds settlements while facing international pressure and domestic polling.",
-    "emojis": "",
-    "lat": 31.0,
-    "lng": 35.0,
-    "location": "ISRAEL",
-    "actors": [
-      "Israel",
-      "International Community"
-    ],
-    "source_count": 28,
-    "timestamp": "08:06 AM"
-  },
-  {
     "title": "SITREP: UKRAINE",
-    "summary": "Ukraine under missile attack as Thailand asks Russia to help trace Thai nationals.",
-    "emojis": "⚔️🚀",
+    "summary": "US-brokered Ukraine-Russia Christmas ceasefire begins; SpaceX admits throttling Starlink speeds.",
+    "emojis": "🕊️",
     "lat": 48.3,
     "lng": 31.1,
     "location": "UKRAINE",
     "actors": [
-      "Ukraine",
-      "Thailand",
-      "Russia"
-    ],
-    "source_count": 16,
-    "timestamp": "08:07 AM"
-  },
-  {
-    "title": "SITREP: GAZA",
-    "summary": "Trump receives olive sculpture from Gaza rubble; Israeli attacks kill four.",
-    "emojis": "⚔️",
-    "lat": 31.5,
-    "lng": 34.46,
-    "location": "GAZA",
-    "actors": [
-      "Trump",
-      "Israel"
-    ],
-    "source_count": 3,
-    "timestamp": "08:07 AM"
-  },
-  {
-    "title": "SITREP: IRAN",
-    "summary": "Tensions rise as Iran faces internal repression, international accusations, and potential conflict discussions.",
-    "emojis": "⚔️⚡",
-    "lat": 32.4,
-    "lng": 53.6,
-    "location": "IRAN",
-    "actors": [
-      "Iran",
       "U.S.",
-      "Israel",
-      "UK"
+      "Russia",
+      "Ukraine",
+      "SpaceX"
     ],
-    "source_count": 20,
-    "timestamp": "08:07 AM"
-  },
-  {
-    "title": "SITREP: INDIA",
-    "summary": "India-EU trade deal pressures Turkey, challenging Erdogan.",
-    "emojis": "",
-    "lat": 20.5,
-    "lng": 78.9,
-    "location": "INDIA",
-    "actors": [
-      "India",
-      "European Union",
-      "Turkey"
-    ],
-    "source_count": 1,
-    "timestamp": "08:07 AM"
+    "source_count": 26,
+    "timestamp": "08:06 AM"
   },
   {
     "title": "SITREP: RUSSIA",
-    "summary": "Russia faces economic strain and military expansion amid diplomatic tensions.",
-    "emojis": "🪖⚡",
+    "summary": "Ben Wallace summoned by Russia; war risks Trump's term, Russian army losses rise.",
+    "emojis": "⚔️🔺",
     "lat": 61.5,
     "lng": 105.3,
     "location": "RUSSIA",
     "actors": [
       "Russia",
-      "Global Actors"
+      "Trump",
+      "Ben Wallace"
     ],
-    "source_count": 11,
+    "source_count": 10,
+    "timestamp": "08:06 AM"
+  },
+  {
+    "title": "SITREP: ISRAEL",
+    "summary": "Israel faces internal community strife, protest polarization, and ongoing conflict while pursuing external diplomatic goals.",
+    "emojis": "⚔️",
+    "lat": 31.0,
+    "lng": 35.0,
+    "location": "ISRAEL",
+    "actors": [
+      "Israel",
+      "Gaza Palestinians",
+      "Christian Community",
+      "Political Leaders"
+    ],
+    "source_count": 20,
+    "timestamp": "08:06 AM"
+  },
+  {
+    "title": "SITREP: CHINA",
+    "summary": "US and China extend trade truce amid chip tensions and holiday events.",
+    "emojis": "⚡",
+    "lat": 35.8,
+    "lng": 104.1,
+    "location": "CHINA",
+    "actors": [
+      "US",
+      "China"
+    ],
+    "source_count": 38,
+    "timestamp": "08:06 AM"
+  },
+  {
+    "title": "SITREP: LEBANON",
+    "summary": "Hezbollah halts Lebanese street protests for Christmas.",
+    "emojis": "",
+    "lat": 33.8,
+    "lng": 35.8,
+    "location": "LEBANON",
+    "actors": [
+      "Hezbollah",
+      "Liberans"
+    ],
+    "source_count": 1,
+    "timestamp": "08:06 AM"
+  },
+  {
+    "title": "SITREP: IRAN",
+    "summary": "Iran tensions with US/Israel grow over missile attacks and drone strikes, regional cooperation shifts.",
+    "emojis": "🪖✈️💥",
+    "lat": 32.4,
+    "lng": 53.6,
+    "location": "IRAN",
+    "actors": [
+      "Iran",
+      "US",
+      "Israel"
+    ],
+    "source_count": 14,
     "timestamp": "08:07 AM"
   },
   {
-    "title": "SITREP: US-TX",
-    "summary": "Ukraine strikes Russia; SpaceX expands Texas project amid conservation debate.",
-    "emojis": "💥🚀",
-    "lat": 30.26,
-    "lng": -97.74,
-    "location": "US-TX",
+    "title": "SITREP: GERMANY",
+    "summary": "Germany added 12.77 GWh of battery storage in 2026.",
+    "emojis": "",
+    "lat": 51.1,
+    "lng": 10.4,
+    "location": "GERMANY",
     "actors": [
-      "Zelenskyy",
-      "SpaceX",
-      "Texas parks staff"
+      "TaiyangNews"
     ],
-    "source_count": 3,
+    "source_count": 1,
+    "timestamp": "08:07 AM"
+  },
+  {
+    "title": "SITREP: SYRIA",
+    "summary": "Syria sentences ex-police chief to death; Syria and Russia discuss military presence.",
+    "emojis": "🪖",
+    "lat": 34.8,
+    "lng": 38.9,
+    "location": "SYRIA",
+    "actors": [
+      "Syrian government",
+      "Russia"
+    ],
+    "source_count": 2,
+    "timestamp": "08:07 AM"
+  },
+  {
+    "title": "SITREP: GAZA",
+    "summary": "Conflict escalates in Gaza amid aid shortages, hospital closures, and medical evacuations.",
+    "emojis": "💥⚔️🕊️",
+    "lat": 31.5,
+    "lng": 34.46,
+    "location": "GAZA",
+    "actors": [
+      "Palestinians",
+      "Israel",
+      "Egypt",
+      "UNICEF",
+      "Gaza Health Ministry"
+    ],
+    "source_count": 10,
+    "timestamp": "08:07 AM"
+  },
+  {
+    "title": "SITREP: UK",
+    "summary": "UK defence minister summoned by Russia; Middle East peace faces challenges.",
+    "emojis": "🔺🕊️",
+    "lat": 55.3,
+    "lng": -3.4,
+    "location": "UK",
+    "actors": [
+      "UK Defence Secretary",
+      "Russia",
+      "Middle East"
+    ],
+    "source_count": 2,
+    "timestamp": "08:07 AM"
+  },
+  {
+    "title": "SITREP: INDIA",
+    "summary": "India expands nuclear power; China counters with digital narratives on border and trade.",
+    "emojis": "☢️",
+    "lat": 20.5,
+    "lng": 78.9,
+    "location": "INDIA",
+    "actors": [
+      "India",
+      "China"
+    ],
+    "source_count": 2,
     "timestamp": "08:08 AM"
   },
   {
-    "title": "SITREP: TAIWAN",
-    "summary": "Taiwan's Taipower submits plan to restart Kuosheng nuclear reactors.",
-    "emojis": "☢️",
-    "lat": 23.6,
-    "lng": 120.9,
-    "location": "TAIWAN",
+    "title": "SITREP: YEMEN",
+    "summary": "Houthi attacks in Taiz hurt civilians amid clashes with Saudi coalition.",
+    "emojis": "⚔️",
+    "lat": 15.5,
+    "lng": 48.5,
+    "location": "YEMEN",
     "actors": [
-      "Taipower",
-      "Nuclear Regulatory Commission",
-      "Kuosheng Power Station"
+      "Yemen's Houthis",
+      "Saudi-led coalition",
+      "civilians"
     ],
     "source_count": 1,
     "timestamp": "08:08 AM"

@@ -14,6 +14,7 @@ description: "Historical intelligence archive for Predictive News. Explore past 
 
 | Date | Headline & Link | Core Finding |
 | :--- | :--- | :--- |
+| **Dec 24, 2026** | [Ukraine-Russia Ceasefire Talks & US-China Trade Truce](/archive/predictive/2026-12-24-ukrainerussia-ceasefire-talks-uschina-trade) | Ceasefire negotiations between Ukraine and Russia alongside a strategic trade truce between Washington and Beijing ma... |
 | **Dec 23, 2026** | [US-Iran Gulf Maritime Escalation & Strategic Defense Alerts](/archive/predictive/2026-12-23-usiran-gulf-maritime-escalation-strategic) | Geopolitical fragmentation is accelerating as US-China strategic competition over semiconductor dominance clashes wit... |
 | **Dec 21, 2026** | [China-Japan-US Trade Wars & Gaza Diplomacy Stalls Amid Iran Threats](/archive/predictive/2026-12-21-chinajapanus-trade-wars-gaza-diplomacy) | Escalating trade and energy disputes between China, Japan, and the United States coincide with intensified regional i... |
 | **Dec 20, 2026** | [Israel-Iran Escalation & Gaza Diplomacy Amid Ukraine's Crimea Push](/archive/predictive/2026-12-20-israeliran-escalation-gaza-diplomacy-amid) | Escalating regional tensions between Israel and Iran have intensified as diplomatic efforts in Gaza intersect with re... |

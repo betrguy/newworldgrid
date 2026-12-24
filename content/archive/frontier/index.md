@@ -14,6 +14,7 @@ description: "Historical intelligence archive for Final Frontier. Explore past s
 
 | Date | Headline & Link | Core Finding |
 | :--- | :--- | :--- |
+| **Dec 24, 2026** | [EV Disruption & Global Competition Threaten Orbital Economy](/archive/frontier/2026-12-24-ev-disruption-global-competition-threaten) | A near-launch disruption and escalating international competition in electric vehicle technology signal a challenging... |
 | **Dec 23, 2026** | [Reusable Rockets & EV Batteries Fuel Orbital Economy Shift](/archive/frontier/2026-12-23-reusable-rockets-ev-batteries-fuel) | Driven by reusable rocket technology and evolving electric vehicle battery advancements, the U.S. and global economie... |
 | **Dec 22, 2026** | [Reusable Rockets & EV Surge: Space & Transport Evolve Rapidly](/archive/frontier/2026-12-22-reusable-rockets-ev-surge-space) | Driven by advancements in reusable rockets and surging electric vehicle demand, humanity’s reach into space and its t... |
 | **Dec 21, 2026** | [SpaceX Delays & EV Range Race Signal Orbital Economy Pivot](/archive/frontier/2026-12-21-spacex-delays-ev-range-race) | SpaceX’s repeated launch delays and the escalating competition in electric vehicle range testing signal a pivotal mom... |
