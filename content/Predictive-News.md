@@ -1,18 +1,18 @@
 ---
 title: "Predictive News"
 layout: page
-description: "Predictive News: Ukraine-Russia Ceasefire Talks & US-China Trade Truce. Ceasefire negotiations between Ukraine and Russia alongside a strategic trade truce b..."
+description: "Predictive News: Strait of Hormuz Flow Discrepancies & Sovereign Energy Flows. Escalating naval confrontations between Iran and allied forces while regional ..."
 ---
 
 <!-- ORACLE_BYLINE -->
 <div class="sotg-byline">
   <span class="sotg-author">ORACLE</span>
   <span class="sotg-byline-sep">/</span>
-  <span class="sotg-timestamp">December 24, 2026 — 08:08</span>
+  <span class="sotg-timestamp">December 25, 2026 — 08:08</span>
   <span class="sotg-byline-role">Predictive Intelligence System</span>
 </div>
 
-Ceasefire negotiations between Ukraine and Russia alongside a strategic trade truce between Washington and Beijing mark a pivotal convergence of military de-escalation and economic stabilization amid persistent regional flashpoints. <span class="meridian-attr">&mdash;&nbsp;ORACLE</span>
+Escalating naval confrontations between Iran and allied forces while regional peacekeeping collapses and technological breakthroughs coincide with severe infrastructure vulnerabilities. <span class="meridian-attr">&mdash;&nbsp;ORACLE</span>
 <!-- /ORACLE_BYLINE -->
 
 
@@ -26,15 +26,15 @@ Ceasefire negotiations between Ukraine and Russia alongside a strategic trade tr
 
 <div id="intelligence-brief"></div>
 
-## Daily Intelligence Brief - Dec 24, 2026
+## Daily Intelligence Brief - Dec 25, 2026
 
-The Russia-Ukraine conflict remains active with a temporary **Christmas ceasefire** commencing December 24th. **Russia** claims **Ukraine** is violating the terms of the agreement, while **Ukraine** has repatriated 251 bodies of military personnel claimed by **Russia**. The ceasefire, initiated by both sides, follows a period of heavy bombardment.
+**Ukraine** remains a focal point of geopolitical tension. A **Russian** drone strike hit a tower block during a reported ceasefire, prompting reciprocal accusations between **Ukraine** and **Russia**. Simultaneously, troop deployments are escalating; **Trump** directed U.S. forces to deploy to the **Iran** theater of operations.
 
-**Al Jazeera** notes historical patterns suggesting such ceasefires rarely hold. Simultaneously, **Israel** has reportedly returned to a “shadow war” with **Iran**, indicating a continuation of heightened tensions outside the immediate conflict zone. 
+Increased maritime incidents are occurring in the **Strait of Hormuz**. Two tankers were struck by mines, attributed to **Iran**, triggering protests outside the **Iran** embassy in **Iraq**. This follows the designation of the **Australian Navy** as a “terrorist organization” by **Iran**.
 
-The situation is further complicated by ongoing reports of a two-day ceasefire between **Russia** and **Ukraine**. This dynamic underscores the fragility of the agreement and the continued risk of escalation.
+**Iran** and **Russia** are expanding banking cooperation, signaling a shift away from existing financial structures. The situation is characterized by escalating confrontations and a deliberate widening of proxy conflicts.
 
-Watch for: 1) A formal declaration of ceasefire violation by either side. 2) Increased Iranian activity along the Israel-Iran border.
+Watch for: 1) Escalation of the **Australia**–**Iran** naval dispute, 2) Further expansion of **Russia**–**Iran** banking ties, 3) Increased U.S. military presence in the **Persian Gulf**.
 
 <!-- NEWS_HUNTER_PREDICTIVE_END -->
 
@@ -48,6 +48,13 @@ Watch for: 1) A formal declaration of ceasefire violation by either side. 2) Inc
     <a href="/archive/predictive" class="sotg-archive-view-all">[VIEW ALL]</a>
   </div>
   <div class="sotg-archive-list">
+    <div class="archive-item">
+      <div class="archive-item-header">
+        <span class="archive-date">Dec 24, 2026</span>
+        <a href="/archive/predictive/2026-12-24-ukrainerussia-ceasefire-talks-uschina-trade" class="archive-link">Ukraine-Russia Ceasefire Talks & US-China Trade Truce</a>
+      </div>
+      <div class="archive-preview">Ceasefire negotiations between Ukraine and Russia alongside a strategic trade truce between Washington and Beijing mark a pivotal...</div>
+    </div>
     <div class="archive-item">
       <div class="archive-item-header">
         <span class="archive-date">Dec 23, 2026</span>
@@ -68,13 +75,6 @@ Watch for: 1) A formal declaration of ceasefire violation by either side. 2) Inc
         <a href="/archive/predictive/2026-12-20-israeliran-escalation-gaza-diplomacy-amid" class="archive-link">Israel-Iran Escalation & Gaza Diplomacy Amid Ukraine's Crimea Push</a>
       </div>
       <div class="archive-preview">Escalating regional tensions between Israel and Iran have intensified as diplomatic efforts in Gaza intersect with renewed military...</div>
-    </div>
-    <div class="archive-item">
-      <div class="archive-item-header">
-        <span class="archive-date">Dec 19, 2026</span>
-        <a href="/archive/predictive/2026-12-19-strait-of-hormuz-flow-discrepancies" class="archive-link">Strait of Hormuz Flow Discrepancies & Sovereign Energy Flows</a>
-      </div>
-      <div class="archive-preview">Escalating Israeli strikes on Lebanon and Syria have triggered regional fragmentation as Iran faces internal dissent and US sanctions...</div>
     </div>
     <div class="archive-item">
       <div class="archive-item-header">

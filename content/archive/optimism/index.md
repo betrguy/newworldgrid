@@ -14,6 +14,7 @@ description: "Historical intelligence archive for Daily Optimism. Explore past s
 
 | Date | Headline & Link | Core Finding |
 | :--- | :--- | :--- |
+| **Dec 25, 2026** | [AI Confirms Yang-Mills Theory in Historic Mathematical Breakthrough](/archive/optimism/2026-12-25-ai-confirms-yangmills-theory-in) | OpenAI&rsquo;s AI generated a conditional proof rivaling the Riemann hypothesis, validated by Lean&rsquo;s automated ... |
 | **Dec 24, 2026** | [Oak Ridge TRISO HALEU Testing & Grid Battery Storage Scale](/archive/optimism/2026-12-24-oak-ridge-triso-haleu-testing) | OpenAI&rsquo;s system demonstrated a complete solution to the Birch and Swinnerton-Dyer conjecture, a problem that ha... |
 | **Dec 23, 2026** | [OpenAI Advances Math: Birch-Swinnerton-Dyer Conjecture Verified by Lean](/archive/optimism/2026-12-23-openai-advances-math-birchswinnertondyer-conjecture) | The verification of a longstanding conjecture regarding the Birch and Swinnerton-Dyer rank problem, confirmed through... |
 | **Dec 22, 2026** | [AI Math Breakthrough & Senate Chip Controls](/archive/optimism/2026-12-22-ai-math-breakthrough-senate-chip) | OpenAI&rsquo;s claim of a mathematical proof, alongside a significant advancement in solving the Birch and Swinnerton... |
