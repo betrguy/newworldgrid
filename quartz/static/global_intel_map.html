@@ -38,12 +38,12 @@
     <div id="map"></div>
     <div id="header">
         <h1>Predictive News</h1>
-        <div class="meta">Generated 2026-12-25 08:08 UTC | 14 active regions</div>
+        <div class="meta">Generated 2026-12-26 08:12 UTC | 13 active regions</div>
     </div>
     <div class="controls">
         <button class="btn" onclick="fitBounds()">FIT VIEW</button>
     </div>
-    <div id="event-count">14 events tracked</div>
+    <div id="event-count">13 events tracked</div>
     <div id="ticker"><div id="ticker-content"></div></div>
 
     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
@@ -51,87 +51,23 @@
         // Embedded intel data (no backend required)
         var INTEL_DATA = [
   {
-    "title": "SITREP: LEBANON",
-    "summary": "UN peacekeeping failure cited as chance to reset Lebanon security.",
-    "emojis": "🕊️",
-    "lat": 33.8,
-    "lng": 35.8,
-    "location": "LEBANON",
-    "actors": [
-      "United Nations",
-      "Lebanon"
-    ],
-    "source_count": 1,
-    "timestamp": "08:05 AM"
-  },
-  {
     "title": "SITREP: CHINA",
-    "summary": "China faces chip bans, financial risks, and anti-graft drives; global leaders visit industrial hubs.",
+    "summary": "China advances tech/trade while facing social issues; international news includes incidents and transport.",
     "emojis": "🚀",
     "lat": 35.8,
     "lng": 104.1,
     "location": "CHINA",
     "actors": [
-      "Trump administration",
       "China",
-      "World leaders",
-      "Financial regulators"
+      "International News Media"
     ],
-    "source_count": 42,
-    "timestamp": "08:06 AM"
-  },
-  {
-    "title": "SITREP: GAZA",
-    "summary": "Gaza sees aid shortages, Christmas observance amid strikes, and military operations.",
-    "emojis": "🪖💥⚔️",
-    "lat": 31.5,
-    "lng": 34.46,
-    "location": "GAZA",
-    "actors": [
-      "Israel",
-      "Hamas",
-      "Gaza residents",
-      "Church",
-      "Al Jazeera"
-    ],
-    "source_count": 7,
-    "timestamp": "08:06 AM"
-  },
-  {
-    "title": "SITREP: US-TX",
-    "summary": "SpaceX catches Starship, moon circumnavigation achieved amidst Houston power grid concerns.",
-    "emojis": "",
-    "lat": 30.26,
-    "lng": -97.74,
-    "location": "US-TX",
-    "actors": [
-      "SpaceX",
-      "Houston Chronicle",
-      "US-TX"
-    ],
-    "source_count": 2,
-    "timestamp": "08:06 AM"
-  },
-  {
-    "title": "SITREP: IRAN",
-    "summary": "Iran escalates tensions with Australia, US, and Iraq over naval strikes and mine attacks.",
-    "emojis": "🚢💥⚔️",
-    "lat": 32.4,
-    "lng": 53.6,
-    "location": "IRAN",
-    "actors": [
-      "Iran",
-      "Australia",
-      "United States",
-      "Iraq"
-    ],
-    "source_count": 25,
+    "source_count": 23,
     "timestamp": "08:06 AM"
   },
   {
     "title": "SITREP: UKRAINE",
-    "summary": "Russia and Ukraine accuse each other of violating Christmas truce amid drone attacks.",
-    "emojis": "✈️⚔️🕊️",
+    "summary": "Russia strikes Kyiv after Christmas truce ends; one killed.",
+    "emojis": "💥🚀💀",
     "lat": 48.3,
     "lng": 31.1,
     "location": "UKRAINE",
@@ -139,127 +75,166 @@
       "Russia",
       "Ukraine"
     ],
-    "source_count": 14,
+    "source_count": 24,
     "timestamp": "08:07 AM"
   },
   {
-    "title": "SITREP: US-NY",
-    "summary": "Tourists explore NYC; businesses face rising Russian threats.",
-    "emojis": "",
-    "lat": 40.71,
-    "lng": -74.0,
-    "location": "US-NY",
+    "title": "SITREP: LEBANON",
+    "summary": "Iraqi security tightens after Kataib Hezbollah warns avoiding US embassy.",
+    "emojis": "⚔️",
+    "lat": 33.8,
+    "lng": 35.8,
+    "location": "LEBANON",
     "actors": [
-      "US tourists",
-      "European companies",
-      "Russia"
+      "Iraqi authorities",
+      "Kataib Hezbollah"
     ],
-    "source_count": 2,
+    "source_count": 1,
     "timestamp": "08:07 AM"
   },
   {
     "title": "SITREP: RUSSIA",
-    "summary": "Russia resumes Crimea bridge traffic while facing internal security issues and Ukraine ceasefire violations.",
-    "emojis": "💀🕊️",
+    "summary": "Russia advances military and tech projects while facing Western intelligence assessments and internal incidents.",
+    "emojis": "🪖",
     "lat": 61.5,
     "lng": 105.3,
     "location": "RUSSIA",
     "actors": [
       "Russia",
-      "Ukraine",
-      "Lithuania"
+      "NATO",
+      "Japan",
+      "Serbia"
     ],
-    "source_count": 8,
-    "timestamp": "08:07 AM"
+    "source_count": 11,
+    "timestamp": "08:08 AM"
+  },
+  {
+    "title": "SITREP: IRAN",
+    "summary": "Iran rejects talks and threatens US AI; US-Iran stalemate persists amid regional attacks.",
+    "emojis": "⚔️",
+    "lat": 32.4,
+    "lng": 53.6,
+    "location": "IRAN",
+    "actors": [
+      "Iran",
+      "United States"
+    ],
+    "source_count": 35,
+    "timestamp": "08:09 AM"
   },
   {
     "title": "SITREP: ISRAEL",
-    "summary": "Israel conducts strikes in Gaza amid aid disputes; Trump chips China bill signed.",
-    "emojis": "🪖💥💀",
+    "summary": "Israel faces internal unrest, political shifts, and regional tensions from groups like Kataib Hezbollah.",
+    "emojis": "⚔️⚡",
     "lat": 31.0,
     "lng": 35.0,
     "location": "ISRAEL",
     "actors": [
+      "Netanyahu",
       "Israel",
-      "Gaza residents",
-      "Trump",
-      "Hamas",
-      "China"
+      "Kataib Hezbollah",
+      "Europe"
     ],
-    "source_count": 21,
-    "timestamp": "08:07 AM"
+    "source_count": 19,
+    "timestamp": "08:10 AM"
+  },
+  {
+    "title": "SITREP: US-DC",
+    "summary": "AI explosion floods Congress with bills, redefining legislative workload.",
+    "emojis": "💥",
+    "lat": 38.9,
+    "lng": -77.03,
+    "location": "US-DC",
+    "actors": [
+      "AI",
+      "Congress"
+    ],
+    "source_count": 1,
+    "timestamp": "08:10 AM"
+  },
+  {
+    "title": "SITREP: US-TX",
+    "summary": "Artemis II crew zipped past moon, delighting Dallas.",
+    "emojis": "",
+    "lat": 30.26,
+    "lng": -97.74,
+    "location": "US-TX",
+    "actors": [
+      "NASA",
+      "Dallas News"
+    ],
+    "source_count": 1,
+    "timestamp": "08:11 AM"
+  },
+  {
+    "title": "SITREP: YEMEN",
+    "summary": "Air strikes hit Sanaa, Yemen's capital.",
+    "emojis": "💥",
+    "lat": 15.5,
+    "lng": 48.5,
+    "location": "YEMEN",
+    "actors": [
+      "Unknown aggressors",
+      "Sanaa"
+    ],
+    "source_count": 1,
+    "timestamp": "08:11 AM"
+  },
+  {
+    "title": "SITREP: GAZA",
+    "summary": "Israeli fire and artillery kill at least six Palestinians in Gaza.",
+    "emojis": "⚔️💣",
+    "lat": 31.5,
+    "lng": 34.46,
+    "location": "GAZA",
+    "actors": [
+      "Israel",
+      "Gaza"
+    ],
+    "source_count": 3,
+    "timestamp": "08:12 AM"
+  },
+  {
+    "title": "SITREP: PAKISTAN",
+    "summary": "Pakistan bans Al Jazeera; security cites militant attack coverage.",
+    "emojis": "⚔️",
+    "lat": 30.3,
+    "lng": 69.3,
+    "location": "PAKISTAN",
+    "actors": [
+      "Pakistan",
+      "Al Jazeera"
+    ],
+    "source_count": 2,
+    "timestamp": "08:12 AM"
   },
   {
     "title": "SITREP: INDIA",
-    "summary": "India advances AI, renewable energy, and satellite sector with strategic milestones in 2026.",
+    "summary": "Tesla lags behind BYD in premium EV sales a year post-India entry.",
     "emojis": "",
     "lat": 20.5,
     "lng": 78.9,
     "location": "INDIA",
     "actors": [
-      "Analytics India Magazine",
-      "India's World",
-      "ENGIE",
-      "SolarQuarter",
-      "Benzinga"
-    ],
-    "source_count": 4,
-    "timestamp": "08:08 AM"
-  },
-  {
-    "title": "SITREP: US-DC",
-    "summary": "Trump signs AI chip bill despite reservations; Congress plans more action.",
-    "emojis": "",
-    "lat": 38.9,
-    "lng": -77.03,
-    "location": "US-DC",
-    "actors": [
-      "US President Trump",
-      "Congress"
+      "Tesla",
+      "BYD"
     ],
     "source_count": 1,
-    "timestamp": "08:08 AM"
+    "timestamp": "08:12 AM"
   },
   {
-    "title": "SITREP: IRAQ",
-    "summary": "Iraq damaged by $700m tanker attacks, source unspecified.",
+    "title": "SITREP: US-CA",
+    "summary": "SF celebrates Christmas with Chinese food, Jewish comedy, and Warriors basketball.",
     "emojis": "⚔️",
-    "lat": 33.2,
-    "lng": 43.6,
-    "location": "IRAQ",
+    "lat": 34.05,
+    "lng": -118.24,
+    "location": "US-CA",
     "actors": [
-      "Iraq",
-      "Unknown attacker"
+      "San Francisco residents",
+      "CBS News"
     ],
     "source_count": 1,
-    "timestamp": "08:08 AM"
-  },
-  {
-    "title": "SITREP: UK",
-    "summary": "Math students flood elite schools despite AI disruption.",
-    "emojis": "",
-    "lat": 55.3,
-    "lng": -3.4,
-    "location": "UK",
-    "actors": [
-      "Math students",
-      "elite grad schools"
-    ],
-    "source_count": 1,
-    "timestamp": "08:08 AM"
-  },
-  {
-    "title": "SITREP: US-FL",
-    "summary": "App shows insect movement via tiny trackers.",
-    "emojis": "",
-    "lat": 25.76,
-    "lng": -80.19,
-    "location": "US-FL",
-    "actors": [
-      "Jaret Daniels"
-    ],
-    "source_count": 1,
-    "timestamp": "08:08 AM"
+    "timestamp": "08:12 AM"
   }
 ];
 

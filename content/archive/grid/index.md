@@ -14,6 +14,7 @@ description: "Historical intelligence archive for State of the Grid. Explore pas
 
 | Date | Headline & Link | Core Finding |
 | :--- | :--- | :--- |
+| **Dec 26, 2026** | [PJM Capacity Crisis & Data Center Surge Threatens Grid Stability](/archive/grid/2026-12-26-pjm-capacity-crisis-data-center) | PJM Interconnection faces acute capacity deficits following a recent auction shortfall, prompting watchdogs to advoca... |
 | **Dec 25, 2026** | [PJM's capacity auction falls short by 16.3 GW amid surging data center...](/archive/grid/2026-12-25-pjms-capacity-auction-falls-short) | FERC's approval of conditional service for early data center interconnections in the Southwest Power Pool marks a reg... |
 | **Dec 24, 2026** | [PJM Enforces Hard Cap on Unprepared AI Data Centers Amid Doubled Power Shortfalls](/archive/grid/2026-12-24-pjm-enforces-hard-cap-on) | PJM Interconnection is enforcing a hard cap on new data center interconnections lacking sufficient capacity, marking ... |
 | **Dec 23, 2026** | [FERC Approves Early Data Center Interconnection As PJM Shortfalls Double](/archive/grid/2026-12-23-ferc-approves-early-data-center) | FERC has authorized a conditional service under the Southwest Power Pool (SPP) framework to facilitate early data cen... |

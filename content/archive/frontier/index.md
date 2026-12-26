@@ -14,6 +14,7 @@ description: "Historical intelligence archive for Final Frontier. Explore past s
 
 | Date | Headline & Link | Core Finding |
 | :--- | :--- | :--- |
+| **Dec 26, 2026** | [Space Independence & EV Dominance Reshape Global Economy](/archive/frontier/2026-12-26-space-independence-ev-dominance-reshape) | The accelerating shift toward independent space launch and a global dominance of electric vehicle technology is resha... |
 | **Dec 25, 2026** | [Toyota Highlander EV Delay & Ionna Charging Network Growth](/archive/frontier/2026-12-25-toyota-highlander-ev-delay-ionna) | SpaceX’s halted launch and BYD’s surging dominance in the Australian EV market signal a rapidly evolving global econo... |
 | **Dec 24, 2026** | [EV Disruption & Global Competition Threaten Orbital Economy](/archive/frontier/2026-12-24-ev-disruption-global-competition-threaten) | A near-launch disruption and escalating international competition in electric vehicle technology signal a challenging... |
 | **Dec 23, 2026** | [Reusable Rockets & EV Batteries Fuel Orbital Economy Shift](/archive/frontier/2026-12-23-reusable-rockets-ev-batteries-fuel) | Driven by reusable rocket technology and evolving electric vehicle battery advancements, the U.S. and global economie... |

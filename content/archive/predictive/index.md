@@ -14,7 +14,7 @@ description: "Historical intelligence archive for Predictive News. Explore past 
 
 | Date | Headline & Link | Core Finding |
 | :--- | :--- | :--- |
-| **Dec 25, 2026** | [Strait of Hormuz Flow Discrepancies & Sovereign Energy Flows](/archive/predictive/2026-12-25-strait-of-hormuz-flow-discrepancies) | Escalating naval confrontations between Iran and allied forces while regional peacekeeping collapses and technologica... |
+| **Dec 26, 2026** | [Strait of Hormuz Flow Discrepancies & Sovereign Energy Flows](/archive/predictive/2026-12-26-strait-of-hormuz-flow-discrepancies) | Geopolitical fragmentation has intensified as Russia escalates kinetic operations in Ukraine, China pursues technolog... |
 | **Dec 24, 2026** | [Ukraine-Russia Ceasefire Talks & US-China Trade Truce](/archive/predictive/2026-12-24-ukrainerussia-ceasefire-talks-uschina-trade) | Ceasefire negotiations between Ukraine and Russia alongside a strategic trade truce between Washington and Beijing ma... |
 | **Dec 23, 2026** | [US-Iran Gulf Maritime Escalation & Strategic Defense Alerts](/archive/predictive/2026-12-23-usiran-gulf-maritime-escalation-strategic) | Geopolitical fragmentation is accelerating as US-China strategic competition over semiconductor dominance clashes wit... |
 | **Dec 21, 2026** | [China-Japan-US Trade Wars & Gaza Diplomacy Stalls Amid Iran Threats](/archive/predictive/2026-12-21-chinajapanus-trade-wars-gaza-diplomacy) | Escalating trade and energy disputes between China, Japan, and the United States coincide with intensified regional i... |

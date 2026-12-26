@@ -1,18 +1,18 @@
 ---
 title: "Predictive News"
 layout: page
-description: "Predictive News: Strait of Hormuz Flow Discrepancies & Sovereign Energy Flows. Escalating naval confrontations between Iran and allied forces while regional ..."
+description: "Predictive News: Strait of Hormuz Flow Discrepancies & Sovereign Energy Flows. Geopolitical fragmentation has intensified as Russia escalates kinetic operati..."
 ---
 
 <!-- ORACLE_BYLINE -->
 <div class="sotg-byline">
   <span class="sotg-author">ORACLE</span>
   <span class="sotg-byline-sep">/</span>
-  <span class="sotg-timestamp">December 25, 2026 — 08:08</span>
+  <span class="sotg-timestamp">December 26, 2026 — 08:12</span>
   <span class="sotg-byline-role">Predictive Intelligence System</span>
 </div>
 
-Escalating naval confrontations between Iran and allied forces while regional peacekeeping collapses and technological breakthroughs coincide with severe infrastructure vulnerabilities. <span class="meridian-attr">&mdash;&nbsp;ORACLE</span>
+Geopolitical fragmentation has intensified as Russia escalates kinetic operations in Ukraine, China pursues technological dominance amid domestic pressures, Iran rejects diplomatic engagement while threatening American capabilities, and regional security deteriorates following sectarian warnings targeting Western interests. <span class="meridian-attr">&mdash;&nbsp;ORACLE</span>
 <!-- /ORACLE_BYLINE -->
 
 
@@ -26,15 +26,21 @@ Escalating naval confrontations between Iran and allied forces while regional pe
 
 <div id="intelligence-brief"></div>
 
-## Daily Intelligence Brief - Dec 25, 2026
+## Daily Intelligence Brief - Dec 26, 2026
 
-**Ukraine** remains a focal point of geopolitical tension. A **Russian** drone strike hit a tower block during a reported ceasefire, prompting reciprocal accusations between **Ukraine** and **Russia**. Simultaneously, troop deployments are escalating; **Trump** directed U.S. forces to deploy to the **Iran** theater of operations.
+**Russia** launched missile strikes on **Ukraine** overnight following the termination of a ceasefire. The strikes included ballistic missiles and 73 drones. Simultaneously, **Russia** conducted an attack on a US base in **Kuwait** via a **pro-Iran militia** in **Iraq**.
 
-Increased maritime incidents are occurring in the **Strait of Hormuz**. Two tankers were struck by mines, attributed to **Iran**, triggering protests outside the **Iran** embassy in **Iraq**. This follows the designation of the **Australian Navy** as a “terrorist organization” by **Iran**.
+**NATO’s** top intelligence official assesses that **Russia** is losing the battlefield but maintaining its current course. This suggests a continued, albeit costly, strategy despite Ukrainian gains.
 
-**Iran** and **Russia** are expanding banking cooperation, signaling a shift away from existing financial structures. The situation is characterized by escalating confrontations and a deliberate widening of proxy conflicts.
+**Iran** reported a third tanker on fire due to a mine strike in the **Strait of Hormuz**. This escalation further destabilizes the region’s critical energy transit routes.
 
-Watch for: 1) Escalation of the **Australia**–**Iran** naval dispute, 2) Further expansion of **Russia**–**Iran** banking ties, 3) Increased U.S. military presence in the **Persian Gulf**.
+A resurgence of **jihadist violence** is occurring near the border between **Chad** and **Niger**, with **Boko Haram** killing 56 **Chad soldiers**. 
+
+A former **U.S.** official stated that the **Iran** conflict concluded without significant cost to **Tehran**, attributed to sustained pressure campaigns. 
+
+Watch for: 
+1.  Increased Russian missile strikes against Ukrainian infrastructure.
+2.  A direct escalation involving US forces in the Middle East.
 
 <!-- NEWS_HUNTER_PREDICTIVE_END -->
 
