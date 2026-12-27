@@ -38,12 +38,12 @@
     <div id="map"></div>
     <div id="header">
         <h1>Predictive News</h1>
-        <div class="meta">Generated 2026-12-26 08:12 UTC | 13 active regions</div>
+        <div class="meta">Generated 2026-12-27 08:11 UTC | 11 active regions</div>
     </div>
     <div class="controls">
         <button class="btn" onclick="fitBounds()">FIT VIEW</button>
     </div>
-    <div id="event-count">13 events tracked</div>
+    <div id="event-count">11 events tracked</div>
     <div id="ticker"><div id="ticker-content"></div></div>
 
     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
@@ -51,190 +51,165 @@
         // Embedded intel data (no backend required)
         var INTEL_DATA = [
   {
-    "title": "SITREP: CHINA",
-    "summary": "China advances tech/trade while facing social issues; international news includes incidents and transport.",
-    "emojis": "🚀",
-    "lat": 35.8,
-    "lng": 104.1,
-    "location": "CHINA",
-    "actors": [
-      "China",
-      "International News Media"
-    ],
-    "source_count": 23,
-    "timestamp": "08:06 AM"
-  },
-  {
-    "title": "SITREP: UKRAINE",
-    "summary": "Russia strikes Kyiv after Christmas truce ends; one killed.",
-    "emojis": "💥🚀💀",
-    "lat": 48.3,
-    "lng": 31.1,
-    "location": "UKRAINE",
-    "actors": [
-      "Russia",
-      "Ukraine"
-    ],
-    "source_count": 24,
-    "timestamp": "08:07 AM"
-  },
-  {
-    "title": "SITREP: LEBANON",
-    "summary": "Iraqi security tightens after Kataib Hezbollah warns avoiding US embassy.",
-    "emojis": "⚔️",
-    "lat": 33.8,
-    "lng": 35.8,
-    "location": "LEBANON",
-    "actors": [
-      "Iraqi authorities",
-      "Kataib Hezbollah"
-    ],
-    "source_count": 1,
-    "timestamp": "08:07 AM"
-  },
-  {
-    "title": "SITREP: RUSSIA",
-    "summary": "Russia advances military and tech projects while facing Western intelligence assessments and internal incidents.",
-    "emojis": "🪖",
-    "lat": 61.5,
-    "lng": 105.3,
-    "location": "RUSSIA",
-    "actors": [
-      "Russia",
-      "NATO",
-      "Japan",
-      "Serbia"
-    ],
-    "source_count": 11,
-    "timestamp": "08:08 AM"
-  },
-  {
-    "title": "SITREP: IRAN",
-    "summary": "Iran rejects talks and threatens US AI; US-Iran stalemate persists amid regional attacks.",
-    "emojis": "⚔️",
-    "lat": 32.4,
-    "lng": 53.6,
-    "location": "IRAN",
-    "actors": [
-      "Iran",
-      "United States"
-    ],
-    "source_count": 35,
-    "timestamp": "08:09 AM"
-  },
-  {
     "title": "SITREP: ISRAEL",
-    "summary": "Israel faces internal unrest, political shifts, and regional tensions from groups like Kataib Hezbollah.",
-    "emojis": "⚔️⚡",
+    "summary": "Israel faces protests, court rulings, and regional conflicts while debating domestic unity.",
+    "emojis": "⚔️💀📈",
     "lat": 31.0,
     "lng": 35.0,
     "location": "ISRAEL",
     "actors": [
       "Netanyahu",
+      "Palestinian Student",
+      "Hezbollah",
+      "ICJ",
+      "US"
+    ],
+    "source_count": 40,
+    "timestamp": "08:08 AM"
+  },
+  {
+    "title": "SITREP: IRAN",
+    "summary": "Iran claims tanker mine attacks, cites uprising, boosts military spend amid regional conflicts.",
+    "emojis": "🪖🚢⚔️",
+    "lat": 32.4,
+    "lng": 53.6,
+    "location": "IRAN",
+    "actors": [
+      "Iran",
       "Israel",
-      "Kataib Hezbollah",
-      "Europe"
+      "Houthis"
     ],
-    "source_count": 19,
+    "source_count": 32,
+    "timestamp": "08:08 AM"
+  },
+  {
+    "title": "SITREP: RUSSIA",
+    "summary": "Russia attacks Ukraine, causing infrastructure damage and civilian suffering.",
+    "emojis": "⚔️",
+    "lat": 61.5,
+    "lng": 105.3,
+    "location": "RUSSIA",
+    "actors": [
+      "Russia",
+      "Ukraine"
+    ],
+    "source_count": 6,
+    "timestamp": "08:09 AM"
+  },
+  {
+    "title": "SITREP: CHINA",
+    "summary": "China advances AI and EV sectors, probes US trade barriers but delays findings.",
+    "emojis": "💣⚔️",
+    "lat": 35.8,
+    "lng": 104.1,
+    "location": "CHINA",
+    "actors": [
+      "China",
+      "United States"
+    ],
+    "source_count": 24,
+    "timestamp": "08:09 AM"
+  },
+  {
+    "title": "SITREP: UKRAINE",
+    "summary": "Russia strikes kill 10 in Ukraine amid drone incursions and threats of year-end escalation.",
+    "emojis": "✈️💥⚔️",
+    "lat": 48.3,
+    "lng": 31.1,
+    "location": "UKRAINE",
+    "actors": [
+      "Russia",
+      "Ukraine",
+      "European Nations"
+    ],
+    "source_count": 12,
     "timestamp": "08:10 AM"
-  },
-  {
-    "title": "SITREP: US-DC",
-    "summary": "AI explosion floods Congress with bills, redefining legislative workload.",
-    "emojis": "💥",
-    "lat": 38.9,
-    "lng": -77.03,
-    "location": "US-DC",
-    "actors": [
-      "AI",
-      "Congress"
-    ],
-    "source_count": 1,
-    "timestamp": "08:10 AM"
-  },
-  {
-    "title": "SITREP: US-TX",
-    "summary": "Artemis II crew zipped past moon, delighting Dallas.",
-    "emojis": "",
-    "lat": 30.26,
-    "lng": -97.74,
-    "location": "US-TX",
-    "actors": [
-      "NASA",
-      "Dallas News"
-    ],
-    "source_count": 1,
-    "timestamp": "08:11 AM"
-  },
-  {
-    "title": "SITREP: YEMEN",
-    "summary": "Air strikes hit Sanaa, Yemen's capital.",
-    "emojis": "💥",
-    "lat": 15.5,
-    "lng": 48.5,
-    "location": "YEMEN",
-    "actors": [
-      "Unknown aggressors",
-      "Sanaa"
-    ],
-    "source_count": 1,
-    "timestamp": "08:11 AM"
   },
   {
     "title": "SITREP: GAZA",
-    "summary": "Israeli fire and artillery kill at least six Palestinians in Gaza.",
-    "emojis": "⚔️💣",
+    "summary": "Gaza doctor freed after 2 years; Turkey moving Hamas leader due to assassination fears.",
+    "emojis": "",
     "lat": 31.5,
     "lng": 34.46,
     "location": "GAZA",
     "actors": [
       "Israel",
-      "Gaza"
-    ],
-    "source_count": 3,
-    "timestamp": "08:12 AM"
-  },
-  {
-    "title": "SITREP: PAKISTAN",
-    "summary": "Pakistan bans Al Jazeera; security cites militant attack coverage.",
-    "emojis": "⚔️",
-    "lat": 30.3,
-    "lng": 69.3,
-    "location": "PAKISTAN",
-    "actors": [
-      "Pakistan",
-      "Al Jazeera"
+      "Hamas",
+      "Turkey",
+      "Al Jazeera",
+      "Haaretz"
     ],
     "source_count": 2,
-    "timestamp": "08:12 AM"
+    "timestamp": "08:10 AM"
   },
   {
-    "title": "SITREP: INDIA",
-    "summary": "Tesla lags behind BYD in premium EV sales a year post-India entry.",
-    "emojis": "",
-    "lat": 20.5,
-    "lng": 78.9,
-    "location": "INDIA",
+    "title": "SITREP: SYRIA",
+    "summary": "Israeli shelling damaged water station serving 15,000 Syrians in southern area.",
+    "emojis": "💣",
+    "lat": 34.8,
+    "lng": 38.9,
+    "location": "SYRIA",
     "actors": [
-      "Tesla",
-      "BYD"
+      "Israel",
+      "Syrian government"
     ],
     "source_count": 1,
-    "timestamp": "08:12 AM"
+    "timestamp": "08:10 AM"
+  },
+  {
+    "title": "SITREP: LEBANON",
+    "summary": "Israeli strikes injure/rescue workers and kill Hezbollah commander in Lebanon.",
+    "emojis": "🪖💥💀",
+    "lat": 33.8,
+    "lng": 35.8,
+    "location": "LEBANON",
+    "actors": [
+      "Israel",
+      "Hezbollah"
+    ],
+    "source_count": 4,
+    "timestamp": "08:10 AM"
+  },
+  {
+    "title": "SITREP: YEMEN",
+    "summary": "Houthis allege Saudi Arabia struck Sanaa's presidential palace.",
+    "emojis": "",
+    "lat": 15.5,
+    "lng": 48.5,
+    "location": "YEMEN",
+    "actors": [
+      "Houthis",
+      "Saudi Arabia"
+    ],
+    "source_count": 1,
+    "timestamp": "08:10 AM"
+  },
+  {
+    "title": "SITREP: UK",
+    "summary": "PRISM EV promotes reversing for range in UK.",
+    "emojis": "⚔️",
+    "lat": 55.3,
+    "lng": -3.4,
+    "location": "UK",
+    "actors": [
+      "PRISM EV"
+    ],
+    "source_count": 1,
+    "timestamp": "08:10 AM"
   },
   {
     "title": "SITREP: US-CA",
-    "summary": "SF celebrates Christmas with Chinese food, Jewish comedy, and Warriors basketball.",
-    "emojis": "⚔️",
+    "summary": "Hubble detects host star stripping exoplanet's atmosphere.",
+    "emojis": "",
     "lat": 34.05,
     "lng": -118.24,
     "location": "US-CA",
     "actors": [
-      "San Francisco residents",
-      "CBS News"
+      "NASA",
+      "Lake County News"
     ],
-    "source_count": 1,
-    "timestamp": "08:12 AM"
+    "source_count": 2,
+    "timestamp": "08:11 AM"
   }
 ];
 
