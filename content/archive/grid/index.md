@@ -14,6 +14,7 @@ description: "Historical intelligence archive for State of the Grid. Explore pas
 
 | Date | Headline & Link | Core Finding |
 | :--- | :--- | :--- |
+| **Dec 28, 2026** | [CenterPoint $4B Buildout & Citicore Battery Integration Amid Nuclear Push](/archive/grid/2026-12-28-centerpoint-4b-buildout-citicore-battery) | Citicore is deploying battery storage systems across its entire solar portfolio to satisfy Department of Energy manda... |
 | **Dec 27, 2026** | [PJM Capacity Shortfall 16.3 GW Amid Nuclear Uprates & Data Center Surge](/archive/grid/2026-12-27-pjm-capacity-shortfall-163-gw) | PJM Interconnection's capacity auction fell short by 16.3 GW, revealing a structural deficit where available firm gen... |
 | **Dec 26, 2026** | [PJM Capacity Crisis & Data Center Surge Threatens Grid Stability](/archive/grid/2026-12-26-pjm-capacity-crisis-data-center) | PJM Interconnection faces acute capacity deficits following a recent auction shortfall, prompting watchdogs to advoca... |
 | **Dec 25, 2026** | [PJM's capacity auction falls short by 16.3 GW amid surging data center...](/archive/grid/2026-12-25-pjms-capacity-auction-falls-short) | FERC's approval of conditional service for early data center interconnections in the Southwest Power Pool marks a reg... |
