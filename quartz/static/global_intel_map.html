@@ -38,12 +38,12 @@
     <div id="map"></div>
     <div id="header">
         <h1>Predictive News</h1>
-        <div class="meta">Generated 2026-12-28 08:09 UTC | 12 active regions</div>
+        <div class="meta">Generated 2026-12-29 08:08 UTC | 16 active regions</div>
     </div>
     <div class="controls">
         <button class="btn" onclick="fitBounds()">FIT VIEW</button>
     </div>
-    <div id="event-count">12 events tracked</div>
+    <div id="event-count">16 events tracked</div>
     <div id="ticker"><div id="ticker-content"></div></div>
 
     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
@@ -52,22 +52,68 @@
         var INTEL_DATA = [
   {
     "title": "SITREP: ISRAEL",
-    "summary": "Israel invests in chips, reassesses gas; Palestinian death toll at 75k.",
-    "emojis": "⚔️",
+    "summary": "Israel advances quantum finance, drone warfare, and immigration while addressing constitutional and diplomatic issues.",
+    "emojis": "✈️⚔️",
     "lat": 31.0,
     "lng": 35.0,
     "location": "ISRAEL",
     "actors": [
       "Israel",
-      "Palestinian Health Ministry"
+      "Syria",
+      "Texas comptroller"
     ],
-    "source_count": 26,
+    "source_count": 30,
     "timestamp": "08:05 AM"
   },
   {
+    "title": "SITREP: IRAN",
+    "summary": "Iran tensions rise with executions, missile strikes, and diplomatic friction amid US warnings.",
+    "emojis": "💥🚀⚔️",
+    "lat": 32.4,
+    "lng": 53.6,
+    "location": "IRAN",
+    "actors": [
+      "Iran",
+      "Israel",
+      "United States",
+      "Iraq"
+    ],
+    "source_count": 21,
+    "timestamp": "08:06 AM"
+  },
+  {
+    "title": "SITREP: UK",
+    "summary": "Serbian incoming PM says open to Russian help in probe, as Russia steps in.",
+    "emojis": "",
+    "lat": 55.3,
+    "lng": -3.4,
+    "location": "UK",
+    "actors": [
+      "Serbia",
+      "Russia"
+    ],
+    "source_count": 1,
+    "timestamp": "08:06 AM"
+  },
+  {
+    "title": "SITREP: RUSSIA",
+    "summary": "Russia expands nuclear energy in Central Asia while deepening ties with China and Wildberries.",
+    "emojis": "☢️",
+    "lat": 61.5,
+    "lng": 105.3,
+    "location": "RUSSIA",
+    "actors": [
+      "Russia",
+      "China",
+      "Wildberries"
+    ],
+    "source_count": 19,
+    "timestamp": "08:06 AM"
+  },
+  {
     "title": "SITREP: CHINA",
-    "summary": "China condemns US Cuba strikes and pledges support; travel cancellations noted.",
-    "emojis": "🪖💥",
+    "summary": "China advances EV dominance and global trade while facing US-China tensions.",
+    "emojis": "⚔️⚡",
     "lat": 35.8,
     "lng": 104.1,
     "location": "CHINA",
@@ -75,153 +121,167 @@
       "China",
       "United States"
     ],
-    "source_count": 32,
-    "timestamp": "08:05 AM"
+    "source_count": 26,
+    "timestamp": "08:06 AM"
+  },
+  {
+    "title": "SITREP: LEBANON",
+    "summary": "Hezbollah rebuilt military capabilities after Assad's fall.",
+    "emojis": "🪖",
+    "lat": 33.8,
+    "lng": 35.8,
+    "location": "LEBANON",
+    "actors": [
+      "Hezbollah",
+      "Syria"
+    ],
+    "source_count": 2,
+    "timestamp": "08:06 AM"
   },
   {
     "title": "SITREP: UKRAINE",
-    "summary": "Russian strikes killed 4, caused blackouts; Fico met Putin on Ukraine and energy.",
-    "emojis": "💥💀🕊️",
+    "summary": "Russia/Ukraine POW swap; missile threats; Burundi complaint; Ukraine/Metro accused.",
+    "emojis": "🪖💥🚀",
     "lat": 48.3,
     "lng": 31.1,
     "location": "UKRAINE",
     "actors": [
       "Russia",
       "Ukraine",
-      "Finland"
+      "Burundi"
     ],
-    "source_count": 10,
-    "timestamp": "08:06 AM"
-  },
-  {
-    "title": "SITREP: GAZA",
-    "summary": "Israel arrests Hamas suspects in Hebron; Gaza hospital generators fail amid attacks.",
-    "emojis": "⚔️",
-    "lat": 31.5,
-    "lng": 34.46,
-    "location": "GAZA",
-    "actors": [
-      "Israel",
-      "Hamas",
-      "Gaza hospital"
-    ],
-    "source_count": 2,
-    "timestamp": "08:06 AM"
-  },
-  {
-    "title": "SITREP: RUSSIA",
-    "summary": "Russia and China condemn US strikes on Cuba, demanding support for Havana.",
-    "emojis": "✈️💥⚔️",
-    "lat": 61.5,
-    "lng": 105.3,
-    "location": "RUSSIA",
-    "actors": [
-      "Russia",
-      "China",
-      "US"
-    ],
-    "source_count": 15,
-    "timestamp": "08:06 AM"
-  },
-  {
-    "title": "SITREP: IRAN",
-    "summary": "Iran rejects US talks; tensions rise as Trump targets Cuba amid regional instability.",
-    "emojis": "⚔️⚡",
-    "lat": 32.4,
-    "lng": 53.6,
-    "location": "IRAN",
-    "actors": [
-      "Iran",
-      "United States",
-      "Russia",
-      "Cuba"
-    ],
-    "source_count": 22,
-    "timestamp": "08:06 AM"
-  },
-  {
-    "title": "SITREP: YEMEN",
-    "summary": "Proposed Houthi collapse strategy targets leader Abdul-Malik al-Houthi.",
-    "emojis": "",
-    "lat": 15.5,
-    "lng": 48.5,
-    "location": "YEMEN",
-    "actors": [
-      "Middle East Forum",
-      "Abdul-Malik al-Houthi"
-    ],
-    "source_count": 1,
+    "source_count": 11,
     "timestamp": "08:07 AM"
-  },
-  {
-    "title": "SITREP: US-TX",
-    "summary": "Texas grid could use existing home energy to reduce strain. A. D. News.",
-    "emojis": "",
-    "lat": 30.26,
-    "lng": -97.74,
-    "location": "US-TX",
-    "actors": [
-      "A.D. News",
-      "Texas power grid operators"
-    ],
-    "source_count": 1,
-    "timestamp": "08:07 AM"
-  },
-  {
-    "title": "SITREP: UK",
-    "summary": "UK issues terror guidance; Vodafone hit by cyberattack.",
-    "emojis": "⚔️🔺",
-    "lat": 55.3,
-    "lng": -3.4,
-    "location": "UK",
-    "actors": [
-      "Blair's UK government",
-      "Vodafone"
-    ],
-    "source_count": 2,
-    "timestamp": "08:08 AM"
-  },
-  {
-    "title": "SITREP: TAIWAN",
-    "summary": "Taiwan's second Formosat-8 satellite launched to US.",
-    "emojis": "",
-    "lat": 23.6,
-    "lng": 120.9,
-    "location": "TAIWAN",
-    "actors": [
-      "Taiwan"
-    ],
-    "source_count": 1,
-    "timestamp": "08:08 AM"
   },
   {
     "title": "SITREP: INDIA",
-    "summary": "India pushes EVs and CAFE norms; tech institutes innovate storage.",
+    "summary": "India's 2027 outlook hinges on AI, energy, and trade amid global geopolitical shifts.",
     "emojis": "",
     "lat": 20.5,
     "lng": 78.9,
     "location": "INDIA",
     "actors": [
-      "Experts",
-      "KLS Gogte Institute of Technology"
+      "India",
+      "AI",
+      "Energy Sector",
+      "Trade"
     ],
-    "source_count": 2,
-    "timestamp": "08:09 AM"
+    "source_count": 4,
+    "timestamp": "08:07 AM"
   },
   {
-    "title": "SITREP: US-FL",
-    "summary": "Florida Space Coast launches in 2027 include Starship, New Glenn, and Artemis.",
+    "title": "SITREP: GERMANY",
+    "summary": "Germany plans battery grid charging; Metlen sells projects to Nofar.",
     "emojis": "",
-    "lat": 25.76,
-    "lng": -80.19,
-    "location": "US-FL",
+    "lat": 51.1,
+    "lng": 10.4,
+    "location": "GERMANY",
     "actors": [
-      "SpaceX",
-      "Blue Origin",
-      "NASA"
+      "Germany",
+      "Metlen",
+      "Nofar"
     ],
-    "source_count": 3,
-    "timestamp": "08:09 AM"
+    "source_count": 2,
+    "timestamp": "08:07 AM"
+  },
+  {
+    "title": "SITREP: GAZA",
+    "summary": "Yemen strike kills 28; Palestinian girl killed in Gaza; Hamas leader unconfirmed in Istanbul.",
+    "emojis": "💥💀",
+    "lat": 31.5,
+    "lng": 34.46,
+    "location": "GAZA",
+    "actors": [
+      "Hamas",
+      "Palestinian civilians",
+      "Striking forces",
+      "Turkish authorities"
+    ],
+    "source_count": 4,
+    "timestamp": "08:07 AM"
+  },
+  {
+    "title": "SITREP: US-DC",
+    "summary": "Democrats advancing Supreme Court reform amid midterm gains.",
+    "emojis": "",
+    "lat": 38.9,
+    "lng": -77.03,
+    "location": "US-DC",
+    "actors": [
+      "Democrats",
+      "Supreme Court"
+    ],
+    "source_count": 1,
+    "timestamp": "08:07 AM"
+  },
+  {
+    "title": "SITREP: VENEZUELA",
+    "summary": "Trump plans historic missile strike on Cuba over unspecified reasons.",
+    "emojis": "💥⚔️🚀",
+    "lat": 6.4,
+    "lng": -66.5,
+    "location": "VENEZUELA",
+    "actors": [
+      "Donald Trump",
+      "Cuba"
+    ],
+    "source_count": 1,
+    "timestamp": "08:08 AM"
+  },
+  {
+    "title": "SITREP: YEMEN",
+    "summary": "Houthis claim Saudi airstrike killed 28 in Mocha.",
+    "emojis": "💥💀",
+    "lat": 15.5,
+    "lng": 48.5,
+    "location": "YEMEN",
+    "actors": [
+      "Houthis",
+      "Saudi Arabia"
+    ],
+    "source_count": 1,
+    "timestamp": "08:08 AM"
+  },
+  {
+    "title": "SITREP: US-NY",
+    "summary": "US markets rise despite geopolitical risks; climate offers limited hope amid gloom.",
+    "emojis": "",
+    "lat": 40.71,
+    "lng": -74.0,
+    "location": "US-NY",
+    "actors": [
+      "Oninvest",
+      "The New York Times"
+    ],
+    "source_count": 2,
+    "timestamp": "08:08 AM"
+  },
+  {
+    "title": "SITREP: US-TX",
+    "summary": "Texan calls EV fee math wrong; state defends calculation.",
+    "emojis": "",
+    "lat": 30.26,
+    "lng": -97.74,
+    "location": "US-TX",
+    "actors": [
+      "Austin American-Statesman",
+      "Texas State Government"
+    ],
+    "source_count": 1,
+    "timestamp": "08:08 AM"
+  },
+  {
+    "title": "SITREP: TAIWAN",
+    "summary": "Foxtron revenue surged nearly 100% to NT$7.91B in Q3 FY26.",
+    "emojis": "",
+    "lat": 23.6,
+    "lng": 120.9,
+    "location": "TAIWAN",
+    "actors": [
+      "Foxtron Vehicle Technologies"
+    ],
+    "source_count": 1,
+    "timestamp": "08:08 AM"
   }
 ];
 

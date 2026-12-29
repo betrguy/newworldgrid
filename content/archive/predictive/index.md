@@ -14,8 +14,8 @@ description: "Historical intelligence archive for Predictive News. Explore past 
 
 | Date | Headline & Link | Core Finding |
 | :--- | :--- | :--- |
+| **Dec 29, 2026** | [Strait of Hormuz Flow Discrepancies & Sovereign Energy Flows](/archive/predictive/2026-12-29-strait-of-hormuz-flow-discrepancies) | Geopolitical stability is fracturing as nuclear proliferation in Central Asia, quantum financial warfare between Isra... |
 | **Dec 28, 2026** | [Israel-Gaza Escalation & US-Cuba Clash; Russia-China Condemn Strikes](/archive/predictive/2026-12-28-israelgaza-escalation-uscuba-clash-russiachina) | Escalating regional tensions are defined by Israel's intensified military operations in Gaza alongside renewed US agg... |
-| **Dec 27, 2026** | [Strait of Hormuz Flow Discrepancies & Sovereign Energy Flows](/archive/predictive/2026-12-27-strait-of-hormuz-flow-discrepancies) | Escalating regional tensions from Russia's intensified strikes on Ukraine to Iran's military buildup and China's stra... |
 | **Dec 24, 2026** | [Ukraine-Russia Ceasefire Talks & US-China Trade Truce](/archive/predictive/2026-12-24-ukrainerussia-ceasefire-talks-uschina-trade) | Ceasefire negotiations between Ukraine and Russia alongside a strategic trade truce between Washington and Beijing ma... |
 | **Dec 23, 2026** | [US-Iran Gulf Maritime Escalation & Strategic Defense Alerts](/archive/predictive/2026-12-23-usiran-gulf-maritime-escalation-strategic) | Geopolitical fragmentation is accelerating as US-China strategic competition over semiconductor dominance clashes wit... |
 | **Dec 21, 2026** | [China-Japan-US Trade Wars & Gaza Diplomacy Stalls Amid Iran Threats](/archive/predictive/2026-12-21-chinajapanus-trade-wars-gaza-diplomacy) | Escalating trade and energy disputes between China, Japan, and the United States coincide with intensified regional i... |

@@ -14,6 +14,7 @@ description: "Historical intelligence archive for State of the Grid. Explore pas
 
 | Date | Headline & Link | Core Finding |
 | :--- | :--- | :--- |
+| **Dec 29, 2026** | [Grid Shortfall 16.3 GW & Nuclear Upgrades Amid Foreign Equipment Scrutiny](/archive/grid/2026-12-29-grid-shortfall-163-gw-nuclear) | The U.S. power grid is facing acute capacity constraints as PJM reports a 16.3 GW shortfall, prompting immediate reli... |
 | **Dec 28, 2026** | [CenterPoint $4B Buildout & Citicore Battery Integration Amid Nuclear Push](/archive/grid/2026-12-28-centerpoint-4b-buildout-citicore-battery) | Citicore is deploying battery storage systems across its entire solar portfolio to satisfy Department of Energy manda... |
 | **Dec 27, 2026** | [PJM Capacity Shortfall 16.3 GW Amid Nuclear Uprates & Data Center Surge](/archive/grid/2026-12-27-pjm-capacity-shortfall-163-gw) | PJM Interconnection's capacity auction fell short by 16.3 GW, revealing a structural deficit where available firm gen... |
 | **Dec 26, 2026** | [PJM Capacity Crisis & Data Center Surge Threatens Grid Stability](/archive/grid/2026-12-26-pjm-capacity-crisis-data-center) | PJM Interconnection faces acute capacity deficits following a recent auction shortfall, prompting watchdogs to advoca... |
