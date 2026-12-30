@@ -14,6 +14,7 @@ description: "Historical intelligence archive for Predictive News. Explore past 
 
 | Date | Headline & Link | Core Finding |
 | :--- | :--- | :--- |
+| **Dec 30, 2026** | [Kinetic Strikes, Trade Tensions, Nuclear Risks](/archive/predictive/2026-12-30-kinetic-strikes-trade-tensions-nuclear) | Geopolitical fragmentation has intensified as regional conflicts escalate through kinetic strikes and assassinations ... |
 | **Dec 29, 2026** | [Strait of Hormuz Flow Discrepancies & Sovereign Energy Flows](/archive/predictive/2026-12-29-strait-of-hormuz-flow-discrepancies) | Geopolitical stability is fracturing as nuclear proliferation in Central Asia, quantum financial warfare between Isra... |
 | **Dec 28, 2026** | [Israel-Gaza Escalation & US-Cuba Clash; Russia-China Condemn Strikes](/archive/predictive/2026-12-28-israelgaza-escalation-uscuba-clash-russiachina) | Escalating regional tensions are defined by Israel's intensified military operations in Gaza alongside renewed US agg... |
 | **Dec 24, 2026** | [Ukraine-Russia Ceasefire Talks & US-China Trade Truce](/archive/predictive/2026-12-24-ukrainerussia-ceasefire-talks-uschina-trade) | Ceasefire negotiations between Ukraine and Russia alongside a strategic trade truce between Washington and Beijing ma... |
