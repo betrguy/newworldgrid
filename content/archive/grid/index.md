@@ -14,6 +14,7 @@ description: "Historical intelligence archive for State of the Grid. Explore pas
 
 | Date | Headline & Link | Core Finding |
 | :--- | :--- | :--- |
+| **Dec 31, 2026** | [AI Grid Strain & Uranium Rush: FERC Tightens Data Center Rules](/archive/grid/2026-12-31-ai-grid-strain-uranium-rush) | FERC, the federal energy regulator, has ordered grid operators to promptly revise or justify interconnection rules sp... |
 | **Dec 30, 2026** | [PJM Capacity Gap & Data Center Surge Drive Battery Storage Rush](/archive/grid/2026-12-30-pjm-capacity-gap-data-center) | The U.S. power grid is wrestling with capacity gaps as PJM, the largest U.S. grid operator covering much of the East ... |
 | **Dec 29, 2026** | [Grid Shortfall 16.3 GW & Nuclear Upgrades Amid Foreign Equipment Scrutiny](/archive/grid/2026-12-29-grid-shortfall-163-gw-nuclear) | The U.S. power grid is facing acute capacity constraints as PJM reports a 16.3 GW shortfall, prompting immediate reli... |
 | **Dec 28, 2026** | [CenterPoint $4B Buildout & Citicore Battery Integration Amid Nuclear Push](/archive/grid/2026-12-28-centerpoint-4b-buildout-citicore-battery) | Citicore is deploying battery storage systems across its entire solar portfolio to satisfy Department of Energy manda... |

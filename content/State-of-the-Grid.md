@@ -1,28 +1,28 @@
 ---
 title: "State of the Grid"
 layout: page
-description: "State of the Grid: PJM Capacity Gap & Data Center Surge Drive Battery Storage Rush. The U.S. power grid is wrestling with capacity gaps as PJM, the largest U..."
+description: "State of the Grid: AI Grid Strain & Uranium Rush: FERC Tightens Data Center Rules. FERC, the federal energy regulator, has ordered grid operators to promptly..."
 ---
 
 <!-- GRID_ENGINE_CONTENT -->
 <div class="sotg-byline">
   <span class="sotg-author">MERIDIAN</span>
   <span class="sotg-byline-sep">/</span>
-  <span class="sotg-timestamp">December 30, 2026 - 08:08</span>
+  <span class="sotg-timestamp">December 31, 2026 - 08:05</span>
   <span class="sotg-byline-role">Grid Intelligence System</span>
 </div>
 
-As PJM, the largest U.S. grid operator, struggles to meet demand from surging data centers and IREN challenges ERCOT's expansion plans, industry leaders like Citicore are rushing to install battery storage at solar plants to provide the flexibility needed to keep lights on across America. <span class="meridian-attr">&mdash;&nbsp;MERIDIAN</span>
+As artificial intelligence demand strains U.S. power grids, federal regulators are forcing grid operators like PJM to rethink how data centers connect while nations rush to secure uranium and small modular reactor fuel for the coming decade. <span class="meridian-attr">&mdash;&nbsp;MERIDIAN</span>
 
 <div class="energy-pulse">
-<p class="meridian-lede">The U.S. power grid is wrestling with capacity gaps as PJM, the largest U.S. grid operator covering much of the East Coast, faces a shortfall of 16.3 GW (roughly the power needed for over 12 million homes). To plug this hole, PJM has turned to Rio Grande LNG, importing super-chilled natural gas for its first deliveries of the year. Simultaneously, the Department of Energy is tightening rules on foreign-made equipment, a move designed to ensure supply chain reliability before utilities can connect new thermal or electric assets. These regulatory shifts are forcing grid operators across Texas and the Midwest to prioritize firm capacity over lower marginal costs, ensuring that critical infrastructure doesn't fail when demand spikes.</p>
+<p class="meridian-lede">FERC, the federal energy regulator, has ordered grid operators to promptly revise or justify interconnection rules specifically for data centers and large industrial loads, signaling a tightening of how massive power consumers connect to the network. Simultaneously, the U.S. Commerce Department extended its tariff probe into battery energy storage systems (BESS), intensifying scrutiny on foreign-made storage assets entering American markets. These regulatory moves reflect a push to ensure supply chain reliability before utilities can connect new thermal or electric assets, prioritizing national security over immediate cost savings.</p>
 
-In Texas, ERCOT, which runs the state's power grid, is under fire from IREN, a developer challenging its approval of a 150 MW (enough for about 112,500 homes) expansion in Childress. This legal hurdle highlights the friction between rapid transmission growth and regulatory oversight as more data centers seek to expand their footprint. Meanwhile, Citicore is moving forward with a strategy to install battery storage on all its solar plants, responding directly to the DOE's push for grid flexibility. By pairing intermittent solar output with giant grid-scale batteries (BESS), utilities aim to smooth out supply fluctuations without relying solely on peaker plants that burn expensive fuel just to keep lights on.
+This regulatory pressure is forcing a shift in how the grid manages capacity and flexibility. Utilities are increasingly pairing intermittent solar output with giant grid-scale batteries (BESS) to smooth out supply fluctuations without relying solely on peaker plants that burn expensive fuel just to keep lights on. In the nuclear sector, Kazakhstan and the United States signed new agreements regarding uranium supplies and small modular reactors (SMRs), compact nuclear units designed to provide reliable baseload power where traditional large reactors are too slow to deploy. These developments aim to plug growing capacity gaps while diversifying the domestic energy mix beyond fossil fuels.
 <div class="sotg-bullets">
 <ul>
-  <li><strong>Why it matters:</strong> The U.S. is facing immediate blackouts because its power grid lacks enough capacity, forcing utilities to import gas from abroad while simultaneously restricting new equipment imports to protect national security.</li>
-  <li><strong>The big picture:</strong> This signals a permanent shift where energy reliability and supply chain safety are now more valuable than the lowest price per unit of power.</li>
-  <li><strong>What to watch:</strong> Monitor whether PJM can successfully integrate Rio Grande LNG shipments before winter demand peaks, which would test how quickly international markets can fill domestic gaps.</li>
+  <li><strong>Why it matters:</strong> The U.S. is tightening rules on how big power users connect to the grid while investing in foreign nuclear and solar projects to ensure energy security without relying solely on expensive backup generators.</li>
+  <li><strong>The big picture:</strong> This signals a global shift toward building flexible, hybrid energy systems that combine renewable power with reliable storage and diverse fuel sources like uranium to prevent blackouts.</li>
+  <li><strong>What to watch:</strong> The outcome of the U.S. Commerce Department's investigation into battery storage tariffs, which could dictate how much foreign-made energy storage is allowed in American markets.</li>
 </ul>
 </div>
 
@@ -31,7 +31,7 @@ On the international front, Burkina Faso has officially commissioned a $48.7 mil
 </div>
 
 <div class="sotg-analyst">
-The current geomagnetic window exhibits an active condition characterized by a Kp=4.3 peak value and a 24-hour average of 3.57, indicating moderate solar wind interaction that may increase satellite drag and radiation exposure while causing sporadic HF radio fading; although power grid stability remains generally secure, northern high-voltage lines warrant monitoring for geomagnetically induced currents as significant outages are typically reserved for higher Kp indices.
+The geomagnetic window currently exhibits a Kp=3.7 peak value with a 24-hour average of 3.19 and an Unsettled condition, indicating moderate solar activity that may cause minor satellite drag increases or temporary communication blackouts due to ionospheric turbulence. HF radio communications frequently suffer from reduced range and signal clarity as electron density fluctuates unpredictably, while power grid stability generally remains secure despite the need for operators to monitor potential localized surges that could stress transformers during peak magnetic storms.
 </div>
 <!-- /GRID_ENGINE_CONTENT -->
 
@@ -45,6 +45,13 @@ The current geomagnetic window exhibits an active condition characterized by a K
     <a href="/archive/grid" class="sotg-archive-view-all">[VIEW ALL]</a>
   </div>
   <div class="sotg-archive-list">
+    <div class="archive-item">
+      <div class="archive-item-header">
+        <span class="archive-date">Dec 30, 2026</span>
+        <a href="/archive/grid/2026-12-30-pjm-capacity-gap-data-center" class="archive-link">PJM Capacity Gap & Data Center Surge Drive Battery Storage Rush</a>
+      </div>
+      <div class="archive-preview">As PJM, the largest U.S. grid operator, struggles to meet demand from surging data centers and IREN challenges ERCOT's expansion plans,...</div>
+    </div>
     <div class="archive-item">
       <div class="archive-item-header">
         <span class="archive-date">Dec 29, 2026</span>
@@ -121,13 +128,6 @@ The current geomagnetic window exhibits an active condition characterized by a K
         <a href="/archive/grid/2026-12-19-ohio-joins-states-to-petition" class="archive-link">Ohio Joins States to Petition FERC Over PJM Congestion Amid Data Center Surge</a>
       </div>
       <div class="archive-preview">Record-breaking battery storage deployment continues to surge across the U.S. grid even as policy rollbacks intensify and massive data...</div>
-    </div>
-    <div class="archive-item">
-      <div class="archive-item-header">
-        <span class="archive-date">Dec 18, 2026</span>
-        <a href="/archive/grid/2026-12-18-the-us-power-grid-faces" class="archive-link">The U.S. power grid faces mounting pressure & Texas data centers expand</a>
-      </div>
-      <div class="archive-preview">The U.S. power grid faces mounting pressure as Texas data centers expand while PJM regulators demand an overhaul of its governance...</div>
     </div>
   </div>
 </div>

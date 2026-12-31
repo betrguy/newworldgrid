@@ -1,18 +1,18 @@
 ---
 title: "Predictive News"
 layout: page
-description: "Predictive News: Kinetic Strikes, Trade Tensions, Nuclear Risks. Geopolitical fragmentation has intensified as regional conflicts escalate through kinetic st..."
+description: "Predictive News: US-Iran Gulf Maritime Escalation & Strategic Defense Alerts. Geopolitical stability is fracturing as regional powers execute simultaneous mi..."
 ---
 
 <!-- ORACLE_BYLINE -->
 <div class="sotg-byline">
   <span class="sotg-author">ORACLE</span>
   <span class="sotg-byline-sep">/</span>
-  <span class="sotg-timestamp">December 30, 2026 — 08:11</span>
+  <span class="sotg-timestamp">December 31, 2026 — 08:12</span>
   <span class="sotg-byline-role">Predictive Intelligence System</span>
 </div>
 
-Geopolitical fragmentation has intensified as regional conflicts escalate through kinetic strikes and assassinations while trade tensions expand globally and nuclear security risks mount across multiple theaters. <span class="meridian-attr">&mdash;&nbsp;ORACLE</span>
+Geopolitical stability is fracturing as regional powers execute simultaneous military escalations and strategic realignments while domestic political fractures in Washington and Israel complicate international coordination efforts. <span class="meridian-attr">&mdash;&nbsp;ORACLE</span>
 <!-- /ORACLE_BYLINE -->
 
 
@@ -26,19 +26,17 @@ Geopolitical fragmentation has intensified as regional conflicts escalate throug
 
 <div id="intelligence-brief"></div>
 
-## Daily Intelligence Brief - Dec 30, 2026
+## Daily Intelligence Brief - Dec 31, 2026
 
-**Russia** and **Ukraine** conducted deadly strikes ahead of a planned new year ceasefire. The BBC reported these strikes, indicating continued escalation in the ongoing conflict.
+The United States conducted military strikes on **Cuba**. Intelligence indicates **Trump** received information from **Israel** regarding **Iran**’s provision of drones to **Cuba** intended for attacks on **Mar-a-Lago**. Simultaneously, **China** is conducting military readiness patrols around **Huangyan Dao**. 
 
-The **Pentagon** issued a warning that **China** is actively training to crush **Taiwan** and maintain military dominance in the region. This assessment coincides with reported advancements in **China’s** military capabilities.
+**Russia** and **Ukraine** have initiated a two-day **New Year ceasefire** accompanied by prisoner exchanges. **Russia** accuses **Ukraine** of isolated violations of the ceasefire. 
 
-**Taiwan** is experiencing rising trepidation following **Trump’s** public endorsement of **China’s** territorial claims and the recent attack on **Cuba**. This shift in U.S. policy is significantly impacting the security environment in the region.
+The United States is considering a renewed offensive in **Iran**, potentially linked to intelligence regarding **Iran**’s drone deployment to **Cuba**. 
 
-**Russia** launched a massive air strike on **Ukraine** prior to the ceasefire, impacting the nation’s nuclear power plants and forcing a reduction in electricity output. This action highlights ongoing vulnerabilities within Ukraine’s infrastructure.
+**China** continues to advance its military buildup near **Taiwan**. 
 
-Nine geopolitical events reshaped the world in 2026, including the capture of **Maduro** and the ongoing conflict in **Iran**. These events demonstrate a wider restructuring of global alliances and power dynamics.
-
-Watch for: 1) A formal declaration of the ceasefire by both **Russia** and **Ukraine**. 2) An escalation of cyberattacks targeting Taiwanese infrastructure.
+Watch for: 1) A formal announcement of increased US naval activity in the Persian Gulf. 2) A significant escalation in rhetoric between **Russia** and **Ukraine** regarding ceasefire violations.
 
 <!-- NEWS_HUNTER_PREDICTIVE_END -->
 
@@ -52,6 +50,13 @@ Watch for: 1) A formal declaration of the ceasefire by both **Russia** and **Ukr
     <a href="/archive/predictive" class="sotg-archive-view-all">[VIEW ALL]</a>
   </div>
   <div class="sotg-archive-list">
+    <div class="archive-item">
+      <div class="archive-item-header">
+        <span class="archive-date">Dec 30, 2026</span>
+        <a href="/archive/predictive/2026-12-30-kinetic-strikes-trade-tensions-nuclear" class="archive-link">Kinetic Strikes, Trade Tensions, Nuclear Risks</a>
+      </div>
+      <div class="archive-preview">Geopolitical fragmentation has intensified as regional conflicts escalate through kinetic strikes and assassinations while trade...</div>
+    </div>
     <div class="archive-item">
       <div class="archive-item-header">
         <span class="archive-date">Dec 29, 2026</span>
@@ -72,13 +77,6 @@ Watch for: 1) A formal declaration of the ceasefire by both **Russia** and **Ukr
         <a href="/archive/predictive/2026-12-24-ukrainerussia-ceasefire-talks-uschina-trade" class="archive-link">Ukraine-Russia Ceasefire Talks & US-China Trade Truce</a>
       </div>
       <div class="archive-preview">Ceasefire negotiations between Ukraine and Russia alongside a strategic trade truce between Washington and Beijing mark a pivotal...</div>
-    </div>
-    <div class="archive-item">
-      <div class="archive-item-header">
-        <span class="archive-date">Dec 23, 2026</span>
-        <a href="/archive/predictive/2026-12-23-usiran-gulf-maritime-escalation-strategic" class="archive-link">US-Iran Gulf Maritime Escalation & Strategic Defense Alerts</a>
-      </div>
-      <div class="archive-preview">Geopolitical fragmentation is accelerating as US-China strategic competition over semiconductor dominance clashes with escalating...</div>
     </div>
     <div class="archive-item">
       <div class="archive-item-header">
