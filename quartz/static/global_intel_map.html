@@ -38,12 +38,12 @@
     <div id="map"></div>
     <div id="header">
         <h1>Predictive News</h1>
-        <div class="meta">Generated 2026-12-31 08:12 UTC | 12 active regions</div>
+        <div class="meta">Generated 2027-01-01 08:13 UTC | 10 active regions</div>
     </div>
     <div class="controls">
         <button class="btn" onclick="fitBounds()">FIT VIEW</button>
     </div>
-    <div id="event-count">12 events tracked</div>
+    <div id="event-count">10 events tracked</div>
     <div id="ticker"><div id="ticker-content"></div></div>
 
     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
@@ -51,181 +51,148 @@
         // Embedded intel data (no backend required)
         var INTEL_DATA = [
   {
-    "title": "SITREP: IRAN",
-    "summary": "Iran faces U.S. threats as Trump considers strikes amid economic strain.",
-    "emojis": "💥",
-    "lat": 32.4,
-    "lng": 53.6,
-    "location": "IRAN",
-    "actors": [
-      "Iran",
-      "United States"
-    ],
-    "source_count": 48,
-    "timestamp": "08:06 AM"
-  },
-  {
-    "title": "SITREP: ISRAEL",
-    "summary": "Israel faces internal discipline issues, political polarization, and external threats from Iran while preparing military movements.",
-    "emojis": "🪖⚔️",
-    "lat": 31.0,
-    "lng": 35.0,
-    "location": "ISRAEL",
-    "actors": [
-      "IDF",
-      "Iran",
-      "US",
-      "Cuba"
-    ],
-    "source_count": 14,
-    "timestamp": "08:06 AM"
-  },
-  {
-    "title": "SITREP: UKRAINE",
-    "summary": "Russia and Ukraine hold a 2-day New Year truce to swap POWs amidst conflicting accusations.",
-    "emojis": "⚔️",
-    "lat": 48.3,
-    "lng": 31.1,
-    "location": "UKRAINE",
-    "actors": [
-      "Russia",
-      "Ukraine"
-    ],
-    "source_count": 26,
-    "timestamp": "08:06 AM"
-  },
-  {
-    "title": "SITREP: US-DC",
-    "summary": "Iowa Rep Zach Nunn exiting Congress to lead Space Force.",
-    "emojis": "",
-    "lat": 38.9,
-    "lng": -77.03,
-    "location": "US-DC",
-    "actors": [
-      "Zach Nunn",
-      "Space Force"
-    ],
-    "source_count": 1,
-    "timestamp": "08:07 AM"
-  },
-  {
     "title": "SITREP: CHINA",
-    "summary": "China reinforces military posture and energy strategy amid regional tensions.",
-    "emojis": "🪖⚡",
+    "summary": "China threatens retaliation against US vehicle bans while warning on corruption.",
+    "emojis": "⚔️",
     "lat": 35.8,
     "lng": 104.1,
     "location": "CHINA",
     "actors": [
       "China",
-      "Russia",
-      "Japan",
-      "Taiwan",
-      "Azerbaijan",
-      "Cuba"
+      "US"
     ],
-    "source_count": 28,
-    "timestamp": "08:07 AM"
+    "source_count": 29,
+    "timestamp": "08:11 AM"
   },
   {
-    "title": "SITREP: INDIA",
-    "summary": "India pushes local manufacturing for battery storage and EV exchanges.",
-    "emojis": "",
-    "lat": 20.5,
-    "lng": 78.9,
-    "location": "INDIA",
+    "title": "SITREP: ISRAEL",
+    "summary": "Israel faces economic costs and ongoing conflict while political shifts occur.",
+    "emojis": "💥⚔️",
+    "lat": 31.0,
+    "lng": 35.0,
+    "location": "ISRAEL",
     "actors": [
-      "Honda Cars India",
-      "Spinny",
-      "Construction Review"
+      "Israel",
+      "IDF",
+      "US"
     ],
-    "source_count": 3,
-    "timestamp": "08:08 AM"
+    "source_count": 24,
+    "timestamp": "08:12 AM"
+  },
+  {
+    "title": "SITREP: IRAN",
+    "summary": "Trump considers strikes as Iran prepares for renewed conflict while hosting regional talks.",
+    "emojis": "💥⚔️",
+    "lat": 32.4,
+    "lng": 53.6,
+    "location": "IRAN",
+    "actors": [
+      "Donald Trump",
+      "Iran",
+      "Israel",
+      "Regional Powers"
+    ],
+    "source_count": 30,
+    "timestamp": "08:12 AM"
+  },
+  {
+    "title": "SITREP: UKRAINE",
+    "summary": "Ukraine reports 6 civilian deaths; both sides accuse each other of ceasefire violations.",
+    "emojis": "⚔️💀🕊️",
+    "lat": 48.3,
+    "lng": 31.1,
+    "location": "UKRAINE",
+    "actors": [
+      "Ukraine",
+      "Russia"
+    ],
+    "source_count": 18,
+    "timestamp": "08:12 AM"
   },
   {
     "title": "SITREP: RUSSIA",
-    "summary": "Russia faces sanctions, logistics losses, and global outcry over its ongoing invasion. ",
-    "emojis": "🪖🔴🚫",
+    "summary": "Russia gains tactical advantage, war-weary populace persists despite heavy losses.",
+    "emojis": "🪖⚔️",
     "lat": 61.5,
     "lng": 105.3,
     "location": "RUSSIA",
     "actors": [
       "Russia",
-      "United States",
-      "Germany",
-      "Belarus",
-      "Europe"
+      "Ukraine"
     ],
     "source_count": 8,
-    "timestamp": "08:09 AM"
+    "timestamp": "08:12 AM"
+  },
+  {
+    "title": "SITREP: US-TX",
+    "summary": "Iranian views on Ten Commandments discussed in Dallas News.",
+    "emojis": "",
+    "lat": 30.26,
+    "lng": -97.74,
+    "location": "US-TX",
+    "actors": [
+      "Iran",
+      "Dallas News"
+    ],
+    "source_count": 1,
+    "timestamp": "08:12 AM"
   },
   {
     "title": "SITREP: GAZA",
-    "summary": "Ongoing conflict and survival challenges in Gaza through 2026.",
-    "emojis": "⚔️",
+    "summary": "Israeli strikes kill 13-14 Palestinians in Gaza; Egypt delays Rafah opening.",
+    "emojis": "💥",
     "lat": 31.5,
     "lng": 34.46,
     "location": "GAZA",
     "actors": [
-      "Hamas",
       "Israel",
-      "International Community"
+      "Egypt",
+      "Palestinians"
     ],
-    "source_count": 1,
-    "timestamp": "08:09 AM"
+    "source_count": 10,
+    "timestamp": "08:13 AM"
   },
   {
-    "title": "SITREP: US-GA",
-    "summary": "Turkey crash: Bus en route to US/GA killed 23, injured 25.",
-    "emojis": "💀",
-    "lat": 33.74,
-    "lng": -84.38,
-    "location": "US-GA",
+    "title": "SITREP: INDIA",
+    "summary": "Power Grid lags as Adani stakes AI and nuclear on India's 2027 growth. ",
+    "emojis": "☢️",
+    "lat": 20.5,
+    "lng": 78.9,
+    "location": "INDIA",
     "actors": [
-      "Turkey",
-      "Tour bus"
+      "Power Grid Corp.",
+      "Gautam Adani"
     ],
-    "source_count": 1,
-    "timestamp": "08:10 AM"
-  },
-  {
-    "title": "SITREP: TAIWAN",
-    "summary": "Taiwan, Cuba, and US strategize responses to shifting geopolitical tensions.",
-    "emojis": "⚡",
-    "lat": 23.6,
-    "lng": 120.9,
-    "location": "TAIWAN",
-    "actors": [
-      "Cuba",
-      "Taiwan",
-      "US"
-    ],
-    "source_count": 1,
-    "timestamp": "08:11 AM"
+    "source_count": 6,
+    "timestamp": "08:13 AM"
   },
   {
     "title": "SITREP: US-FL",
-    "summary": "No valid context found for provided unrelated terms.",
-    "emojis": "",
+    "summary": "Florida faces space mission excitement, Cuban strikes, and EV law changes.",
+    "emojis": "💥",
     "lat": 25.76,
     "lng": -80.19,
     "location": "US-FL",
-    "actors": [],
-    "source_count": 1,
-    "timestamp": "08:11 AM"
+    "actors": [
+      "US government",
+      "Floridans"
+    ],
+    "source_count": 3,
+    "timestamp": "08:13 AM"
   },
   {
-    "title": "SITREP: UK",
-    "summary": "Trump halting Chinese EVs risks higher prices for US buyers.",
-    "emojis": "",
-    "lat": 55.3,
-    "lng": -3.4,
-    "location": "UK",
+    "title": "SITREP: FRANCE",
+    "summary": "France EV sales boom led by Tesla; geopolitical tensions rising for 2027.",
+    "emojis": "⚡",
+    "lat": 46.2,
+    "lng": 2.2,
+    "location": "FRANCE",
     "actors": [
-      "USA",
-      "China"
+      "Tesla",
+      "France government"
     ],
-    "source_count": 1,
-    "timestamp": "08:12 AM"
+    "source_count": 3,
+    "timestamp": "08:13 AM"
   }
 ];
 

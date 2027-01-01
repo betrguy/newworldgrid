@@ -14,6 +14,7 @@ description: "Historical intelligence archive for Predictive News. Explore past 
 
 | Date | Headline & Link | Core Finding |
 | :--- | :--- | :--- |
+| **Jan 01, 2027** | [Russia Secures Tactical Edge Amid China-Ukraine Escalation](/archive/predictive/2027-01-01-russia-secures-tactical-edge-amid) | Amid escalating regional confrontations from China to Ukraine, Russia has secured a tactical advantage while war-wear... |
 | **Dec 31, 2026** | [US-Iran Gulf Maritime Escalation & Strategic Defense Alerts](/archive/predictive/2026-12-31-usiran-gulf-maritime-escalation-strategic) | Geopolitical stability is fracturing as regional powers execute simultaneous military escalations and strategic reali... |
 | **Dec 30, 2026** | [Kinetic Strikes, Trade Tensions, Nuclear Risks](/archive/predictive/2026-12-30-kinetic-strikes-trade-tensions-nuclear) | Geopolitical fragmentation has intensified as regional conflicts escalate through kinetic strikes and assassinations ... |
 | **Dec 29, 2026** | [Strait of Hormuz Flow Discrepancies & Sovereign Energy Flows](/archive/predictive/2026-12-29-strait-of-hormuz-flow-discrepancies) | Geopolitical stability is fracturing as nuclear proliferation in Central Asia, quantum financial warfare between Isra... |
